@@ -94,7 +94,7 @@ tags: [まち, 建物, 歴史]
 
 ### それから
 
-- 世界では、1931年のエンパイア・ステート・ビル（約381m）が約40年間世界一。2010年1月4日に開業したドバイのブルジュ・ハリファは828m
+- 世界では、1931年5月1日に開業したニューヨークのエンパイア・ステート・ビル（102階・約381m）が、1971年まで約40年間世界一だった。それをこえたのはワールド・トレード・センター（ブリタニカ、高層ビル・都市居住協議会）。2010年1月4日に開業したドバイのブルジュ・ハリファは828m
 
 {{fig:bl-hist-world}}
 
@@ -176,6 +176,7 @@ tags: [まち, 建物, 歴史]
 - [日本製鉄 季刊ニッポンスチール](https://www.nipponsteel.com/company/publications/quarterly-nipponsteel/nipponsteel/pdf/2020_05-08_15.pdf)：国産H形鋼は建築にまだ採用されていなかった、「柔構造は柳が風を受け流すように」
 - [三井不動産 プレスリリース（2018年）](https://digitalpr.jp/r/26733)：147m・36階の日本初の超高層ビル、施工は鹿島・三井建設共同企業体
 - [ギネス世界記録「Tallest building」](https://www.guinnessworldrecords.com/world-records/tallest-building)：ブルジュ・ハリファ828m、2010年1月4日開業
-- [Wikipedia「Empire State Building」](https://en.wikipedia.org/wiki/Empire_State_Building)：1931年5月1日開業、1,250フィート、1970年まで世界一
+- [Britannica「Empire State Building」](https://www.britannica.com/print/article/186115)：formally opened on May 1, 1931、1,250 feet (381 metres)、102 stories、the tallest building in the world until 1971
+- [CTBUH The Skyscraper Center「Empire State Building」](https://www.skyscrapercenter.com/building/empire-state-building/261)：381 m、1931年完成、地上102階、Tallest building in the world 1931 - 1972、surpassed by One World Trade Center（本文の説明では 1931 to 1971）
 - [Impress Watch 2023年11月20日](https://www.watch.impress.co.jp/docs/news/1548471.html)：森JPタワーは64階・約330m、日本一の高さ
 - [三菱地所設計「TOKYO TORCH Torch Tower」](https://www.mjd.co.jp/en/projects/755)：約385m、2028年完成予定
