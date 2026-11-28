@@ -126,6 +126,7 @@ tags: [ジャンル, ...]
 - しくみ: [フッ素はなぜむし歯を防ぐのか（3つのはたらき）](trivia/toothpaste-fluoride.md)
 - つくりかた: [歯みがき粉はどうやって作ってチューブに入れるのか（はしの四角いしるしのなぞ）](trivia/toothpaste-making.md)
 - れきし: [歯みがき粉の歴史、チューブは絵の具から、フッ素は茶色い歯から](trivia/toothpaste-history.md)
+- ことば: [ペーストなのに「歯みがき粉」、「歯みがき」は楊枝の名前でもあった、dentifriceは「歯をこするもの」（歯みがき粉のことば）](trivia/toothpaste-words.md)
 - しるし: [歯みがき粉のフッ素の数字（ppm）と、年齢ごとの量](trivia/toothpaste-fluoride-ppm.md)
 - ひみつ: [しましまの歯みがき粉は、なぜまざらずに出てくるのか（1955年の特許と2つのやり方）](trivia/toothpaste-stripes.md)
 - ひみつ: [歯みがきのすぐあとのオレンジジュースは、なぜにがいのか（泡の成分と1980年の実験）](trivia/toothpaste-orange-juice.md)

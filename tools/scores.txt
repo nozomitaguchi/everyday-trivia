@@ -56,3 +56,4 @@ mirror D4 O4 2026-11-28
 escalator D4 O4 2026-11-28
 emergency-exit D4 O4 2026-11-28
 tunnel D4 O3 2026-11-28
+toothpaste D4 O3 2026-11-28
