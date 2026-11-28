@@ -40,7 +40,7 @@ tags: [おうちのなか, 素材, 歴史]
 
 {{fig:paper-spread}}
 
-- 「751年のタラス河畔の戦いでつかまった中国の紙すき職人が、サマルカンドに製法を伝えた」という話が有名。けれどこの話は300年ほどあとの11世紀の書物に出てくるもので、中国の記録にはない。研究者ジョナサン・ブルームは、戦いの数十年前から、サマルカンドでは紙が使われ、おそらく作られてもいたと考えている
+- 「751年のタラス河畔の戦いでつかまった中国の紙すき職人が、サマルカンドに製法を伝えた」という話が有名。けれどこの話を書いたのは、戦いから300年ほどあとの11世紀のアラブの歴史家サアーリビー。紙の歴史の研究者ジョナサン・ブルームは、この話は事実ではなさそうだとしている。掘り出されたものから、サマルカンドでは戦いの数十年前から紙が知られ、使われていたことがわかるからだ
 
 {{fig:pp-hs-talas}}
 
@@ -88,15 +88,15 @@ tags: [おうちのなか, 素材, 歴史]
 
 ### 木をすりつぶす機械、木を煮る薬
 
-- 1841〜1844年、ドイツの**ケラー**が、レオミュールの話を読んで、木を砥石（といし）に押しつけてすりつぶし、繊維を取り出す方法を考えた。これが今の「機械パルプ」の始まり
+- 1843年12月、ドイツ・ザクセンの**ケラー**が、木を砥石（といし）に押しつけてすりつぶし、繊維を取り出して紙にする「機械パルプ」を初めて作った。ケラーは、スズメバチが木の繊維で巣を作るのを見ていた、と語っている。1844年には、妻の手を借りて100キロの木のパルプをすりつぶした。これが今の機械パルプの始まり
 
 {{fig:keller-grinder}}
 
-- ケラーは国からお金を出してもらえず、製紙の専門家フェルターに約80ポンドで売った。1845年に2人の名前で特許がとられたが、ケラーは1852年に更新のお金が払えず、権利はフェルターだけのものに。ケラーは使用料を一度も受け取らなかった。フェルターはヨーロッパやアメリカに機械を売り、1860年代から木の紙が広まった
+- ケラーは、製紙の専門家ハインリッヒ・フェルターに700ターラー（当時のドイツのお金）を示され、作り方をゆずった。1845年8月、2人はザクセンの特許をとった。けれど1852年に特許を更新するとき、ケラーは自分の分のお金を払えず、権利はフェルターだけのものになった。ケラーは一生、発明の使用料を受け取らなかった。フェルターは1852年には、木をすりつぶす機械をたくさん売っていた
 
 {{fig:pp-hs-keller-voelter}}
 
-- すりつぶすだけでは、のり（リグニン）が残って弱く、色も変わりやすい。そこで薬で煮てリグニンをとかす方法が考えられた。1851年にイギリスのワットとバージェスが水酸化ナトリウムで煮る「ソーダ法」を開発し、1854年にアメリカで特許をとった。1879年にはダンツィヒ（いまのポーランドのグダニスク）の化学者**カール・ダール**が、硫酸ナトリウムを使う「クラフト法」の実験を始め、1884年に特許をとった（1885年とする資料もある）。1885年、スウェーデンのムンクシェー製紙所で、煮る釜を早めに止めてしまったチップをそのまま紙にしたら、色は黒っぽいがずっと強い紙ができた。クラフトはドイツ語やスウェーデン語で「強さ」という意味。いま日本のパルプの約9割がこの方法（→[紙は何からできているか](paper-materials.md)）
+- すりつぶすだけでは、のり（リグニン）が残って弱く、色も変わりやすい。そこで薬で煮てリグニンをとかす方法が考えられた。1851年にイギリスのワットとバージェスが水酸化ナトリウムで煮る「ソーダ法」を開発し、1854年にアメリカで特許をとった。1884年、ダンツィヒ（いまのポーランドのグダニスク）の化学者**カール・ダール**が、ソーダ法で使った薬を回収してくり返し使うしくみの中で、ソーダ灰のかわりに硫酸ナトリウムを使った。同じ年の4月15日には、アメリカの特許にもなった。できたパルプはソーダ法のものより強く、ドイツ語とスウェーデン語で「強い」という意味の「クラフト」パルプと呼ばれた。いま日本のパルプの約9割がこの方法（→[紙は何からできているか](paper-materials.md)）
 
 {{fig:pp-hs-kraft}}
 
@@ -109,9 +109,9 @@ tags: [おうちのなか, 素材, 歴史]
 | 1719年 | レオミュール（フランス） | ハチの巣を見て「木から紙を」と書いた |
 | 1799年 | ロベール（フランス） | 長い紙をすく機械の特許 |
 | 1807年 | フォードリニア兄弟・ドンキン（イギリス） | 機械を改良して売り出す |
-| 1844年ごろ | ケラー（ドイツ） | 木をすりつぶす機械パルプ |
+| 1843〜1845年 | ケラー（ドイツ） | 木をすりつぶす機械パルプ |
 | 1851〜1854年 | ワットとバージェス（イギリス） | 薬で煮るソーダ法 |
-| 1879〜1884年 | ダール（ダンツィヒ） | 今の主流のクラフト法 |
+| 1884年 | ダール（ダンツィヒ） | 今の主流のクラフト法 |
 
 {{fig:pp-hs-people}}
 
@@ -198,17 +198,22 @@ tags: [おうちのなか, 素材, 歴史]
 - [コトバンク「蔡倫」](https://kotobank.jp/word/%E8%94%A1%E5%80%AB-68316)：105年に木くず・麻くず・ぼろぎれ・漁網の紙を和帝に献上（日本大百科全書）、絹は高価で竹簡もかさばる（山川 世界史小辞典）、1957年に西安で前漢の麻の紙、覇橋紙・金関紙の発見で蔡倫以前にも紙が存在（図書館情報学用語辞典）
 - [ハンブルク大学 CSMC（2024年8月13日）](https://www.csmc.uni-hamburg.de/news/2024-08-13-smc-31.html)：1957年の灞橋の麻の紙、蔡倫の役割は "less in the invention than in the further development and improvement"
 - [KBR（ベルギー王立図書館）"From sheep to book"](https://www.kbr.be/en/sheep/)：写本は高価、『Rijmbijbel』1冊に "between 36 and 53 calf skins"
-- [Wikipedia: Battle of Talas](https://en.wikipedia.org/wiki/Battle_of_Talas)：11世紀のサアーリビーの話、中国の記録にない、ブルームは戦いの数十年前からサマルカンドで紙が使われていたとする（典拠 Bloom, Paper Before Print, 2001）
+- [Bloom JM「Revolution by the Ream: A History of Paper」AramcoWorld（1999年5・6月号）](https://archive.aramcoworld.com/issue/199903/revolution.by.the.ream-a.history.of.paper.htm)：「As early as the 11th century, the Arab historian 'Abd al-Malik al-Tha'alibi」がタラスの捕虜の話を書いた
+- [HistoryofInformation.com「Did Chinese Prisoners of War Actually Convey Chinese Papermaking to the Arabs after the Battle of Talas River?」](https://www.historyofinformation.com/detail.php?id=5028)：ブルームはこの話を「unlikely to be factual」とする、「Archaeological evidence shows that paper was already known and used in Samarkand decades before 751 CE」
 - [武蔵野美術大学 造形ファイル 和紙](https://zokeifile.musabi.ac.jp/wpwp/wp-content/uploads/2014/08/324_washi.pdf)
 - [コトバンク「浅草紙」](https://kotobank.jp/word/%E6%B5%85%E8%8D%89%E7%B4%99-424040)：江戸の浅草・山谷付近で作られた故紙の漉き返しの雑用紙、落とし紙・鼻紙
 - [nippon.com 江戸の暮らし「紙屑買い」](https://www.nippon.com/ja/japan-topics/g01023/)：買い取った古紙は漉き返して厠用や鼻紙に
 - [福井県文書館 展示ガイド（2016年、PDF）](https://www.library-archives.pref.fukui.lg.jp/fukui/08/m-exhbt/20160406AM/20160406guide-p.pdf)：浅草紙は反故紙の漉き返しで墨の色が残りねずみ色
 - [Engines of Our Ingenuity: Paper from Wood](https://engines.egr.uh.edu/episode/1052)
-- [Wikipedia: Fangmatan](https://en.wikipedia.org/wiki/Fangmatan)：1986年に甘粛省天水近くの5号墓から出土した紙の地図、前漢初め（紀元前2世紀前半）
+- [HistoryofInformation.com「The Fangmatan Paper Map」](https://www.historyofinformation.com/detail.php?id=5027)：「In 1986 Tomb 5, dating to the early Western Han (early 2nd century BCE) was excavated」、甘粛省天水の近く
 - [ERIH: Nicolas-Louis Robert](https://www.erih.net/how-it-started/stories-about-people-biographies/biography/robert)：1枚ずつ大勢の職人で作る手作業にいらだつ、ディドの支援で1799年に特許、フォードリニア兄弟と技師ドンキン、1803年からフロッグモアの製紙所、1807年から販売
-- [Wikipedia Friedrich Gottlob Keller](https://en.wikipedia.org/wiki/Friedrich_Gottlob_Keller)
+- [ドイツ国立図書館 メディア史「Friedrich Gottlob Keller」](https://mediengeschichte.dnb.de/DBSMZBN/Content/EN/Industrialisation/08-keller-friedrich-gottlob-en.html)：「In December 1843 he succeeded in the first preparation of mechanical wood pulp」、1846年にフェルター（1817〜1887年）と組む
+- [Deutsche Biographie「Keller, Friedrich Gottlob」（NDB 1977年・ADB 1907年）](https://www.deutsche-biographie.de/sfz40424.html)：ハチが木の繊維で巣を作るのを見ていた（ADB）、「1844 hatte K. mit Hülfe seiner Frau 100 kg Holzstoff geschliffen」（ADB）、フェルターが「700 Taler」を示した、1845年8月にザクセンの特許、1852年の特許更新の費用のうち自分の分を払えなかった（NDB）
+- [HistoryofInformation.com「Friedrich Keller Rediscovers Paper Making from Wood Pulp」](https://historyofinformation.com/detail.php?id=468)：1845年8月にケラーとフェルターが特許、「Throughout his life, Keller received no royalties from his invention」「by 1852 Voelter was selling numerous wood-grinding machines」
 - [Britannica: Hugh Burgess](https://www.britannica.com/EBchecked/topic/85088/Hugh-Burgess)：1851年にワットと開発、1854年にソーダ法のアメリカ特許
-- [Wikipedia: Kraft process](https://en.wikipedia.org/wiki/Kraft_process)：ダンツィヒのダールが1879年に硫酸ナトリウムで実験を始め1884年に特許（1885年とする記述も）、1885年にムンクシェー製紙所で早く止めた釜のチップから黒っぽいがずっと強い紙、kraft はスウェーデン語・ドイツ語で「強さ」
+- [Britannica「Carl F. Dahl」](https://www.britannica.com/biography/Carl-F-Dahl)：「in 1884 Carl F. Dahl invented sulfate (kraft) pulp in Danzig」、ソーダ法の回収のしくみでソーダ灰のかわりに硫酸ナトリウム、ソーダパルプより強い
+- [Britannica「Papermaking: Processes for preparing pulp」](https://www.britannica.com/technology/papermaking/Processes-for-preparing-pulp)：kraft は「the German and Swedish word for “strong.”」
+- [米国特許 US296935「Process of manufacturing cellulose from wood」（Carl Ferdinand Dahl、1884年4月15日）](https://patents.google.com/patent/US296935)：ダンツィヒのダール、1884年3月4日出願、「Sulphate of soda serves for the production of the sodium solution」
 - [紙の博物館「渋沢栄一と近代製紙業」（PDF）](https://papermuseum.jp/wp-content/uploads/2021/08/b46cf3ab29bd8975bb0525eb869e1971-1.pdf)：明治6年（1873）2月に抄紙会社を創立、開業式は明治8年12月16日
 - [紙の記念日（12月16日）](https://bestcalendar.jp/dates/kinenbi/5088)
 - [静岡県立図書館「王子製紙の北遠進出と地域住民」（PDF）](https://www.tosyokan.pref.shizuoka.jp/data/open/cnt/3/50/1/ssr4-52.pdf)：「操業開始は、1889年である」「日本で最初の木材パルプの製造とそれによる製紙を目的とする工場」、それまでは破布などが原料、都市部に大量の木材を貯蔵する困難
