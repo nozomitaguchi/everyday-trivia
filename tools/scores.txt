@@ -49,3 +49,4 @@ outlet D4 O3 2026-11-28
 building D4 O3 2026-11-28
 curtain D4 O3 2026-11-28
 power-lines D4 O3 2026-11-28
+road D4 O4 2026-11-28

@@ -58,7 +58,7 @@ tags: [まち, 道路, 歴史]
 
 ### 黒い道へ：アスファルトとタール
 
-- 1870年、ベルギー生まれの発明家エドワード・J・デスメットが、アメリカ・ニュージャージー州ニューアークの通りに、アメリカで最初のアスファルト舗装を敷いた。中米トリニダード島の「アスファルトの湖」でとれた天然アスファルトを使った
+- 1870年、ベルギーからアメリカに移り住んだ化学者エドワード・J・デスメット（ニューヨークのコロンビア大学で研究した）が、ニュージャージー州ニューアークの市役所の前の通りに、アメリカで最初のアスファルト舗装を敷いた。中米トリニダード島の「アスファルトの湖」でとれた天然アスファルトを使った
 
 {{fig:rd-hist-desmedt}}
 
@@ -66,7 +66,7 @@ tags: [まち, 道路, 歴史]
 
 {{fig:rd-hist-bicycle}}
 
-- 1902年、イギリス・ノッティンガムシャーの道路技師エドガー・パーネル・フーリーが、砕いた鉱さい（製鉄でできる石のようなかす）や砕石をタールで包む方法の特許をとり、「ターマック（Tarmac）」と名づけた。1903年には会社をつくった
+- 1902年、イギリス・ノッティンガムシャーの道路技師エドガー・パーネル・フーリーが、砕いた鉱さい（製鉄でできる石のようなかす）や砕石をタールで包む方法の特許を出し、「ターマック（Tarmac）」と名づけた。1903年には会社をつくった。ノッティンガムのラドクリフ・ロードが、世界で最初のターマックの道になった（ターマック社）
 
 {{fig:rd-hist-hooley}}
 
@@ -88,7 +88,7 @@ tags: [まち, 道路, 歴史]
 
 {{fig:rd-hist-tar-legend}}
 
-- ところが、この話は資料によってちがう。ある資料では「ダービーシャーのデンビー製鉄所の近くの道で、荷車から落ちたたるに、鉱さいがまかれていた」、別の資料では「タール工場の前で、こぼれたタールに砂利がまかれていた」。1901年当時の記録は見つかっていない。確かなのは、1902年の特許（英国特許 GB 7796）と、1903年の会社のほう
+- ところが、この話は資料によって少しずつちがう。イギリスの産業史の事典グレイシズ・ガイドは「1901年、ダービーシャーのデンビー製鉄所の近くの道で、荷車から落ちて割れたたる」と書く。イギリスの「インスティテュート・オブ・メイキング」のブログは場所を「ダービー」とし、「この思いつきの話に納得していない歴史家もいる」と書く。1901年当時の記録は見つかっていない。確かなのは特許のほう。英国特許 1902年7796号「くだいた鉱さいや砕石に『タールをかける』方法と道具の改良」は、1902年4月3日に出され、1903年3月5日に公開された。資料によって特許の年が1902年だったり1903年だったりするのは、このため。1903年6月には会社もできた
 
 {{fig:rd-hist-legend-vs-fact}}
 
@@ -185,9 +185,13 @@ tags: [まち, 道路, 歴史]
 - [J. L. McAdam "Remarks on the Present System of Road Making"（第7版 1823、Project Gutenberg）](https://gutenberg.org/cache/epub/65022/pg65022-images.html)："no piece shall exceed six ounces in weight"、"exceeds an inch in any of its dimensions, is mischievous"、"it is the native soil which really supports the weight of traffic"、"raised above, the ordinary level of the adjacent ground"
 - [Asphalt Institute "Roll of Honor"（E. J. DeSmedt）](https://www.asphaltinstitute.org/?p=5329)："In 1870, on a street in Newark, New Jersey, he placed the first asphalt pavement in this country"、トリニダードのアスファルト湖の天然アスファルト
 - [FHWA "Portrait of a General: General Roy Stone, Part 4"](https://www.fhwa.dot.gov/Infrastructure/stone04.cfm)：1880年5月31日、31の自転車クラブが League of American Wheelmen を結成、"roads, particularly outside cities, were in poor shape"、1888年 National Committee for Highway Improvement
-- [Wikipedia "Edward de Smedt"](https://en.wikipedia.org/wiki/Edward_de_Smedt)："Belgian-American inventor of asphalt concrete"、1870年7月29日にニューアークの William Street に敷いた
-- [Grace's Guide "Edgar Purnell Hooley"](https://www.gracesguide.co.uk/Edgar_Purnell_Hooley)：デンビー製鉄所の近くの道のたるの話、1902年の英国特許、1903年 Tar Macadam (Purnell Hooley's Patent) Syndicate、ノッティンガムシャーの County Surveyor
-- [Wikipedia "Edgar Purnell Hooley"](https://en.wikipedia.org/wiki/Edgar_Purnell_Hooley)：タール工場の前で砂利、という別の版の話、特許 GB 7796（1902年出願）、"Details of this story vary"
+- [Britannica "Edward de Smedt"](https://britannica.com/biography/Edward-de-Smedt)：American engineer、"Belgian immigrant Edward de Smedt at Columbia University"、"first tests in New Jersey in 1870"
+- [F. N. Hveem "Asphalt Pavements From the Ancient East to the Modern West"（Highway Research News 42、TRB、PDF）](https://onlinepubs.trb.org/Onlinepubs/hrnews/hr-news-42-01.pdf)："In 1870 the Belgian chemist, Dr. E. J. DeSmedt, paved the street in front of the city hall in Newark, New Jersey."
+- [Newark Public Library "Street Histories and the Winding Road to Transportation Innovations"](https://knowingnewark.npl.org/street-histories-and-the-winding-road-to-transportation-innovations/)："The first asphalt roadway in the United States was laid opposite Newark City Hall in 1870 by Belgian Professor"
+- [Grace's Guide "Edgar Purnell Hooley"](https://gracesguide.co.uk/E._P._Hooley)：1901年、デンビー製鉄所の近くの道で荷車から落ちて割れたタールのたる、1902年の英国特許、1903年6月 Tar Macadam (Purnell Hooley's Patent) Syndicate、1891年までにノッティンガムシャーの County Surveyor
+- [Institute of Making "Materials Up Close & Personal: TARMAC"（2020年）](https://www.instituteofmaking.org.uk/blog/materials-up-close-personal-tarmac)：Hooley was surveying in Derby、"some historians are unconvinced by the story of Hooley's eureka moment"
+- [Google Patents GB190207796A](https://patents.google.com/patent/GB190207796A/en)："Improvements in the Means for and the Method of "Tarring" Broken Slag, Macadam, and similar Materials"、Edgar Purnell Hooley、1902年4月3日出願、1903年3月5日公開
+- [Tarmac "Unsung Nottinghamshire hero of world's first Tarmac road honoured"（2021年）](https://tarmac.com/news/unsung-nottinghamshire-hero-of-worlds-first-tarmac-road-honoured)：加熱したタールで砕石と高炉の鉱さいを固める特許、Radcliffe Road が世界で最初の Tarmac の道
 - [佐々木榮一「近代化産業遺産「豊川油田」におけるジオパークの魅力」地質ニュース658号（2009）](https://www.gsj.jp/data/chishitsunews/09_06_18.pdf)：黒澤利八が第一回内国勧業博覧会に土瀝青を出品、由利公正と博覧会場で試したが火災で失敗、翌年に昌平橋で日本初のアスファルト舗装
 - [NIPPO「日本の道づくりとNIPPO」](https://nippo-c.co.jp/machidukuri/history/nippo_history.pdf)：1878年（明治11年）神田昌平橋の舗装、由利公正、土瀝青
 - [秋田県公文書館 平成28年度企画展資料](https://www.pref.akita.lg.jp/uploads/public/archive_0000005160_00/28kikakuten.pdf)：秋田産の土瀝青が日本最初のアスファルト舗装に使われた、明治10年の内国勧業博覧会への土瀝青出品
