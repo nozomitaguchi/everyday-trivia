@@ -33,7 +33,7 @@ tags: [たべもの, ことば]
 
 {{fig:my-moyeu}}
 
-- 英語に mayonnaise が出てくるのは1815年（英語の大きな辞書オックスフォード英語辞典による）
+- 英語に mayonnaise が出てくる年は、辞書によってちがう。語源辞典の Etymonline は1815年（フランス語の sauce mayonnaise は1806年）、アメリカのメリアム・ウェブスター辞典は「1845年」としている。どちらにしても、ことばはフランスから英語に入った
 
 {{fig:my-english-1815}}
 
@@ -93,5 +93,6 @@ tags: [たべもの, ことば]
 
 - [wordhistories.net「history of the word 'mayonnaise'」](https://wordhistories.net/2017/03/25/mayonnaise/)：1804年・1806年の記録、1808年のグリモとバイヨネーズ、1815年のカレームとmanier、モンタニェのmoyeu（『ラルース料理大事典』1997年版）、マオン占領から48年後、マレンゴとのくらべ
 - [Etymonline「mayonnaise」](https://www.etymonline.com/word/Mayo)：マオン説への疑い、グリモの「mayonnaise, mahonnaise, bayonnaise」
-- [Wikipedia「Mayonnaise」](https://en.wikipedia.org/wiki/Mayonnaise)：英語での初出1815年
+- [Etymonline「mayonnaise」（スペイン語版）](https://www.etymonline.com/es/word/mayonnaise)：「Su origen se remonta a 1815, y proviene del francés sauce mayonnaise, que data de 1806」
+- [Merriam-Webster「mayonnaise」](https://www.merriam-webster.com/dictionary/mayonnaise)：Etymology「French」、First Known Use「1845」
 - [キユーピー「その他などに関するQ&A」](https://www.kewpie.co.jp/customer/faq/other/)：「ユ」が大文字の理由、高碕達之助のすすめと名前にこめた願い

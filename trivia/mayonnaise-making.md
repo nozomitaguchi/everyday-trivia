@@ -67,7 +67,7 @@ tags: [たべもの, 調味料, 工場]
 
 ### 機械のなかった時代
 
-- 1806年のフランスの料理の本にはもう「マヨネーズ」がのっている。料理人アントナン・カレームは1815年、このソースは作るあいだの「絶え間ない手の動き（maniement continuel）」によってはじめて生まれる、と書き、名前も「manier（手であつかう）」から来たと考えた。1820年の料理の本には、木のさじを回しながら油を細くたらし、まぜ続ける作り方がのっている（→[歴史](mayonnaise-history.md)）
+- 1806年のフランスの料理の本にはもう「マヨネーズ」の名前がのっているが、中身はとろみのある白いソースとゼリーでかためたもので、卵黄で油をまぜたものではなかった。卵黄でまぜるマヨネーズの作り方を書いた料理人アントナン・カレームは1815年、このソースは作るあいだの「絶え間ない手の動き（maniement continuel）」によってはじめて生まれる、と書き、名前も「manier（手であつかう）」から来たと考えた。機械のない時代、油と卵黄をまぜ続けるのは人の手だった（→[歴史](mayonnaise-history.md)）
 
 {{fig:my-hand-whisk}}
 
@@ -133,5 +133,5 @@ tags: [たべもの, 調味料, 工場]
 - [キユーピー ニュースリリース（2016年）](https://www.kewpie.com/newsrelease/2016/049/)：製造工程中の酸素レベルを下げて賞味期間を延長
 - [キユーピー 統合報告書2025（PDF）](https://www.kewpie.com/ir/pdf/kewpie-report/ir_kewpie-report2025_p8-10.pdf)：2024年に年月表示、12カ月から13カ月
 - [キユーピー「おいしさのヒミツ」](https://www.kewpie.co.jp/mayonnaise/product/secret.html)：油の粒子1000分の2〜4ミリ
-- [Wikipedia「Mayonnaise」](https://en.wikipedia.org/wiki/Mayonnaise)：1820年のViard & Fouret『Le cuisinier royal』の作り方の英訳
+- [Université de Liège「Les grands mythes de la gastronomie : aux origines de la mayonnaise」（ピエール・ルクレールへのインタビュー）](https://www.news.uliege.be/cms/c_10547150/fr/les-grands-mythes-de-la-gastronomie-aux-origines-de-la-mayonnaise)：1806年のヴィアールのマヨネーズは「avec du velouté pour lier, et pas avec un jaune d’œuf pour émulsionner」、1815年にカレームが「une recette de mayonnaise émulsionnée au jaune d’œuf」
 - [wordhistories.net「history of the word 'mayonnaise'」](https://wordhistories.net/2017/03/25/mayonnaise/)：1806年のViard、1815年のカレーム

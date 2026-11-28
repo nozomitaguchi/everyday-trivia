@@ -6,7 +6,7 @@ tags: [たべもの, 調味料, 歴史]
 
 ## 見るとわかること
 
-「1756年、フランス軍がスペインのメノルカ島の町マオンを占領したお祝いに、料理人が作ったソース」という話が有名だが、「マヨネーズ」の字が本に出てくるのはその**48年後**の1804年で、名前の由来ははっきりしていない。フランスの料理の本では1800年代のはじめから、油を少しずつたらしてかきまぜ続ける手作りのソースだった。それを瓶につめて店で売ったのが、1910年代のニューヨークのデリのリチャード・ヘルマン。日本では1925年、アメリカで缶詰を学んだ中島董一郎が、栄養をとってほしいと**卵黄だけ**のマヨネーズを売り出した。ところが当時の日本では、生の野菜を食べることがあまりなかった。最初の年に売れたのは600kgだけで、整髪料のポマードとまちがえられた。マヨネーズは、生野菜のサラダといっしょに、時間をかけて広まった。
+「1756年、フランス軍がスペインのメノルカ島の町マオンを占領したお祝いに、料理人が作ったソース」という話が有名だが、「マヨネーズ」の字が本に出てくるのはその**48年後**の1804年で、名前の由来ははっきりしていない。しかも、1806年の料理の本の「マヨネーズ」は、今のものとはちがい、とろみのある白いソースとゼリーでかためたものだった。卵黄で油をまぜる今の作り方が「マヨネーズ」として料理の本にのるのは、1815年のカレームから。それを瓶につめて店で売ったのが、1910年代のニューヨークのデリのリチャード・ヘルマン。日本では1925年、アメリカで缶詰を学んだ中島董一郎が、栄養をとってほしいと**卵黄だけ**のマヨネーズを売り出した。ところが当時の日本では、生の野菜を食べることがあまりなかった。最初の年に売れたのは600kgだけで、整髪料のポマードとまちがえられた。マヨネーズは、生野菜のサラダといっしょに、時間をかけて広まった。
 
 ## なぜそうなっているか
 
@@ -32,9 +32,9 @@ tags: [たべもの, 調味料, 歴史]
 
 | 年 | 言い伝え | 記録 |
 |---|---|---|
-| 1756年 | 4月18日、リシュリュー公がメノルカ島を攻めてマオンの港をとる。その料理人が作った、とされる | この年のマヨネーズの記録はない |
+| 1756年 | 4月18日、リシュリュー公の軍がメノルカ島に上陸し、22日にマオンの町に入る。港を守る聖フェリペ城は6月29日に降伏。その料理人が作った、とされる | この年のマヨネーズの記録はない |
 | 1804年 | ― | ドイツの作家コツェブーのパリの旅行記に「マヨネーズ・ド・プレ（鶏のマヨネーズ）」。今わかっていちばん古い |
-| 1806年 | ― | フランスの料理人ヴィアールの料理の本『帝国の料理人』に「ソース・マヨネーズ」 |
+| 1806年 | ― | フランスの料理人ヴィアールの料理の本『帝国の料理人』に「鶏のマヨネーズ」 |
 | 1808年 | ― | 食通グリモ・ド・ラ・レニエールが「マヨネーズとも、マオネーズとも、バイヨネーズとも言う」と書く |
 
 {{fig:my-myth-vs-record}}
@@ -43,13 +43,20 @@ tags: [たべもの, 調味料, 歴史]
 
 {{fig:mayo-mahon}}
 
+- 名前が出てきても、中身が今と同じとはかぎらない。食の歴史家ピエール・ルクレール（ベルギーのリエージュ大学）によると、1806年のヴィアールの「鶏のマヨネーズ」は、冷やした鶏肉に、とろみのある白いソース（ヴルーテ）とゼリーをまぜたソースをかけた料理で、卵黄で油をまぜたものではなかった。昔の「レムラード」というソースと同じ作り方だという
+
+{{fig:my-1806-veloute}}
+
+- ルクレールは、同じ1806年の本の「レムラード」のほうが、卵黄で油をまぜたソースのたぶん最初の作り方で、卵黄でまぜる「マヨネーズ」の作り方を書いたのは1815年のカレームだとしている。今のマヨネーズは、はじめは「レムラード」という名前で生まれていたことになる
+
+{{fig:my-remoulade}}
+
 ### 少しずつ今の形にした人たち
 
 | 年 | だれが・どこで | 何をしたか |
 |---|---|---|
-| 1806年 | ヴィアール（フランス） | 料理の本にマヨネーズをのせる |
-| 1815年 | アントナン・カレーム（フランスの料理人） | 作るあいだ「絶え間ない手の動き」で生まれるソースだと書く |
-| 1820年 | ヴィアールとフレ（フランス） | 木のさじを回しながら油を細くたらし、まぜ続けて卵黄でつくる作り方をのせる |
+| 1806年 | ヴィアール（フランス） | 料理の本に「マヨネーズ」の名前をのせる（中身は白いソースとゼリー）。同じ本の「レムラード」が、卵黄で油をまぜるソース |
+| 1815年 | アントナン・カレーム（フランスの料理人） | 卵黄で油をまぜるマヨネーズの作り方を書く。作るあいだの「絶え間ない手の動き」で生まれるソースだとした |
 | 1910年代 | リチャード・ヘルマン（アメリカ、ニューヨーク） | 自分のデリで作ったマヨネーズを瓶で売る。いちばんよいと思ったものに青いリボンをつけた |
 | 1925年 | 中島董一郎（日本、のちのキユーピー） | 卵黄だけの「キユーピー マヨネーズ」を、日本で初めて作って売る |
 | 1968年 | 味の素（日本） | 「マイルドな味」をめざしたマヨネーズを出す。今は全卵型 |
@@ -145,7 +152,10 @@ tags: [たべもの, 調味料, 歴史]
 - [TIME「Science: G.I. Garden Sass」（1946年6月10日）](https://content.time.com/time/subscriber/article/0,33009,793025,00.html)：アメリカ軍の水耕農場
 - [Alexander R. Bay「Disease, Environment, and Causation: Roundworm Prevention and Eradication in 20th-century Japan」Historia Scientiarum（2018）](https://www.jstage.jst.go.jp/article/historiascientiarum/27/2/27_150/_article/-char/ja)：下肥と寄生虫
 - [wordhistories.net「history of the word 'mayonnaise'」](https://wordhistories.net/2017/03/25/mayonnaise/)：1804年のコツェブー、1806年のヴィアール、1808年のグリモ、1815年のカレーム、マオン占領から48年後
-- [Wikipedia「Mayonnaise」](https://en.wikipedia.org/wiki/Mayonnaise)：1756年4月18日のリシュリュー公、1820年の作り方
+- [Université de Liège「Les grands mythes de la gastronomie : aux origines de la mayonnaise」（ピエール・ルクレールへのインタビュー）](https://www.news.uliege.be/cms/c_10547150/fr/les-grands-mythes-de-la-gastronomie-aux-origines-de-la-mayonnaise)：「Le poulet en mayonnaise de Viard s’apparente aux anciennes rémoulades liées au velouté」「avec du velouté pour lier, et pas avec un jaune d’œuf pour émulsionner」「Il y ajoute en plus de la gelée」、レムラードは「probablement de la toute première recette de sauce émulsionnée à base de jaune d’œuf」、1815年にカレームが「une recette de mayonnaise émulsionnée au jaune d’œuf」
+- [Royal Collection Trust「St Philip's 1756: Plan of Fort St Philip's」（ジョージ3世の軍用地図）](https://militarymaps.rct.uk/the-seven-years-war-1756-63/st-philips-1756-plan-of-fort-st-philips-with-the)：「The Troops Disembark'd, April ye 18th」「The Fort Capitulated June ye 29th」
+- [The London Gazette 第9602号 3ページ（1756年）](https://thegazette.co.uk/London/issue/9602/page/3/data.pdf)：聖フィリップ城の降伏の条件「Done at the Castle of St. Philip, the 28th of June, 1756」「Done at St. Philip, the 29th of June, 1756」
+- [Kronoskaf「1756 – Siege of Fort St. Philip」（Project Seven Years War）](https://www.kronoskaf.com/syw/index.php?title=1756_-_Siege_of_Fort_St._Philip)：「On April 18, the French landed unopposed at Ciutadella」「On April 22, a French advanced party took possession of Mahon without meeting any resistance」
 - [Hellmann's「Our Story」](https://www.hellmanns.com/us/en/our-story.html)：青いリボン、1927年のポスタム社、ロッキー山脈の東と西
 - [キユーピー 食育「マヨネーズの誕生物語」](https://www.kewpie.com/education/information/mayonnaise/birth-story/)：アメリカで缶詰の勉強、ポテトサラダ、卵黄タイプの理由、関東大震災後、初年度120箱（600kg）、ポマード、製造休止と1948年の再開
 - [キユーピー「その他などに関するQ&A」](https://www.kewpie.co.jp/customer/faq/other/)：高碕達之助のすすめ、キユーピー人形のように愛される商品に
