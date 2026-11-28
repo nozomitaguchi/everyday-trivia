@@ -16,7 +16,7 @@ LED電球の箱には、「E26」「60形相当」「810lm」「電球色」「4
 
 {{fig:bl-base-size}}
 
-- Eは、電球を広めたエジソンにちなんだ、ねじこみ式の口金のしるし（日本照明工業会への取材記事）。同じねじでも国でふつうの太さがちがい、ヨーロッパの多くの国のふつうの電球はE27
+- Eは、電球を広めたエジソンにちなんだ、ねじこみ式の口金のしるし（日本照明工業会への取材記事。→[「電気」「蛍光」「LED」のことば](lights-words.md)）。同じねじでも国でふつうの太さがちがい、日本・アメリカ・カナダはE26、ヨーロッパはE27がふつう。E27は直径27mmで、E26との差は1mmしかない（照明メーカーのLEDVANCE、ベルギーの照明メーカーZangra）
 
 {{fig:bl-base-e}}
 
@@ -127,7 +127,8 @@ LED電球の箱には、「E26」「60形相当」「810lm」「電球色」「4
 - [日本照明工業会 電球形LEDランプガイドブック（PDF）](https://jlma.or.jp/led/guide/pdf/guide_led.pdf)：E26・E17口金、40形485lm・60形810lm・100形1,520lm以上（E17は440・760・1,430lm）、光源色の色温度範囲、色温度は数値が高いほど青み、寿命の定義（JIS C 8157）、密閉形器具、調光器、Ra
 - [パナソニック LED電球の選び方](https://panasonic.jp/life/housework/100088.html)：E26は直径26mm
 - [moov 電球のサイズや種類、正しい選び方 日本照明工業会に聞きました](https://moov.ooo/article/5df9d8db32fd1d7138c86593)：Eはエジソンに由来し、ねじ込み式の口金を表す
-- [Wikipedia Edison screw](https://en.wikipedia.org/wiki/Edison_screw)：ヨーロッパではE27とE14がふつう（参考）
+- [LEDVANCE E26 vs A19: Difference Explained](https://www.ledvance.com/en-us/professional-lighting/insights/blog/lighting-basics/e26-vs-a19)：E26 is mainly used in countries such as the United States, Japan, and Canada、E27 is typically used in Europe
+- [Zangra E26 versus E27](https://zangra.com/en_US/faq/e26-versus-e27)：E26 stands for 26 mm and the E27 for 27 mm、Japan & Taiwan - E26、Europe - E27
 - [パナソニック LDA7WWDGSZ6F2T 仕様](https://panasonic.jp/lamp/products/LDA7WWDGSZ6F2T/spec.html)：60形相当810lm、109.4lm/W、定格寿命は全光束が初期の70％となる時間
 - [パナソニック 光源の光色と演色性（JIS Z 9112）](https://www2.panasonic.biz/jp/lighting/plam/manual/basic/light-color-rendering/)
 - [パナソニック 演色性](https://www2.panasonic.biz/jp/lighting/brand/eikoshoku/)：Ra90以上は高い演色性

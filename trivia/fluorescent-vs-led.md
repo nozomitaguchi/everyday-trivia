@@ -16,7 +16,7 @@ tags: [照明, 仕組み, 法規]
 
 {{fig:fluor-uv}}
 
-- 管の内側に塗られた蛍光体がその紫外線を受けて、目に見える光に変える
+- 管の内側に塗られた蛍光体がその紫外線を受けて、目に見える光に変える。光を受けて別の光を出すことを「蛍光」という。英語の fluorescence（蛍光）は、1852年に鉱物の蛍石（fluor-spar）にちなんで名づけられた（→[「電気」「蛍光」「LED」のことば](lights-words.md)）
 
 {{fig:fluor-phosphor}}
 
@@ -31,7 +31,7 @@ tags: [照明, 仕組み, 法規]
 
 {{fig:led-pn}}
 
-- 白色LEDの主流は「青色LED＋蛍光体」。青い光を蛍光体に当てて白く見せている。つまり蛍光灯もLEDも、最後に蛍光体で色を作っている点は同じ
+- 白色LEDの主流は「青色LED＋蛍光体」。青い光を蛍光体に当てて白く見せている。つまり蛍光灯もLEDも、最後に蛍光体で色を作っている点は同じ。この白いLEDは、明るい青色LEDができてはじめて作れるようになった（→[あかりの歴史](lights-history.md)）
 
 {{fig:led-white-phosphor}}
 
@@ -120,4 +120,5 @@ tags: [照明, 仕組み, 法規]
 - [パナソニック LEDの発光原理](https://www2.panasonic.biz/jp/lighting/led/basics/principle.html)
 - [環境省 一般照明用の蛍光ランプの製造・輸出入の廃止について](https://www.env.go.jp/chemi/tmms/lamp.html)
 - [日本照明工業会 蛍光ランプガイド（PDF）](https://jlma.or.jp/tisiki/pdf/guide_keikou.pdf)：エミッタが点灯中に少しずつ飛散して管壁に付着する、点灯直後の水銀の付着はしばらくで消える、周囲温度で水銀蒸気圧が変わる、管の表面温度約40℃（周囲約20〜25℃）で最も効率がよい
+- [G. G. Stokes, On the Change of Refrangibility of Light（Philosophical Transactions 1852、OCR）](https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-108550/)：call the appearance fluorescence, from fluor-spar
 - [パナソニック 低温環境の照明](https://www2.panasonic.biz/jp/lighting/plam/manual/facilities/special/low-temperature/)：LEDは－40℃の低温でもすぐに明るくなる
