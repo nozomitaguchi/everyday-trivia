@@ -50,7 +50,7 @@ tags: [おうちのなか, 住まい, 歴史]
 
 {{fig:ct-h-heathcoat}}
 
-- 1846年、イギリスのノッティンガムで、ジョン・リヴジーが、ヒースコートの機械を改造した「レースカーテン機」を作った。この機械は、ビクトリア時代とその後の窓をおおう、何マイルものカーテンを作った（ノッティンガム・レースカーテン機の解説、パット・アーンショーの本などによる）
+- 1846年ごろ、イギリスのノッティンガムで、ジョン・リヴジーが、もようのある大きなレースを作る「ノッティンガム・レースカーテン機」を考え出した。網の目は、それまでのリーバーズ機の六角形ではなく、まっすぐな辺の四角い目。カーテンのほか、ベッドカバーやテーブルクロスも作った。1851年には、ノッティンガムのあたりで100台が動き、その年のロンドン万国博覧会にも、この機械のカーテンがたくさん並んだ（レース研究者キャロル・クアリーニの解説。もとはパット・アーンショーの研究）。ノッティンガムでは、1808年のヒースコートの機械のあと、1816年にリーバーズ機、1837年には、もようを機械で作るジャカードのしかけが加わっていた（ノッティンガム・トレント大学）
 
 {{fig:ct-h-livesey}}
 
@@ -176,7 +176,9 @@ tags: [おうちのなか, 住まい, 歴史]
 - [コトバンク「カーテン」](https://kotobank.jp/word/%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3-3148345)：世界大百科事典「カーテンの起源は古代エジプト時代にまでさかのぼる」、10世紀の領主館に寝室がなく布で仕切った、14世紀後期の天蓋つきベッドのカーテン、17世紀に窓用カーテン、中期に「窓の中央で左右に分かれる2枚1組の形式のものが考案された」、18世紀の薄地の目隠しカーテン、ブリタニカ国際大百科事典「近代建築でガラスの活用とともに急速に普及した」、日本大百科全書「窓にガラスが使われる以前は、住まいを囲むためのカーテンは不可欠のものであった」「帳(とばり)や帷子(かたびら)、および御簾(みす)と併用した布帛」、精選版日本国語大辞典「尽く窓帷(カアテン)を引きたる十畳の間」（金色夜叉、1897‐98）
 - [Britannica「drapery」](https://www.britannica.com/print/article/147125)：「Until the end of the Middle Ages, window openings were covered with utilitarian wooden shutters or a heavy cloth.」「Beds were curtained on all sides and covered with a tester, or canopy.」
 - [Knitting Together「John Heathcoat (1783-1861)」](https://www.knittingtogether.org.uk/behind-the-scenes/the-people/john-heathcoat-1783-1861)：1808年にボビンネット機の特許、1809年に改良機の特許、1816年にラッダイトが工場を襲撃
-- [Wikipedia「Nottingham lace curtain machine」](https://en.wikipedia.org/wiki/Nottingham_lace_curtain_machine)：「Invented by John Livesey in Nottingham in 1846」、ヒースコートのボビネット機の改造、「It made the miles of curtaining which screened Victorian and later windows」（出典：Pat Earnshaw『Lace Machines and Machine Laces』1986年、Carol Quarini, Textile History 53(2)）
+- [Carol Quarini「Machine made lace」（lacethread、2015年）](https://lacethread.blogspot.com/2015/04/machine-made-lace_21.html?m=1)：「invented by John Livesey in about 1846」、カーテン・ベッドカバー・テーブルクロス、リーバーズ機の六角形の目とちがうまっすぐな辺の目、1851年にノッティンガムのあたりで100台、ロンドン万国博覧会、情報のもとはパット・アーンショーの本と研究
+- [Carol Quarini「Nottingham lace curtains」（lacethread、2022年）](https://lacethread.blogspot.com/2022/04/nottingham-lace-curtains.html)：「invented in Nottingham in 1846 by John Livesey to make large pieces of patterned lace」
+- [ノッティンガム・トレント大学「Nottingham and lace: a journey through changing technologies」（2026年）](https://www.ntu.ac.uk/about-us/news/news-articles/2026/10/nottingham-and-lace-a-journey-through-changing-technologies)：1808年ヒースコートのボビンネット機、1816年リーバーズ機、1837年ジャカード
 - [特許 US850089「Curtain-rod」（Charles W. Kirsch、1906年出願、1907年4月9日登録）](https://patents.google.com/patent/US850089)：平たい金属板の伸縮式ロッド
 - [Kirsch「About Us」](https://www.kirsch.com/about-us/)：1907年創業、1928年「the first adjustable traverse rod」、1962年の電動トラバースロッド（社史の主張）
 - [コトバンク「几帳」](https://kotobank.jp/word/%E5%87%A0%E5%B8%B3-51019)：デジタル大辞泉「寝殿造りの室内調度で、間仕切りや目隠しに使う屏障具の一」、ブリタニカ国際大百科事典「平安時代に起った障屏具の一つ」

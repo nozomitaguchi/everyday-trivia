@@ -47,3 +47,4 @@ train D4 O3 2026-11-28
 battery D3 O3 2026-11-29
 outlet D4 O3 2026-11-28
 building D4 O3 2026-11-28
+curtain D4 O3 2026-11-28
