@@ -421,6 +421,7 @@ tags: [ジャンル, ...]
 - きほん: [非常口の緑の箱は何？ 光る「誘導灯」と光らない「誘導標識」、一日中ついているわけ（そもそも）](trivia/emergency-exit-basics.md)
 - しくみ: [停電しても非常口のマークが消えないわけ 箱の中の電池と、横の点検スイッチ](trivia/emergency-exit-battery.md)
 - れきし: [走る人の非常口マークは日本生まれ 煙で消える文字から、ソ連案との競争をへて世界の標準へ](trivia/emergency-exit-history.md)
+- ことば: [「非常」は「いつもとちがう」、EXITは「その人が出ていく」（非常口のことば、誘導灯と非常灯はちがうもの）](trivia/emergency-exit-words.md)
 - かたち: [同じ非常口マークなのに大きさがちがうのはなぜ？ A級・B級・C級と「受け持つ距離」](trivia/emergency-exit-sizes.md)
 - しるし: [非常口マークの緑地と白地 「ここが出口」と「出口はこっち」、緑は安全の色](trivia/building-exit-sign-colors.md)
 - ひみつ: [電気がないのに光る、床の近くの非常口マーク 光をためる「蓄光」のひみつ](trivia/emergency-exit-glow.md)
