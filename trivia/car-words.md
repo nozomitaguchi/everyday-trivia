@@ -74,6 +74,20 @@ tags: [のりもの, 自動車, ことば]
 
 {{fig:car-words-car-meanings}}
 
+### 英語では通じない車の言葉
+
+| 日本の言い方 | 英語では |
+|---|---|
+| バックミラー（和製英語） | rearview mirror |
+| フロントガラス（和製。ガラスはオランダ語から） | windshield / windscreen |
+| アクセル | accelerator を短くした形 |
+
+{{fig:car-w-wasei}}
+
+- 「クラクション」は、警笛の商標「クラクソン（Klaxon）」から（デジタル大辞泉）。英語の語源辞典 Etymonline は、1908年からの言葉で、売っていた会社の名前から付いたと言われるが、たぶん会社のほうが警笛の名前から付けられた、としている。商品名がふつうの言葉になった例
+
+{{fig:car-w-klaxon}}
+
 ### みてみよう
 
 - 町の看板や言葉の中の「車」の字をさがして、どれが自動車で、どれが「まわる輪」のほうの意味か、予想して分けてみる。「駐車場」は自動車、「歯車」「風車」は乗りものではなく回る輪のこと
@@ -126,6 +140,10 @@ tags: [のりもの, 自動車, ことば]
 
 {{fig:car-words-carrus}}
 
+「バックミラー」や「フロントガラス」は、にほんで つくった ことば。えいごの くにでは つうじないんだ。
+
+{{fig:car-w-wasei}}
+
 まちで「車」の じを さがして みよう。のりものの こと かな、まわる「わ」の こと かな。くらべて みよう。
 
 {{fig:car-words-look}}
@@ -138,3 +156,8 @@ tags: [のりもの, 自動車, ことば]
 - [Dictionary.com "car"](https://www.dictionary.com/browse/car)：1350〜1400年、中英語 carre、後期ラテン語 carra、ラテン語 carrus（荷車）、ガリア語から、古アイルランド語 carr、自動車・鉄道車両・エレベーターのかご・戦車などの意味
 - [Dictionary.com "automobile"](https://www.dictionary.com/browse/automobile)：1865〜70年、フランス語で「ひとりでに動く（乗りもの）」
 - [トヨタ75年史 自動車の輸入と国産化](https://www.toyota.co.jp/jpn/company/history/75years/text/taking_on_the_automotive_business/chapter2/section1/item3.html)：1898年、パナール・ルバッソールのガソリン車が日本に
+- [コトバンク「バックミラー」（デジタル大辞泉）](https://kotobank.jp/word/%E3%81%B0%E3%81%A4%E3%81%8F%E3%81%BF%E3%82%89%E3%83%BC-3216189)：〈和〉back＋mirror、英語では rearview mirror
+- [コトバンク「フロントガラス」（デジタル大辞泉）](https://kotobank.jp/word/%E3%81%B5%E3%82%8D%E3%82%93%E3%81%A8%E7%A1%9D%E5%AD%90-622862)：〈和〉front＋glas〈オランダ〉、英語では windshield または wind-screen
+- [コトバンク「アクセル」（デジタル大辞泉）](https://kotobank.jp/word/%E3%81%82%E3%81%8F%E3%81%9B%E3%82%8B-3140694)：accelerator の略
+- [コトバンク「クラクション」（デジタル大辞泉・精選版 日本国語大辞典）](https://kotobank.jp/word/%E3%81%8F%E3%82%89%E3%81%8F%E3%81%97%E3%82%88%E3%82%93-3210122)：製造会社の名クラクソンから、もと商標名
+- [Etymonline "klaxon"](https://www.etymonline.com/word/klaxon)：1908年、売った会社の名から付いたと言われるが、たぶん会社が警笛の名から付けられた

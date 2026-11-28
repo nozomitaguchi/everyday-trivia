@@ -64,7 +64,7 @@
       ${T(214, 54, 'てを はなすと', 'tx-s', 'start')}${T(214, 72, 'オンに もどる', 'tx', 'start')}
       <circle class="gray" cx="246" cy="130" r="20"/><circle class="ln thin" cx="246" cy="130" r="20"/>
       ${Array.from({ length: 8 }, (_, k) => `<g transform="rotate(${k * 45} 246 130)"><rect class="gray" x="243" y="104" width="6" height="8"/></g>`).join('')}
-      ${T(246, 172, 'セルモーター', 'tx-s')}${T(246, 188, '（ずっと まわすと いたむ）', 'tx-s')}`,
+      ${T(246, 172, 'セルモーター', 'tx-s')}${T(246, 188, '（ながく まわさない）', 'tx-s')}`,
   };
 
   F['car-key-lock-only'] = {
