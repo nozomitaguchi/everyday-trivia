@@ -53,3 +53,4 @@ road D4 O4 2026-11-28
 lights D4 O3 2026-11-28
 crayon D4 O4 2026-11-28
 mirror D4 O4 2026-11-28
+escalator D4 O4 2026-11-28
