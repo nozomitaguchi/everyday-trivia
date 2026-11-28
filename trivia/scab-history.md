@@ -68,7 +68,7 @@ tags: [からだ, 血, 歴史]
 
 ### 「乾かす」から「しめらせる」へ
 
-- **1962年 ジョージ・ウィンター（イギリス）**：子ブタの皮ふに浅い傷を作り、半分は空気にさらし、半分はフィルムでおおってくらべた。科学雑誌『ネイチャー』で「乾いたかさぶたは、新しい皮ふの広がりをおくらせる」「かさぶたができないようにすると、皮ふの広がりはずっと速くなる」と報告した
+- **1962年 ジョージ・ウィンター（イギリス）**：子ブタの皮ふに浅い傷を作り、半分は空気にさらし、半分はポリエチレンのうすいフィルムでおおってくらべた。科学雑誌『ネイチャー』で「乾いたかさぶたは、新しい皮ふの広がりをおくらせる」「かさぶたができないようにすると、皮ふの広がりはずっと速くなる」と報告した
 
 {{fig:sc-h-winter}}
 
@@ -76,7 +76,7 @@ tags: [からだ, 血, 歴史]
 
 {{fig:sc-h-hinman}}
 
-- **1982〜1983年 ハイドロコロイドのばんそう材**：傷の水けを吸ってゲルになり、しめった状態を保つ「ハイドロコロイド」のばんそう材が、イギリス（1982年、グラニュフレックス）とアメリカ（1983年、デュオダーム）で、コンバテック社から出た
+- **1980年代のはじめ ハイドロコロイドのばんそう材**：傷の水けを吸ってゲルになり、しめった状態を保つ「ハイドロコロイド」のばんそう材を、アメリカの製薬会社E.R.スクイブのコンバテック部門が売り出した。アメリカの食品医薬品局（FDA）への届け出の記録には、1983年5月に「デュオダーム」の名前が残っている
 
 {{fig:sc-h-hydrocolloid}}
 
@@ -173,9 +173,9 @@ tags: [からだ, 血, 歴史]
 - [HistoryofMedicine.com「Paul Oskar Morawitz」](https://historyofmedicine.com/author/d/paul-oskar-morawitz)：「Morawitz perfected observations made earlier by Alexander Schmidt, and described four coagulation factors」
 - [American Society of Hematology「Oscar Ratnoff」](https://www.hematology.org/about/history/legends/oscar-ratnoff-bio)：Ratnoff と Davie が「devised the coagulation waterfall」（Science）、Robert Macfarlane も1964年に Nature に発表
 - [Winter GD「Formation of the scab and the rate of epithelization...」Nature 193:293（1962）](https://link.springer.com/article/10.1038/193293a0)：「epithelization is retarded by the dry scab」「if the formation of the scab is prevented, the rate of epithelization is markedly increased」
-- [Wikipedia「George D. Winter」](https://en.wikipedia.org/wiki/George_D._Winter)：ブタの傷を半分フィルム（polymer film）でおおった
+- [White E「The murky beginnings of the moist wound healing movement」Wounds UK 16(3)（2020）（PDF）](https://wounds-uk.com/wp-content/uploads/2023/02/3daf30bd050035014188aba94e0797c8.pdf)：「Winter described treatment of partial-thickness wounds in pigs, observing an almost 50% increase in the epithelialisation rate for wounds occluded with polyethylene film, as opposed to wounds left to desiccate in the open air」
 - [Hinman CD, Maibach H「Effect of Air Exposure and Occlusion on Experimental Human Skin Wounds」Nature 200:377（1963）](https://www.nature.com/articles/200377a0)：「In the domestic pig they demonstrated that an occlusive dressing doubles the rate of wound re-epithelization when compared with wounds exposed to the air」「we report parallel studies performed in man」
-- [Wikipedia「Hydrocolloid dressing」](https://en.wikipedia.org/wiki/Hydrocolloid_dressing)：「first sold under the brand Granuflex in the United Kingdom in 1982, and then DuoDERM in the United States in 1983」
+- [Ovington LG「Hydrocolloid dressings give good adherence」Wound Care Newsletter（clinician.com）](https://www.clinician.com/articles/36212-hydrocolloid-dressings-give-good-adherence)：「the launch of a hydrocolloid wound dressing in the early 1980s by the ConvaTec division of E.R. Squibb」
 - [FDA 510(k) K830708「DUO DERM FLEX HYDROACTIVE DRESSINGS」](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K830708)：申請者 Convatec, A Division of E.R. Squibb & Sons、1983年5月5日
 - [練馬区観光センター「ねりま人 110 夏井睦」](https://www.nerimakanko.jp/review/nerimabito/110.php)：「1996年から外傷ややけどに有効な『湿潤治療』を提唱」「2001年から『新しい創傷治療』のホームページを立ち上げました」
 - [ウォーカープラス「キズパワーパッド」記事（2016年）](https://www.walkerplus.com/article/85183)：「日本ではジョンソン・エンド・ジョンソンが2004年に初めて、モイストヒーリングができる家庭用絆創膏として『キズパワーパッド』を発売しました」、モイストヒーリングはウィンター博士が1962年に提唱
