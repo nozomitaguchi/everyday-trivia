@@ -68,7 +68,7 @@ tags: [からだ, 血, 歴史]
 
 ### 「乾かす」から「しめらせる」へ
 
-- **1962年 ジョージ・ウィンター（イギリス）**：子ブタの皮ふに浅い傷を作り、半分は空気にさらし、半分はポリエチレンのうすいフィルムでおおってくらべた。科学雑誌『ネイチャー』で「乾いたかさぶたは、新しい皮ふの広がりをおくらせる」「かさぶたができないようにすると、皮ふの広がりはずっと速くなる」と報告した
+- **1962年 ジョージ・ウィンター（イギリス）**：子ブタの皮ふに浅い傷を作り、空気にさらして乾かした傷と、ポリエチレンのうすいフィルムでおおった傷をくらべた。科学雑誌『ネイチャー』で「乾いたかさぶたは、新しい皮ふの広がりをおくらせる」「かさぶたができないようにすると、皮ふの広がりはずっと速くなる」と報告した
 
 {{fig:sc-h-winter}}
 
@@ -76,7 +76,11 @@ tags: [からだ, 血, 歴史]
 
 {{fig:sc-h-hinman}}
 
-- **1980年代のはじめ ハイドロコロイドのばんそう材**：傷の水けを吸ってゲルになり、しめった状態を保つ「ハイドロコロイド」のばんそう材を、アメリカの製薬会社E.R.スクイブのコンバテック部門が売り出した。アメリカの食品医薬品局（FDA）への届け出の記録には、1983年5月に「デュオダーム」の名前が残っている
+- **1960年代 ハイドロコロイドのもと**：もとは傷のための発明ではなかった。アメリカの製薬会社E.R.スクイブ・アンド・サンズの研究者ジェームズ・チェンが1960年代に、水けを吸う「ハイドロコロイド」の医療用の粘着材を作った。はじめは歯の手術に使うもので、1967年に特許になった。1978年にスクイブのコンバテック部門ができ、まずこの技術で皮ふを守るシート（ストーマヘーシブ）を出した
+
+{{fig:sc-h-chen}}
+
+- **1980年代のはじめ ハイドロコロイドのばんそう材**：コンバテック部門は、同じ技術で傷のためのばんそう材を売り出した。アメリカの食品医薬品局（FDA）の記録には、1982年10月に「デュオダーム」の粒、1983年5月にデュオダームのばんそう材の名前が残っている。ハイドロコロイドは傷の水け（しみ出る液）を吸うと、やわらかくしめったゲルになり、傷をしめった状態に保つ
 
 {{fig:sc-h-hydrocolloid}}
 
@@ -176,6 +180,9 @@ tags: [からだ, 血, 歴史]
 - [White E「The murky beginnings of the moist wound healing movement」Wounds UK 16(3)（2020）（PDF）](https://wounds-uk.com/wp-content/uploads/2023/02/3daf30bd050035014188aba94e0797c8.pdf)：「Winter described treatment of partial-thickness wounds in pigs, observing an almost 50% increase in the epithelialisation rate for wounds occluded with polyethylene film, as opposed to wounds left to desiccate in the open air」
 - [Hinman CD, Maibach H「Effect of Air Exposure and Occlusion on Experimental Human Skin Wounds」Nature 200:377（1963）](https://www.nature.com/articles/200377a0)：「In the domestic pig they demonstrated that an occlusive dressing doubles the rate of wound re-epithelization when compared with wounds exposed to the air」「we report parallel studies performed in man」
 - [Ovington LG「Hydrocolloid dressings give good adherence」Wound Care Newsletter（clinician.com）](https://www.clinician.com/articles/36212-hydrocolloid-dressings-give-good-adherence)：「the launch of a hydrocolloid wound dressing in the early 1980s by the ConvaTec division of E.R. Squibb」
+- [Convatec「Our history」](https://www.convatecgroup.com/about-us/our-history)：「Dr. James Chen of E.R. Squibb & Sons in the 1960s」「the first hydrocolloid medical adhesive for use in dental surgery, which was granted a patent in 1967」「the Stomahesive® skin barrier, launched after Convatec was founded in 1978」
+- [Medical Design Briefs「Hydrocolloid Innovation: Past, Present & Future」（2021）](https://www.medicaldesignbriefs.com/component/content/article/40041-hydrocolloid-innovation-past-present-future)：「During absorption, the particles in the hydrocolloid form a soft, moist gel」「hydrocolloids help to create a moist wound healing environment」
+- [FDA 510(k) K821655「DUODERM HYDROACTIVE GRANULES」](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K821655)：申請者 Convatec, A Division of E.R. Squibb & Sons、決定 1982年10月13日
 - [FDA 510(k) K830708「DUO DERM FLEX HYDROACTIVE DRESSINGS」](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K830708)：申請者 Convatec, A Division of E.R. Squibb & Sons、1983年5月5日
 - [練馬区観光センター「ねりま人 110 夏井睦」](https://www.nerimakanko.jp/review/nerimabito/110.php)：「1996年から外傷ややけどに有効な『湿潤治療』を提唱」「2001年から『新しい創傷治療』のホームページを立ち上げました」
 - [ウォーカープラス「キズパワーパッド」記事（2016年）](https://www.walkerplus.com/article/85183)：「日本ではジョンソン・エンド・ジョンソンが2004年に初めて、モイストヒーリングができる家庭用絆創膏として『キズパワーパッド』を発売しました」、モイストヒーリングはウィンター博士が1962年に提唱

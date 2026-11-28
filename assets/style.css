@@ -420,9 +420,9 @@ main:focus, main:focus-visible { outline: none; }
 .look { margin: var(--space-5) 0 var(--space-2); padding: var(--space-4) var(--space-4) var(--space-2); border-radius: var(--radius); background: var(--accent-soft); }
 .look > h3, .look > h4 { margin-top: 0; border-left-color: var(--accent); }
 .look > h4::before { background: var(--accent); }
-.look .fig { background: var(--fig-paper); }
+.look .fig { background: var(--fig-paper); --card: var(--fig-paper); }
 .look a { color: color-mix(in srgb, var(--accent-ink) 82%, var(--ink)); }
-@media (prefers-color-scheme: dark) { .look .fig { background: color-mix(in srgb, #fffaf0 80%, #1b1a17); } }
+@media (prefers-color-scheme: dark) { .look .fig { background: color-mix(in srgb, #fffaf0 80%, #1b1a17); --card: color-mix(in srgb, #fffaf0 80%, #1b1a17); } }
 
 /* kid text is written with spaces between phrases; break lines only there */
 .level-small .body, .level-kid .body, .body.level-small, .body.level-kid { word-break: keep-all; overflow-wrap: anywhere; line-break: strict; }
@@ -593,9 +593,9 @@ html[data-level="small"] h1, html[data-level="small"] h2 { font-weight: 700; }
   --f-pink: #e3aab2; --f-purple: #8f83bf; --f-brown: #b0835a; --f-pale: #f0e2b0; --f-glass: #cde2e8;
   color: var(--fig-ink);
 }
-.fig { margin: var(--space-5) 0; padding: var(--space-4) var(--space-3); background: #f6efe1; border-radius: var(--radius); }
+.fig { margin: var(--space-5) 0; padding: var(--space-4) var(--space-3); background: #f6efe1; --card: #f6efe1; border-radius: var(--radius); }
 @media (prefers-color-scheme: dark) {
-  .fig { background: color-mix(in srgb, #f6efe1 80%, #1b1a17); }
+  .fig { background: color-mix(in srgb, #f6efe1 80%, #1b1a17); --card: color-mix(in srgb, #f6efe1 80%, #1b1a17); }
   .fig, .cover { --fig-muted: #4d4b44; --paper-soft: #ece4d3; }
 }
 .fig svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; overflow: visible; }
