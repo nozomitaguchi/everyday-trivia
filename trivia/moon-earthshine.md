@@ -65,6 +65,10 @@ NASA によると、地球照がいちばん見やすいのは新月のころで
 
 {{fig:mn-es-albedo30}}
 
+- **はじめて数字ではかったのは、20世紀のはじめのフランスの天文学者アンドレ・ダンジョン**。その方法は50年近く使われずにいて、1991年の論文でふたたび取り上げられた。ビッグベアの観測も、月のどこをはかるかはダンジョンの選び方にならっている
+
+{{fig:mn-es-danjon}}
+
 - **アメリカ・カリフォルニア州のビッグベア太陽観測所**で、1998〜2017年の20年間、月の暗い部分の明るさ（地球照）をはかり続けた。アメリカのフィリップ・グッドさんや、スペインのカナリア天体物理研究所のパジェさんたちのチームで、2021年に論文になった
 
 {{fig:mn-es-bigbear}}
@@ -76,6 +80,10 @@ NASA によると、地球照がいちばん見やすいのは新月のころで
 - **原因は雲**。人工衛星（NASA の CERES）の観測では、アメリカ大陸の西の東太平洋で、日光をよくはね返す低い雲がへっていた。そこは海の水温が上がっていた場所だった。太陽の明るさの変化とは関係がなかった
 
 {{fig:mn-es-clouds}}
+
+- **地球照で、植物までわかる**。2012年、ヨーロッパ南天天文台（ESO）のマイケル・ステルツィクたちは、チリの超大型望遠鏡VLTで地球照の光を色ごとに分け、光の「かたより（偏光）」を調べた。そこから、地球の空に雲があること、表面の一部が海であること、植物があることを読みとった。月を「大きな鏡」にして、地球を遠くの惑星のように見たもので、太陽系の外の惑星で生き物をさがすときのお手本にするためだった
+
+{{fig:mn-es-life}}
 
 ### みてみよう
 
@@ -127,6 +135,10 @@ NASA によると、地球照がいちばん見やすいのは新月のころで
 
 {{fig:mn-es-clouds}}
 
+ちきゅうに くさや 木が ある ことも、この ひかりで わかるんだよ。
+
+{{fig:mn-es-life}}
+
 ひの いりの すこし あと、にしの ひくい そらを みよう。あかるい ところと くらい ところを くらべて みよう。
 
 {{fig:mn-es-when}}
@@ -139,4 +151,7 @@ NASA によると、地球照がいちばん見やすいのは新月のころで
 - [Paolo Molaro「On the Earthshine depicted in Galileo's watercolors of the Moon」（arXiv:1707.05314、2017年）](https://arxiv.org/abs/1707.05314)：レオナルドは1506〜1509年のノートに書いた、サルピの1578〜1583年の覚え書き「the Earth gives more light to the Moon than does the Moon to the Earth」、ケプラーの1604年の『光学』がメストリンの1596年の説明（地球で反射した日光が月面を照らす）を紹介、ガリレオの水彩画は1609年11月30日からの観察、『星界の報告』（1610年）の「this secondary light of the Moon is greater according as the Moon is closer to the Sun」「when the Moon is within sixty degrees of the Sun it shines remarkably, even in twilight」、地球照は三日月で強く半月のころ弱い
 - [AGU（アメリカ地球物理学連合）「Earth is dimming due to climate change」（2021年9月30日）](https://news.agu.org/press-release/earth-is-dimming-due-to-climate-change)：「Earth reflects about 30% of the sunlight that shines on it」、ビッグベア太陽観測所の1998〜2017年の地球照の記録、「about half a watt less light per square meter than it was 20 years ago」「most of the drop occurring in the last three years」「0.5% decrease in the Earth's reflectance」、東太平洋の低い雲の減少（CERES）、海面水温の上昇、太陽の明るさの変化とは相関なし、著者 Philip Goode、E. Pallé ほか
 - [Goode ほか「Earth's Albedo 1998–2017 as Measured From Earthshine」（Geophysical Research Letters、2021年、NASA ADS）](https://ui.adsabs.harvard.edu/abs/2021GeoRL..4894888G/abstract)：「we measured from Big Bear Solar Observatory between 1998 and 2017」「∼0.5 W/m2 decline in the global albedo over the two decades」「no correlation between the changes in the terrestrial albedo and measures of solar activity」
+- [Caltech News「Scientists watch dark side of the moon to monitor Earth's climate」（2001年4月17日）](https://www.caltech.edu/about/news/scientists-watch-dark-side-moon-monitor-earths-climate-472)：「In the early 20th century, the French astronomer André-Louis Danjon undertook the first quantitative observations of earthshine」、その方法は「lay dormant for nearly 50 years」で、1991年の Koonin の論文まで
+- [Big Bear Solar Observatory「Earthshine Project」](https://bbso.njit.edu/np/es.html)：「In the observations of the moon we were guided by the fiducial choices of Danjon a century ago」「The global albedo value is ∼0.3 in the visible」
+- [ESO プレスリリース eso1210「VLT Rediscovers Life on Earth」（2012年2月29日）](https://eso.org/public/news/eso1210/)：Michael Sterzik ら、VLT の FORS2 による spectropolarimetry、「the Earth's atmosphere is partly cloudy」「part of its surface is covered by oceans」「there is vegetation present」「The lunar surface acts as a giant mirror」、太陽系外惑星で生命をさがすときの基準にする。論文は Nature 2012年3月1日号
 - [Science@NASA「Leonardo's Earthshine」（2005年、UNT ウェブアーカイブ）](https://webarchive.library.unt.edu/eot2008/20090826110250/http://science.nasa.gov/headlines/y2005/04oct_leonardo.htm)：「In Leonardo's Codex Leicester, circa 1510, there is a page entitled "Of the Moon: No Solid Body is Lighter than Air."」「that was due to sunlight bouncing off Earth's oceans and, in turn, hitting the Moon」、1506〜1510年に書かれた

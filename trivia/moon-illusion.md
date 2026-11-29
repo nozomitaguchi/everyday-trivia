@@ -63,6 +63,10 @@ NASA によると、地平線の月が大きく見えるのは、空気や光の
 
 {{fig:mn-ill-terrain}}
 
+- **ポンゾ錯視**：NASA は、約100年前に見つかった「ポンゾ錯視」で、このさっかくのしくみを説明している。線路のように遠くでせまくなる2本の線のあいだに、同じ長さの棒を2本置くと、せまいほう（奥）の棒が長く見える。絵の遠近法と同じしくみで、地平線の月も、遠くに続く地面の上にあるので大きく見える。NASA は、ためし方として、紙の筒を通して月を見る（まわりの景色をかくす）ことや、かがんで足のあいだから後ろの月を見ることをすすめている。こうすると月はさっきほど大きく見えない
+
+{{fig:mn-ill-ponzo}}
+
 ### オレンジに見えるわけ
 
 地平線近くの月が赤っぽく見えるのは、朝日や夕日が赤く見えるのと同じ理由。月の光が空気の中を長く通るあいだに、青い光は赤い光よりちらばりやすいので、ちらされて減り、赤っぽい光が多く残って目に届く。
@@ -83,9 +87,11 @@ NASA によると、地平線の月が大きく見えるのは、空気や光の
 
 ### みてみよう
 
-上ったばかりの大きく見える月を見たら、うでをいっぱいにのばして、人さし指のつめと大きさをくらべる。NASA によると、つめと月はだいたい同じ大きさ。2〜3時間たって月が高く上ったら、もう一度つめとくらべて、大きさが変わったかを確かめる。予想してからくらべると面白い。
+上ったばかりの大きく見える月を見たら、うでをいっぱいにのばして、人さし指のつめと大きさをくらべる。NASA によると、つめと月はだいたい同じ大きさ。2〜3時間たって月が高く上ったら、もう一度つめとくらべて、大きさが変わったかを確かめる。予想してからくらべると面白い。次に、紙を丸めた筒を通して地平線の月だけを見て、景色といっしょに見たときと大きさの感じがちがうかをくらべる。同じしくみは月のほかでも起きる。上のポンゾ錯視の図の2本の赤い棒も、どちらが長く見えるか予想してから、指で長さをはかって確かめる。
 
 {{fig:mn-look-illusion}}
+
+{{fig:mn-ill-tube}}
 
 ## 3〜5歳むけ
 
@@ -137,7 +143,7 @@ NASA によると、地平線の月が大きく見えるのは、空気や光の
 
 ## 出典
 
-- [NASA Science「The Moon Illusion: Why Does the Moon Look So Big Sometimes?」](https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/)：「The Moon's seeming bigness is an actual illusion, rather than an effect of our atmosphere or some other physics」「Photographs prove that the Moon is the same width near the horizon as when it's high in the sky」「we still don't have a rock-solid scientific explanation for it」、人さし指のつめと月は「about the same size」
+- [NASA Science「The Moon Illusion: Why Does the Moon Look So Big Sometimes?」](https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/)：「The Moon's seeming bigness is an actual illusion, rather than an effect of our atmosphere or some other physics」「Photographs prove that the Moon is the same width near the horizon as when it's high in the sky」「we still don't have a rock-solid scientific explanation for it」、「There's an effect discovered a century ago called the Ponzo illusion」（線路のように集まる2本の線と同じ長さの2本の棒、絵の遠近法と関係）、「bend over and look backward between your legs」「try looking at the Moon through a paper tube」、人さし指のつめと月は「about the same size」
 - [NASA「Why Does the Moon Look Larger at the Horizon? We Asked a NASA Scientist: Episode 50」](https://nasa.gov/general/why-does-the-moon-look-larger-at-the-horizon-we-asked-a-nasa-scientist-episode-50)：「And the Moon's not closer to us at the horizon. It's about 1.5 percent farther away.」「atmospheric refraction squashes it a little bit」
 - [Helen E. Ross「The Sun/Moon Illusion in a Medieval Irish Astronomical Tract」（Vision 3巻3号 39、2019年）](https://www.mdpi.com/2411-5150/3/3/39)：昔は空気の屈折のせいとされたが「this cannot be correct」、拡大は「only occurs when looking from a thin to a denser medium」、アリストテレス（紀元前4世紀）、プトレマイオス『アルマゲスト』（ca. AD 142）、クレオメデス（ca. AD 200）の霧で遠く見える説、イブン・アル＝ハイサム（ca. 1039）がプトレマイオスを批判し平たいドームの説明を書いた、13世紀にロジャー・ベーコンらがくりかえした、屈折は地平線の太陽を楕円にし少し小さくする、実験的研究は1900年代初め、「There is currently no final agreed explanation」、地形が見えることがもっとも大事な要因
 - [Lloyd Kaufman, James H. Kaufman「Explaining the moon illusion」（PNAS 97巻1号 500–505ページ、2000年）](https://pmc.ncbi.nlm.nih.gov/articles/PMC26692)：地平線の月は「may appear to be nearly twice the diameter of the elevated moon」、立体視の装置で月を見せ半分の距離に月を置かせる実験、地平線の月36.17m・45度の月8.62mで「approximately 4.2 times farther」、「Nine of 10 subjects described the larger moon as closer」、「size-distance paradox」
