@@ -58,13 +58,21 @@ tags: [おうちのなか, 素材, しくみ]
 
 {{fig:vz-migrate}}
 
-- 可塑剤がぬけると、塩ビはもとのかたくてもろい状態にもどり、縮んだりゆがんだりする。博物館でプラスチックの資料を守る人たちにとっても、よく知られた問題
+- 可塑剤がぬけると、塩ビはもとのかたくてもろい状態にもどっていく。博物館のプラスチック資料を調べた2020年の論文（King ほか、Heritage Science）は、可塑剤が移ると「もろくなる」「寸法が変わる」「重さがへる」「ゆがむ」といった大きな変化が起きる、とまとめている。可塑剤と塩ビのあいだには化学結合（共有結合）がなく、分子どうしの引き合いだけでとどまっているから
 
 {{fig:vz-shrink}}
+
+- 表面に出てきた可塑剤は、うすい油の膜になる。博物館の人たちは「汗をかく（sweating）」「泣く（weeping）」とよぶ。同じ論文が引くヨーロッパの調査（POPART）では、塩ビの資料のうち23％に「汗」や「べたつき」が見つかった。ほこりがつきやすくなるのも、このべたつきのせい（Bujok ほか、2025）
+
+{{fig:vz-sticky}}
 
 - 出ていった可塑剤が、となりのものを変形させることもある。プラスチックの消しゴムがポリスチレンの定規やふでばこにくっつくのはこれ（→[消しゴムのネタ](vinyl-eraser.md)）。だから可塑剤には「移らないこと」「表面ににじみ出ないこと」が求められる
 
 {{fig:vz-neighbor}}
+
+- 博物館でも同じことが起きる。塩ビの資料から出たDEHPが、資料をのせてしまっておいたポリエチレン（低密度ポリエチレン）のトレーにしみこんでやわらかくし、元にもどらない傷みを起こした例が報告されている。だから、ちがう材料のものはいっしょにしまわないように、と論文はすすめている（→[ポリエチレンの低密度と高密度](polyethylene-hdpe-ldpe.md)）
+
+{{fig:vz-tray}}
 
 ### きまり：口に入れるおもちゃ
 
@@ -162,7 +170,8 @@ tags: [おうちのなか, 素材, しくみ]
 - [厚生労働省 DINPの規格基準設定に関する報告書案（資料2-4）](https://www.mhlw.go.jp/content/11130500/000718943.pdf)：2013年のDINPは国内可塑剤生産の約25％でDEHPに次ぐ
 - [可塑剤工業会 厚生労働省検討会資料（2017年1月）](https://www.mhlw.go.jp/file/05-Shingikai-11121000-Iyakushokuhinkyoku-Soumuka/0000148824.pdf)：2015年のDEHPの用途（床材23.6、壁紙15.0、フィルム・シート14.7、電線被覆11.4 など）、国内塩ビ約100万トン（2012年）のうち軟質が約45％
 - [甲南大学 研究資料](https://www.konan-u.ac.jp/front/wp/wp-content/uploads/e32151738ed7cd7e7bcebb9dc01e8fe6.pdf)：汎用の可塑剤は低分子化合物なので徐々に表面に移行して材料の劣化につながる
-- [Wikipedia Conservation and restoration of plastic objects](https://en.wikipedia.org/wiki/Conservation_and_restoration_of_plastic_objects)：可塑剤が表面へ移って失われると、もろい状態にもどり縮んだりゆがんだりし、近くのものを変形させることがある
+- [King, Grau-Bové, Curran「Plasticiser loss in heritage collections: its prevalence, cause, effect, and methods for analysis」Heritage Science 8, 123（2020）](https://doi.org/10.1186/s40494-020-00466-0)：外部可塑剤と高分子のあいだに共有結合はない。表面に移って残るか、まわりへ蒸発する。もろくなる・寸法の変化・重さの減少・ゆがみ。表面の油の膜を weeping・sweating とよぶ。POPART の調査で塩ビ資料の23％に sweating・sticky surface。PVC 資料から DEHP が移って保管用の LDPE トレーを可塑化し、元にもどらない傷みを起こした。ちがう材料をいっしょにしまわない
+- [Bujok ほか「Migration of phthalate plasticisers in heritage objects made of poly(vinyl chloride): mechanical and environmental aspects」arXiv:2501.05090（2025）](https://arxiv.org/abs/2501.05090)：表面の層がかたくもろくなる。しみ出しで表面がべたつき、ほこりがつきやすくなる
 - [厚生労働省 平成14年告示第267号](https://www.mhlw.go.jp/topics/bukyoku/iyaku/kigu/dl/1.pdf)：油脂・脂肪性食品にふれる器具・容器包装に DEHP を原材料とした塩ビを主成分とする合成樹脂を使ってはならない
 - [厚生労働省 おもちゃの規格基準改正（平成22年告示第336号）](https://www.mhlw.go.jp/topics/yunyu/other/2010/dl/100906-1.pdf)
 - [厚生労働省 おもちゃのフタル酸エステル規制 Q&A（2010年11月11日）](https://www.mhlw.go.jp/topics/bukyoku/iyaku/kigu/dl/101111-1.pdf)：指定おもちゃの可塑化された材料の部分に DBP・DEHP・BBP 0.1％超は禁止、乳幼児が口に接触することを本質とするおもちゃの口にふれる部分に DIDP・DINP・DNOP 0.1％超は禁止
