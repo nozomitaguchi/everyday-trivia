@@ -29,7 +29,7 @@ nails-and-hair D4 O4 2026-11-24
 pencil D4 O4 2026-11-28
 pill-bug D4 O3 2026-11-28
 car D4 O4 2026-11-28
-straw D3 O3 2026-11-28
+straw D4 O3 2026-11-29
 tape D4 O3 2026-11-29
 coin D4 O3 2026-11-28
 ambulance D3 O3 2026-11-29
