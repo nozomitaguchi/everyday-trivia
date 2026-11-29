@@ -71,12 +71,9 @@ bandage D4 O3 2026-11-29
 photo D4 O3 2026-11-29
 body-fat D4 O3 2026-11-29
 plate D4 O4 2026-11-29
-<<<<<<< Updated upstream
 stairs D4 O4 2026-11-29
 tofu D4 O4 2026-11-29
 ketchup D4 O4 2026-11-29
 tummy-rumble D4 O3 2026-11-29
 station D4 O4 2026-11-29
-=======
 vinyl D4 O4 2026-11-29
->>>>>>> Stashed changes
