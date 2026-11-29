@@ -6,7 +6,7 @@ tags: [まちのなか, 階段, 法令, しくみ]
 
 ## 見るとわかること
 
-学校の階段は低くて奥行きがあり、家の階段は高くて奥行きがせまい。これは気まぐれではなく、建築基準法施行令第23条が、建物の使い道ごとに「1段の高さ（けあげ）の上限」と「奥行き（踏面）の下限」を決めているから。そのうえ、1670〜80年代のフランスから、「段の高さ2つぶんと奥行きを足すと、人の歩はばになるのがよい」という目安が受けつがれている。
+学校の階段は低くて奥行きがあり、家の階段は高くて奥行きがせまい。これは気まぐれではなく、建築基準法施行令第23条が、建物の使い道ごとに「1段の高さ（けあげ）の上限」と「奥行き（踏面）の下限」を決めているから（けあげと踏面が階段のどこかは[階段とは何か](stairs-basics.md)）。そのうえ、1670〜80年代のフランスから、「段の高さ2つぶんと奥行きを足すと、人の歩はばになるのがよい」という目安が受けつがれている。
 
 ## なぜそうなっているか
 
@@ -42,17 +42,17 @@ tags: [まちのなか, 階段, 法令, しくみ]
 
 {{fig:st-16cm-unknown}}
 
-- 2014年（平成26年）7月1日からは、階段の両側に手すりをつけ、踏面をすべりにくくすれば、小学校の階段も「けあげ18cm以下・踏面26cm以上」でよくなった（国土交通省告示第709号）
+- 2014年（平成26年）7月1日からは、階段の両側に手すりをつけ、踏面をすべりにくくすれば、小学校の階段も「けあげ18cm以下・踏面26cm以上」でよくなった（国土交通省告示第709号）。段を少し高くするかわりに、つかまる所（[階段の手すり](handrail-braille.md)）とすべり止め（[段鼻のすべり止め](stairs-nosing.md)）で安全をおぎなう、という考え方
 
 {{fig:st-2014}}
 
 ### 「2段の高さ＋奥行き＝歩はば」の目安
 
-- フランスの建築家フランソワ・ブロンデルは、1675〜1683年に出した『建築教程（クール・ダルシテクチュール）』で、「平らなところを楽に歩く人の一歩は2ピエ、つまり24プス」、はしごをまっすぐ登る人の一歩の高さは「1ピエ、12プス」と書いた
+- フランスの建築家フランソワ・ブロンデルは、王立建築アカデミーでの講義をまとめた全5部の本『建築教程（クール・ダルシテクチュール）』（第1部は1675年、第2〜5部は1683年）で、「平らなところを楽に歩く人の一歩は2ピエ、つまり24プス」、はしごをまっすぐ登る人の一歩の高さは「1ピエ、12プス」と書いた
 
 {{fig:st-blondel}}
 
-- 平らに歩く一歩が24プスで、まっすぐ上に上がる一歩は12プス。ここから「けあげ×2＋踏面＝24プス」という目安が生まれた。ブロンデル自身は式の形では書いていない。当時のフランスの1プスは約2.7cmなので、24プスは約65cm
+- 平らに歩く一歩が24プスで、まっすぐ上に上がる一歩は12プス。ここから「けあげ×2＋踏面＝24プス」という目安が生まれた。ブロンデル自身は式の形では書いていない。当時のフランスの1プスは約2.7cmなので、24プスは約65cm（ブロンデルが階段の歴史のどこにいるかは[階段の歴史](stairs-history.md)）
 
 {{fig:st-formula}}
 
@@ -78,7 +78,7 @@ tags: [まちのなか, 階段, 法令, しくみ]
 
 ### みてみよう
 
-- 学校や駅の階段と家の階段で、1段の高さを予想してから横から見くらべる。どちらが高い？ 奥行きは足の大きさにくらべてどうか、つま先とかかとの位置を見る（見るときは手すりのそばで、止まってから）。神社の石段や公園の階段も、同じように「高さ2つぶん＋奥行き」がふつうの一歩に近いかどうか、という目で見てみる
+- 学校や駅の階段と家の階段で、1段の高さを予想してから横から見くらべる。どちらが高い？ 奥行きは足の大きさにくらべてどうか、つま先とかかとの位置を見る（見るときは手すりのそばで、止まってから）。神社の石段や公園の階段も、同じように「高さ2つぶん＋奥行き」がふつうの一歩に近いかどうか、という目で見てみる。「人の体の寸法から数字を決める」見方は、高さのちがう2本の[手すり](handrail-braille.md)にも使える
 
 {{fig:st-look-rise}}
 
@@ -132,7 +132,8 @@ tags: [まちのなか, 階段, 法令, しくみ]
 - [国土交通省告示第709号（平成26年）（PDF）](https://www.mlit.go.jp/common/001051064.pdf)：「百四十センチメートル以上、十八センチメートル以下及び二十六センチメートル以上」「階段の両側に、手すりを設けたもの」「粗面とし、又は滑りにくい材料で仕上げたもの」「平成二十六年七月一日から施行する。」
 - [Gedimat「Le bon plan et les calculs pour poser un escalier」](https://mamaisondeaaz.gedimat.fr/article/841/142-le-bon-plan-et-les-calculs-pour-poser-un-escalier.htm)：ブロンデル『建築教程』第5部「La longueur du pas aisé d'un Homme qui marche de niveau est de deux pieds, c'est-à-dire de 24 pouces」。王の1ピエ約32.484cm、1プス約2.707cm。2h＋gは58〜64cmが楽な範囲
 - [Practical Architecture「The Geometry of a Comfortable Staircase」](https://www.practicalarchitecture.com/blog/the-geometry-of-a-comfortable-staircase)：ブロンデルの英訳「the height of the step of a man who climbs a ladder erected is only a foot or twelve inches」。ブロンデルは式を書いておらず、2R＋T＝24は彼の考えから導かれたもの
-- [Wikipedia「François Blondel」](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Blondel)：『建築教程』第1部は1675年、第2〜6部は1683年
+- [CCA（カナダ建築センター）図書館「Cours d'architecture enseigné dans l'Academie royale d'architecture」](https://www.cca.qc.ca/en/search/details/library/publication/272565645)：「Premiere[-cinquième] partie」「5 pts. in 3 v.」、出版「[1675-1683]」、「Pts. 2-3 have imprint: A Paris : Chez l'auteur ..., M. DC. LXXXIII [1683]; pts. 4-5 have imprint: ... M. DC. LXXXIII [1683]」
+- [Architectura（トゥール大学ルネサンス高等研究センター）「Cours d'architecture」](https://architectura.univ-tours.fr/?p=13759)：「Paris, P. Aubouin & F. Clousier, 1675-1683」「The first volume, published in 1675」「the second and third volumes, published in 1683」
 - [Wikisource 1911 Encyclopædia Britannica「Staircase」](https://kwx.liehendr.com/content/wikisource_en_all_maxi_2022-09/A/1911_Encyclop%C3%A6dia_Britannica/Staircase)：「His formula is applicable to very large buildings but not to ordinary dwellings.」
 - [BauNetz Wissen「Stufen: Definition, Begriffe und Regeln」](https://www.baunetzwissen.de/drucken/stufen-definition-begriffe-und-regeln-3352555)：Schrittmaßregel「2s + a = 63 cm (bzw. 65 cm)」
 - [国土交通省 バリアフリー整備ガイドライン 旅客施設編 第2部1.（PDF）](https://www.mlit.go.jp/sogoseisaku/barrierfree/content/001913507.pdf)：階段の蹴上げ16cm程度以下、踏面30cm程度以上の目安
