@@ -72,7 +72,7 @@ tags: [からだ, おなかの おと, 歴史]
 
 ### 合図のホルモンと、日本の研究者
 
-- 腸のホルモン「モチリン」は、カナダの**ブラウン**たちが、別のホルモン（セクレチン）を取り出す途中で見つけた。1977年、群馬大学の**伊藤漸**たちは、犬で、食事と食事のあいだは血の中のモチリンが高く、食べると下がり、モチリンが胃の空腹の動きを動かしていると示した
+- 腸のホルモン「モチリン」は、1971年にカナダの生理学の学術誌に「ブタの小腸の粘膜からとった、胃の動きを強めるポリペプチド（アミノ酸がつながったもの）」として、さらにくわしく取り出した報告がのっている。1977年、群馬大学の**伊藤漸**たちは、犬で、食事と食事のあいだは血の中のモチリンが高く、食べると下がり、モチリンが胃の空腹の動きを動かしていると示した
 
 {{fig:trh-motilin}}
 
@@ -182,7 +182,8 @@ tags: [からだ, おなかの おと, 歴史]
 - [A migrating electric complex of canine small intestine（Mayo Clinic の研究業績）](https://mayoclinic.elsevierpure.com/en/publications/a-migrating-electric-complex-of-canine-small-intestine/fingerprints/)
 - [Code & Marlett 1975, The interdigestive myo-electric complex of the stomach and small bowel of dogs（J Physiol）](https://wikidp.org/Q51673854)
 - [Vantrappen et al. 1977（J Clin Invest）](https://www.jci.org/articles/view/108740)
-- [Motilin（Wikipedia）](https://en.wikipedia.org/wiki/Motilin)
+- [The Further Purification of Motilin, a Gastric Motor Activity Stimulating Polypeptide from the Mucosa of the Small Intestine of Hogs（Canadian Journal of Physiology and Pharmacology, 1971）](https://cdnsciencepub.com/doi/10.1139/y71-047)
+- [同じ論文（PubMed 4941085）](https://pubmed.ncbi.nlm.nih.gov/4941085/)
 - [伊藤漸ほか 1977（日本消化器病学会雑誌 74巻9号）](https://www.jstage.jst.go.jp/article/nisshoshi1964/74/9/74_9_1166/_article/-char/en)
 - [伊藤漸 1996, エリスロマイシン誘導体についての論文（World Journal of Gastroenterology）](https://www.wjgnet.com/1007-9327/full/v2/iSuppl1/32.htm)
 - [Erythromycin 1984 の論文を引用した論文（World Journal of Gastroenterology）](https://www.wjgnet.com/1007-9327/full/v4/i3/275.htm)

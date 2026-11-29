@@ -58,7 +58,7 @@ tags: [からだ, おなかの おと, ことば]
 
 {{fig:trw-fukumei}}
 
-- 英語の医学のことばは **borborygmus**（ボルボリグムス、ふくすうは borborygmi）。古代ギリシャ語の「ゴロゴロ鳴る」という動詞 borboryzein から来ていて、その動詞は、おなかの音をまねて作られたと考えられている。英語では1700年代のはじめから使われている。ふだんの英語では「おなかがうなる（growl）」「ゴロゴロいう（rumble）」と言う
+- 英語の医学のことばは **borborygmus**（ボルボリグムス、ふくすうは borborygmi）。古代ギリシャ語の「ゴロゴロ鳴る」という動詞 borboryzein から来ていて、その動詞は、おなかの音をまねて作られたと考えられている。英語では1700年代のはじめから使われている
 
 {{fig:trw-borbo}}
 
@@ -135,5 +135,4 @@ tags: [からだ, おなかの おと, ことば]
 - [腹鳴（コトバンク）](https://kotobank.jp/word/%E8%85%B9%E9%B3%B4-617545)
 - [腸音（コトバンク：改訂新版 世界大百科事典「聴診」）](https://kotobank.jp/word/%E8%85%B8%E9%9F%B3-1367575)
 - [borborygmus（Merriam-Webster, Word of the Day）](https://www.merriam-webster.com/word-of-the-day/borborygmus-2012-06-24)
-- [Stomach rumble（Wikipedia）](https://en.wikipedia.org/wiki/Stomach_rumble)
 - [聴診器（コトバンク）](https://kotobank.jp/word/%E8%81%B4%E8%A8%BA%E5%99%A8-97939)
