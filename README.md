@@ -574,7 +574,11 @@ tags: [ジャンル, ...]
 - しくみ: [葉っぱは、どうして秋になると赤や黄色になるのか（緑にかくれていた黄色と、秋に新しくつくる赤、日なたの葉だけ赤いわけ）](trivia/autumn-leaves-color.md)
 
 #### たんぽぽ {dandelion}
+- きほん: [タンポポとは何か、1つの花に見えるのは小さな花の集まり（そもそも）](trivia/dandelion-basics.md)
 - しくみ: [タンポポのわたげは、どうして遠くまで飛べるのか（すきまだらけの毛と、上に浮かぶ空気の輪）](trivia/dandelion-seed-flight.md)
+- れきし: [タンポポの歴史、明治に来た西洋のタンポポ、「花粉なしでたねができる」発見、雑種が見つかるまで](trivia/dandelion-history.md)
+- ことば: [「タンポポ」は鼓の音？ 平安時代の名前「タナ」、漢字の「蒲公英」、dandelionは「ライオンの歯」](trivia/dandelion-words.md)
+- かたち: [道ばたのタンポポは「日本の」か「西洋の」か、見分けるところと、見た目では見分けられない雑種](trivia/dandelion-native-vs-alien.md)
 
 #### はち {bee}
 - かたち: [ハチの巣はなぜ六角形なのか（すき間なく並び、壁のろうが少なくてすむ形と、どうやって六角形になるかの研究）](trivia/bee-honeycomb-hexagon.md)
