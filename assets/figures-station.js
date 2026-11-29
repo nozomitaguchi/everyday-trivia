@@ -247,6 +247,20 @@
       ${eye(60, 46)}${A('M76 54l30 30')}${q(250, 50)}
       ${T(160, 40, 'せんは どっち？', 'tx')}`,
   };
+  F['st-in-look-street'] = {
+    alt: 'えきをでたら、ほどうのきいろいせんのブロックが、おうだんほどうのてまえでぶつぶつのブロックにかわり、そのさきのおうだんほどうのまんなかにしろいでこぼこのおびがつづくかを、めでおう',
+    box: '0 0 320 210',
+    svg: `
+      <rect class="pale" x="0" y="0" width="110" height="210"/>
+      <rect class="gray" x="110" y="0" width="210" height="210" opacity=".55"/>
+      ${[0, 1, 2].map(i => `<rect class="yellow" x="${4 + i * 26}" y="112" width="24" height="24"/><path class="ln thin" d="M${7 + i * 26} 118h18M${7 + i * 26} 124h18M${7 + i * 26} 130h18"/>`).join('')}
+      <rect class="yellow" x="82" y="112" width="24" height="24"/>${[0, 1, 2].map(r => [0, 1, 2].map(c => `<circle class="coal" cx="${88 + c * 6}" cy="${118 + r * 6}" r="1.6"/>`).join('')).join('')}
+      ${[0, 1, 2, 3, 4, 5].map(i => `<rect class="white" x="${120 + i * 33}" y="96" width="20" height="56"/><rect class="ln thin" x="${120 + i * 33}" y="96" width="20" height="56"/>`).join('')}
+      <rect class="white" x="110" y="116" width="210" height="16"/><rect class="ln thin" x="110" y="116" width="210" height="16"/>
+      ${Array.from({ length: 20 }, (_, i) => `<circle class="gray" cx="${116 + i * 10.4}" cy="124" r="2"/>`).join('')}
+      ${A('M94 90v18')}
+      ${T(60, 66, 'てまえで', 'tx-s')}${T(60, 82, 'ぶつぶつ', 'tx-s')}${T(42, 156, 'せんの ブロック', 'tx-s')}${T(215, 82, 'まんなかに しろい おび', 'tx-s')}${T(215, 180, 'おうだんほどう', 'tx-s')}${T(160, 204, 'つながって いるかな？', 'tx')}`,
+  };
   F['st-in-look-door'] = {
     alt: 'ホームドアのあるえきとないえきで、きいろいブロックのいちをくらべる',
     svg: `
