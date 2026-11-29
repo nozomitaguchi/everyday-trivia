@@ -78,12 +78,14 @@ tags: [おうちのなか, 素材, 歴史]
 | 1770 | プリーストリー | 鉛筆の字を消せると書く |
 | 1820〜1823 | ハンコック、マッキントッシュ | 練る機械、雨を通さない布 |
 | 1839〜1844 | グッドイヤー、ハンコック | 硫黄で加硫、夏も冬も使える |
-| 1845 | ペリー | 輪ゴムの特許 |
+| 1845 | ペリーとダフト | 輪ゴムの特許 |
 | 1888 | ダンロップ | 息子の自転車に空気入りタイヤ |
 | 1909 | ホフマン（バイエル） | 石油などから作る合成ゴム |
 | 1912ごろ | タイヤ会社 | カーボンブラックで黒く強いタイヤ |
 
 {{fig:rh-people}}
+
+1845年3月17日にイギリスで特許をとったのは、ロンドンのスティーブン・ペリーと、バーミンガムの製造業者トーマス・バーナバス・ダフトの2人。特許の題は「腹帯・ベルト・包帯に使うばねと、輪になった伸びるバンドの作り方の改良」。輪は、ゴムのシートや筒から輪切りにして作るとあり、今の輪ゴムの作り方（[輪ゴムと風船の作り方](rubber-band-balloon-making.md)）と同じ考えだった。使いみちには、くつしたどめ、そでどめ、ジャムのびんの口をおおう紙をとめることがあげられている。材料は硫黄を入れて熱した「加硫ゴム」で、2人は「ゴムの作り方は自分たちの発明ではない」とことわっている。加硫ゴムの作り方は、1843年にハンコックが特許をとっていた。
 
 ### 種の持ち出しと、産地の大移動
 
@@ -195,5 +197,6 @@ tags: [おうちのなか, 素材, 歴史]
 - [JSR 有価証券報告書 沿革（EDINET）](https://edinetdb.jp/company/E01003/text)
 - [GlobalNote 天然ゴム生産量 国別ランキング（FAO）](https://www.globalnote.jp/post-1085.html)
 - [共和 プレスリリース 透明ゴムバンド誕生100周年（@Press）](https://www.atpress.ne.jp/news/129781)
-- [Wikipedia: Stephen Perry (inventor)](https://en.wikipedia.org/wiki/Stephen_Perry_(inventor))
+- [Today in Science History「Manufacturing Elastic Bands」（Stephen Perry と Thomas Barnabas Daft のイギリス特許 No. 13880、1845年3月17日、『Repertory of Patent Inventions』1846年 第7巻 211–214ページの本文）](https://todayinsci.com/Events/Misc/Perry-ElasticBandsPatent.htm)：「Improvements in Springs to be applied to Girths, Belts, and Bandages, and Improvements in the Manufacture of Elastic Bands」、輪は「endless, either in circles or cylinders」でシートや筒から切る、使いみちは「garters or wristbands」「retaining the paper or other coverings of jars containing preserves」、「vulcanized india rubber」、「we make no claim to the preparation of the india rubber herein mentioned」、ハンコックの1843年の特許
+- [Gizmodo（TodayIFoundOut）「A Brief History of the Rubber Band」（2015年）](https://gizmodo.com/a-brief-history-of-the-rubber-band-1680594320)：1845年に Stephen Perry が輪ゴムの特許、ハンコックは1843年に加硫の特許をとっていた
 - [今日は何の日 ゴムの日](https://bestcalendar.jp/dates/kinenbi/2236)
