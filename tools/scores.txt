@@ -72,4 +72,4 @@ photo D4 O3 2026-11-29
 body-fat D4 O3 2026-11-29
 plate D4 O4 2026-11-29
 stairs D4 O4 2026-11-29
-tofu D4 O3 2026-11-29
+tofu D4 O4 2026-11-29
