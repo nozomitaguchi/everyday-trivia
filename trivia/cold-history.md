@@ -26,7 +26,7 @@ tags: [からだ, かぜ, 歴史]
 
 ### うつるものは、細菌より小さい
 
-- 1914年、ドイツ・ライプツィヒの衛生学者ワルター・クルーゼは、かぜの人の鼻水を、細菌を通さないほど目の細かいフィルター（ろ過器）でこした。その液を数滴、12人の鼻にたらすと、1〜3日で4人がかぜをひいた
+- 1914年、ドイツの衛生学者ワルター・クルーゼ（前の年にライプツィヒへ移ったばかり）は、かぜをひいた助手の鼻水を15倍の食塩水でうすめ、細菌を通さないほど目の細かいフィルター（ろ過器）でこした。その液を数滴、12人の鼻にたらすと、1〜3日で4人がかぜをひいた
 
 {{fig:ch-kruse-filter}}
 
@@ -56,7 +56,11 @@ tags: [からだ, かぜ, 歴史]
 
 {{fig:ch-rope}}
 
-- 研究所は1989年に閉じた（1990年とする資料もある）。40年あまりで2万人以上のボランティアが来た。鼻に入れるインターフェロン（体がウイルスとたたかうときに出す物質）は、先に使えばライノウイルスの感染を防いだが、かぜを治す方法は見つからなかった
+- 鼻に入れるインターフェロン（体がウイルスとたたかうときに出す物質）を、ウイルスを入れる1日前から3日後まで吹きつけると、ライノウイルスやコロナウイルスの感染を防げることがあった（ティレル、1986年）。けれども、かぜを治す薬はできなかった
+
+{{fig:ch-interferon}}
+
+- 研究所は1990年、所長ティレルが引退したときに閉じた（1996年のイギリス議会の答弁）。開いてから44年。入り口の記念の板は、研究に協力した2万人のボランティアに感謝している。閉じたときには「科学の破壊行為」とまで言われた
 
 {{fig:ch-closed}}
 
@@ -112,7 +116,7 @@ tags: [からだ, かぜ, 歴史]
 |---|---|---|
 | 1773 | フランクリン | 人から人へうつると手紙に書く |
 | 1914 | クルーゼ | こした鼻水でうつす。細菌より小さい |
-| 1946 | アンドルーズ | かぜの研究所を開く |
+| 1946 | アンドルーズ | かぜの研究所を開く（1990年まで） |
 | 1953・1956 | プライス | JHウイルス（ライノウイルス） |
 | 1960・1965 | ティレルとバイノー | B814を育てる |
 | 1963 | ティレルとチャノック | 「ライノウイルス」とまとめる |
@@ -184,9 +188,12 @@ tags: [からだ, かぜ, 歴史]
 - [風病（コトバンク：デジタル大辞泉・精選版 日本国語大辞典・改訂新版 世界大百科事典）](https://kotobank.jp/word/%E9%A2%A8%E7%97%85-616013)
 - [From Benjamin Franklin to Benjamin Rush, 14 July 1773（Founders Online, National Archives）](https://founders.archives.gov/documents/Franklin/01-20-02-0167)
 - [Olitsky & McCartney 1923, Studies on the etiology of the common cold（J Exp Med、PDF。クルーゼとフォスターの実験の紹介）](https://rupress.org/jem/article-pdf/38/4/427/1176625/427.pdf)
-- [Walther Kruse（Wikipedia）](https://en.wikipedia.org/wiki/Walther_Kruse)
+- [Olitsky & McCartney 1923（PMC 版 PDF）](https://rcastoragev2.blob.core.windows.net/49cb999a11d5eda2614531d01e2c5f60/PMC2128454.pdf)：クルーゼはかぜをひいた助手の鼻汁を15倍の食塩水でうすめてろ過、12人のうち4人が1〜3日でかぜ。36人のうち15人（42％）が1〜4日で。フォスター（1915〜16）は10人のうち7人
+- [Walther Kruse（Whonamedit? A dictionary of medical eponyms）](https://www.whonamedit.com/doctor.cfm/3002.html)：ブレスラウの衛生学研究所でフリュッゲの助手、ボンで衛生学の教授資格、1913年にライプツィヒへ。1914年の論文 Die Erreger von Husten und Schnupfen
 - [Kruse 1914, Die Erreger von Husten und Schnupfen（HistoryofMedicine.com）](https://www.historyofmedicine.com/id/4235)
-- [Common Cold Unit（Wikipedia）](https://en.wikipedia.org/wiki/Common_Cold_Unit)
+- [Common Cold Unit（Hansard、1996年5月9日の下院答弁）](https://api.parliament.uk/historic-hansard/written-answers/1996/may/09/common-cold-unit)：1946年に開き、所長 D. A. J. Tyrrell の引退で1990年に閉じた
+- [Clinical trials at The Common Cold Unit（Salisbury Healthcare History）](https://salisburyhealthcarehistory.uk/clinical-trials-at-the-common-cold-unit/)：2万人をこえるボランティア、入り口に2万人をたたえる記念の板、1990年に閉じたとき「scientific vandalism」と言われた、治療法がなく失敗に見えた
+- [Tyrrell 1986, The efficacy and tolerance of intranasal interferons: studies at the Common Cold Unit（J Antimicrob Chemother、PMC）](https://pmc.ncbi.nlm.nih.gov/articles/PMC7110334)：ウイルス接種の1日前から3日後までのインターフェロンの点鼻で、ライノウイルス・コロナウイルス・インフルエンザから守れることがある
 - [Harvard Hospital – Common Cold Unit（Salisbury Healthcare History）](https://salisburyhealthcarehistory.uk/harvard-hospital-common-cold-unit/)
 - [Virus Camp（Cabinet Magazine 23号）](https://cabinetmagazine.org/issues/23/dillon.php)
 - [A brief history of the human viral challenge study（Lambkin-Williams、PDF）](https://media.tghn.org/articles/A_brief_history_of_the_human_viral_challenge_study_nb72wr0.pdf)

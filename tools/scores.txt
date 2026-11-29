@@ -61,7 +61,7 @@ height D4 O3 2026-11-28
 garbage-truck D3 O3 2026-11-29
 scab D4 O3 2026-11-28
 microwave D4 O3 2026-11-28
-cold D4 O3 2026-11-28
+cold D4 O3 2026-11-29
 crosswalk D4 O3 2026-11-28
 paper D4 O3 2026-11-28
 mayonnaise D4 O3 2026-11-29
