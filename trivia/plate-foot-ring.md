@@ -20,7 +20,7 @@ tags: [おうちのなか, 食器, かたち]
 
 {{fig:pl-ft-tatamitsuki}}
 
-- うわぐすりは窯の中で1200〜1300℃くらいでとけてガラスになる。とけたうわぐすりが窯の棚板（たないた：器をのせる板）にふれると、冷えたときにくっついて、はがせなくなる
+- うわぐすりは窯の中で1200〜1300℃くらいでとけてガラスになる（→[土を焼くとかたくなるわけ](plate-basics.md)）。とけたうわぐすりが窯の棚板（たないた：器をのせる板）にふれると、冷えたときにくっついて、はがせなくなる
 
 {{fig:pl-ft-stick}}
 
@@ -42,7 +42,7 @@ tags: [おうちのなか, 食器, かたち]
 
 {{fig:pl-ft-me}}
 
-- 目には、お皿と同じ土の「胎土目（たいどめ）」と、火に強い砂まじりの土の「砂目（すなめ）」がある。目積みは16世紀の終わりから17世紀の初めの唐津焼のお皿に多く、胎土目のほうが砂目より先に使われた。有田で磁器が始まったころ（1610〜20年代）も砂目積みだった
+- 目には、お皿と同じ土の「胎土目（たいどめ）」と、火に強い砂まじりの土の「砂目（すなめ）」がある。目積みは16世紀の終わりから17世紀の初めの唐津焼のお皿に多く、胎土目のほうが砂目より先に使われた。有田で磁器が始まったころ（1610〜20年代）も砂目積みだった（→[お皿の歴史](plate-history.md)）
 
 {{fig:pl-ft-taido-sunime}}
 
@@ -67,6 +67,10 @@ tags: [おうちのなか, 食器, かたち]
 - 博物館や、やきものの本で古いお皿を見るとき、内側の底に小さな傷が4つか5つならんでいないか（目跡）、ドーナツ形の輪がないか（蛇の目）をさがしてみよう
 
 {{fig:pl-look-janome}}
+
+- お皿の高台のざらざらは「焼くときに板にのせた」跡。ペットボトルの底のまん中の小さな丸い出っぱりも、作るときにとけた樹脂を流しこんだ入り口の跡（→[ペットボトルの作り方](pet-bottle-making.md)）。ほかのものの底にも、作り方の跡が残っていないか見てみよう
+
+{{fig:pl-look-gate}}
 
 ## 3〜5歳むけ
 
@@ -129,3 +133,4 @@ tags: [おうちのなか, 食器, かたち]
 - [中野雄二「波佐見くらわんか茶碗のひろがり」金沢大学考古学紀要（2010）](https://kanazawa-u.repo.nii.ac.jp/record/5898/files/AA12423175-66-17.pdf)：見込みをドーナツ状に釉剥ぎした「見込み蛇の目釉剥ぎ」、17世紀中葉〜後半に波佐見諸窯を中心に大量生産、18世紀中葉のタコハマと天秤積みで焼成点数が飛躍的に増大
 - [長崎大学『多文化社会研究』6号](https://nagasaki-u.repo.nii.ac.jp/record/671/files/JGHSS6_155.pdf)：蛇の目釉剥ぎは内底部を環状に釉を剥ぎ取る重ね焼き技法、量産品に多用される
 - [佐賀県立九州陶磁文化館 重要文化財 染付山水文輪花大皿](https://saga-museum.jp/ceramic/102bbf5f01d82ce5e7dd66a7bcf7f1cc.pdf)：1640〜1650年代、高台内に磁器質のハリ支え痕が2ヵ所、ハリ支えの導入で広く作られるようになった高台
+- [Plastics Technology「Solving the Bane of Stretch Blow Molding: Off-Center Gates」](https://ptonline.com/articles/solving-the-bane-of-stretch-blow-molding-off-center-gates)："the vestige of the injection molding process, mostly referred to as a gate, must be placed and held in the center of the bottom insert of the mold"（ペットボトルの底のまん中の跡）
