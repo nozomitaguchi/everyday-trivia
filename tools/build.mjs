@@ -29,7 +29,7 @@ let B = process.env.BASE_PATH || new URL(SITE).pathname;
 if (!B.startsWith('/')) B = '/' + B;
 if (!B.endsWith('/')) B += '/';
 const OUT = path.resolve(ROOT, process.env.OUT || '_site');
-const abs = p => new URL(p.replace(/^\//, ''), SITE).href; // site-relative path -> absolute URL
+const abs = p => new URL(p, SITE).href; // site-relative path -> absolute URL
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // ---------- sources ----------
@@ -257,7 +257,7 @@ function shelf(c) {
 // ---------- page shell ----------
 const ANGLE_IDS = Object.fromEntries(Object.entries(ANGLES).map(([k, v]) => [k, v.id]));
 function page({ file, title, description, view, body, nav = '', noindex = false, canonical = null, widgets = false, head = '', ogType = 'website', og = 'site' }) {
-  const fullTitle = title ? `${title}｜みのまわり図鑑` : 'みのまわり図鑑';
+  const fullTitle = title ? `${title}｜みのまわり図鑑` : 'みのまわり図鑑｜親子で楽しむ身近な「なぜ？」';
   const d0 = description || '見ているけど知らない、触っているけど知らない。身の回りの仕組みを、読む人の年齢に合わせて説明する図鑑。';
   const desc = d0.length > 120 ? `${d0.slice(0, 119)}…` : d0;
   const url = canonical || abs(file.replace(/index\.html$/, ''));
@@ -353,6 +353,7 @@ ${body}
       <li><a href="${U.cats()}">カテゴリ</a></li>
       <li><a href="${U.angles()}">きりくち</a></li>
       <li><a href="${U.about()}">このサイトについて</a></li>
+      <li><a href="https://www.youtube.com/@minomawari-zukan">みのまわり図鑑を YouTube で見る</a></li>
       <li><a href="https://github.com/nozomitaguchi/everyday-trivia">まちがいを見つけたら GitHub で教えてください</a></li>
     </ul>
   </div>
@@ -537,6 +538,17 @@ function buildSearch() {
 }
 
 // ---------- items ----------
+const VIDEO_IDS = new Map([
+  ['steam-white-breath', '5ptJXkOa8oI'],
+  ['moon-follows-car', 'drgNtfEaIDw'],
+  ['mikan-white-threads', 'NIh-NvTk3uE'],
+  ['washing-machine-spin', 'Fa6i9clxg14'],
+  ['snow-white', '2gsJYmsajEQ'],
+  ['fridge-warm-outside', 'kqNxYY8EFUI'],
+  ['voice-recorded', 'Np8WjbitOpo'],
+  ['soap-bubble-round', 'VaxUWAJAg6s'],
+]);
+
 function entryArticle(e, n, total, skipFig) {
   const m = md.get(e.slug);
   const views = Object.fromEntries(LV.map(l => [l, entryView(e, m, l)]));
@@ -551,6 +563,7 @@ function entryArticle(e, n, total, skipFig) {
         ${skipFig ? '' : figureHtml(e.slug)}
         ${lvx(bodies, 'div', 'trivia-text')}
         ${WIDGET_SLUGS.has(e.slug) ? `<div class="widget-mount" data-slug="${e.slug}"></div>` : ''}
+        ${VIDEO_IDS.has(e.slug) ? `<p><a href="https://www.youtube.com/watch?v=${VIDEO_IDS.get(e.slug)}">このお話を YouTube で見る</a></p>` : ''}
         ${src ? `<details class="sources" open><summary>出典</summary>${html(src)}</details>` : ''}
       </article>`;
 }
