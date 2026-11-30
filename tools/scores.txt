@@ -34,7 +34,7 @@ tape D4 O3 2026-11-29
 coin D4 O3 2026-11-30
 ambulance D3 O3 2026-11-29
 seasons D3 O3 2026-11-29
-spider D3 O3 2026-11-29
+spider D4 O3 2026-11-30
 water-strider D4 O3 2026-11-29
 bicycle D3 O3 2026-11-29
 umbrella D3 O3 2026-11-29
