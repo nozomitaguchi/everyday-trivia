@@ -278,11 +278,15 @@ ${noindex ? '<meta name="robots" content="noindex, follow">\n' : ''}<link rel="c
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${esc(url)}">
 <meta property="og:locale" content="ja_JP">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="${og === 'site' ? 'summary_large_image' : 'summary'}">
 <meta name="twitter:title" content="${esc(fullTitle)}">
 <meta name="twitter:description" content="${esc(desc)}">
-<!--og-image:${og}-->
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%234f6f5f'/%3E%3Cpath d='M24 12a7 7 0 0 1 3.6 13L30 35a1.5 1.5 0 0 1-1.5 1.800h-9a1.500 1.500 0 0 1-1.500-1.800L20.400 25A7 7 0 0 1 24 12Z' fill='%23fffaf0'/%3E%3C/svg%3E">
+${og === 'site' ? `<meta property="og:image" content="${esc(abs(`${B}images/brand/minomawari_zukan_ogp_1200x630.png`))}">
+<meta name="twitter:image" content="${esc(abs(`${B}images/brand/minomawari_zukan_ogp_1200x630.png`))}">` : `<!--og-image:${og}-->`}
+<link rel="icon" href="${B}images/brand/favicon.ico" sizes="any">
+<link rel="icon" href="${B}images/brand/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="${B}images/brand/favicon-16x16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="${B}images/brand/apple-touch-icon.png" sizes="180x180">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
@@ -310,7 +314,7 @@ ${head}</head>
 <a class="skip" href="#main">本文へ</a>
 <header class="site">
   <div class="site-inner">
-    <a class="logo" href="${U.home()}" aria-label="みのまわり図鑑"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle class="lm-ring" cx="24" cy="24" r="21.5"/><path class="lm-key" d="M24 12a7 7 0 0 1 3.6 13L30 35a1.5 1.5 0 0 1-1.5 1.800h-9a1.500 1.500 0 0 1-1.500-1.800L20.400 25A7 7 0 0 1 24 12Z"/></svg><span class="logo-text">みのまわり図鑑</span></a>
+    <a class="logo" href="${U.home()}" aria-label="みのまわり図鑑"><picture><source media="(prefers-color-scheme: dark)" srcset="${B}images/brand/logo_horizontal_dark_transparent.png"><img class="brand-wordmark" src="${B}images/brand/logo_horizontal_light_480w.png" alt="みのまわり図鑑"></picture></a>
     <nav class="site-nav" id="site-menu" aria-label="メインメニュー">
       ${navLink('c', U.cats(), 'カテゴリ')}
       ${navLink('a', U.angles(), 'きりくち')}
@@ -346,7 +350,7 @@ ${body}
 <footer class="site-foot">
   <div class="foot-inner">
     <div>
-      <p class="foot-name logo"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle class="lm-ring" cx="24" cy="24" r="21.5"/><path class="lm-key" d="M24 12a7 7 0 0 1 3.6 13L30 35a1.5 1.5 0 0 1-1.5 1.800h-9a1.500 1.500 0 0 1-1.500-1.800L20.400 25A7 7 0 0 1 24 12Z"/></svg><span class="logo-text">みのまわり図鑑</span></p>
+      <p class="foot-name logo"><img class="brand-wordmark" src="${B}images/brand/logo_horizontal_dark_transparent.png" alt="みのまわり図鑑"></p>
       <p class="foot-note">説明はそれぞれの出典をもとに書いています。</p>
     </div>
     <ul class="foot-links">
@@ -412,7 +416,7 @@ function heroPicks(n = 8) {
 }
 function cabinet(picks, cls = '') {
   const cells = picks.map(it => `<li class="cab-cell cat-${it.cat.id}"><a href="${U.item(it.id)}"><span class="cab-pic">${coverHtml(itemCover(it), it.cat.id)}</span><span class="cab-name">${it.name}</span></a></li>`);
-  cells.splice(Math.min(4, cells.length), 0, `<li class="cab-cell cab-mark" aria-hidden="true">${LOGO_MARK('hero-mark')}</li>`);
+  cells.splice(Math.min(4, cells.length), 0, `<li class="cab-cell cab-mark" aria-hidden="true"><img class="logo-mark hero-mark" src="${B}images/brand/logo_mark_192.png" alt=""></li>`);
   return `<ul class="cabinet${cls}" aria-label="ずかんの なかみ（れい）">${cells.join('')}</ul>`;
 }
 function buildHome() {
@@ -445,7 +449,7 @@ function buildHome() {
     </div></div>
     <div data-lv="small"><div class="wrap">
       <div class="small-top">
-        ${LOGO_MARK('small-mark')}
+        <img class="logo-mark small-mark" src="${B}images/brand/logo_mark_192.png" alt="">
         <h1 class="small-title">どれを みる？</h1>
       </div>
       ${filled.map(c => `<section class="tile-group cat-${c.id}" aria-labelledby="g-${c.id}">
@@ -763,7 +767,7 @@ function buildAbout() {
       ${sec('おうちの かたへ', `<p>「ちいさい子」は 読み聞かせ用です。「こども」「おとな」に切りかえると、くわしい説明と出典が読めます。まちがいは <a href="${GH}/issues">GitHub</a> で教えてください。つくった人：<a href="${ME}">nozomitaguchi</a></p>`)}`;
   const body = `<div class="wrap about">
       <header class="page-head about-head">
-        ${LOGO_MARK('about-mark')}
+        <img class="logo-mark about-mark" src="${B}images/brand/logo_mark_192.png" alt="">
         <div><h1 class="page-title">${say('この ずかんの こと', 'この サイトに ついて', 'このサイトについて')}</h1>
         ${lvx({ small: '', kid: 'みのまわり図鑑（ずかん）の せつめいです。', adult: 'みのまわり図鑑が何をしていて、どうやって書いているか。' }, 'p', 'page-lead')}</div>
       </header>

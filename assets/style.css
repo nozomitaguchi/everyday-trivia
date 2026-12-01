@@ -1045,3 +1045,7 @@ html[data-level="kid"] .site .search, html[data-level="small"] .site .search, ht
 .logo-mark.about-mark { width: 72px; height: 72px; }
 .logo-mark.hero-mark { width: 74%; height: auto; }
 @media (max-width: 479px) { .logo-mark.about-mark { width: 52px; height: 52px; } }
+
+.site .logo picture { display: block; }
+.brand-wordmark { display: block; width: auto; height: 44px; }
+@media (max-width: 479px) { .site .brand-wordmark { height: 34px; } }
