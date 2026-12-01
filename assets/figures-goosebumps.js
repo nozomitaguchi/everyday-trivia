@@ -60,6 +60,9 @@
   const bumps = (pts, r = 2.4) => pts.map(([a, b]) => `<circle cx="${a}" cy="${b}" r="${r}" style="fill:${C.skinD}"/><path d="M${a} ${b}l1 -4" style="stroke:${C.hair};stroke-width:1"/>`).join('');
   const person = (x, y, s = 1, col = '#6a98bd') => `<g transform="translate(${x} ${y}) scale(${s})"><circle cx="0" cy="-46" r="11" style="fill:${C.skin}"/><circle class="ln thin" vector-effect="non-scaling-stroke" cx="0" cy="-46" r="11"/><path d="M-11 -34h22l4 34h-30Z" style="fill:${col}"/><path class="ln thin" vector-effect="non-scaling-stroke" d="M-11 -34h22l4 34h-30Z"/></g>`;
 
+  // helpers shared with figures-goosebumps2.js / figures-goosebumps3.js
+  window.AHA_GB = { C, skin, sparrow, cat, arm, bumps, person, sun, wind, flake };
+
   // ================= いちばん上：さむい ひの うでの ぶつぶつ =================
   const ptsTop = [];
   for (let i = 0; i < 9; i++) for (let j = 0; j < 2; j++) ptsTop.push([44 + i * 18 + (j % 2) * 9, 120 + j * 14]);
