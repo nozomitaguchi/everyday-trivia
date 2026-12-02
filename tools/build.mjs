@@ -542,15 +542,83 @@ function buildSearch() {
 }
 
 // ---------- items ----------
+// 記事の slug → YouTube の動画ID（コメントは minomawari-videos のフォルダ名）
 const VIDEO_IDS = new Map([
-  ['steam-white-breath', '5ptJXkOa8oI'],
-  ['moon-follows-car', 'drgNtfEaIDw'],
-  ['mikan-white-threads', 'NIh-NvTk3uE'],
-  ['washing-machine-spin', 'Fa6i9clxg14'],
-  ['snow-white', '2gsJYmsajEQ'],
-  ['fridge-warm-outside', 'kqNxYY8EFUI'],
-  ['voice-recorded', 'Np8WjbitOpo'],
-  ['soap-bubble-round', 'VaxUWAJAg6s'],
+  ['traffic-light-colors', 'WYLiWbYL4dQ'], // shingou
+  ['sky-blue-sunset-red', '7s-Q_C1JFfs'], // sora
+  ['elevator-basics', 'qZNJW_fk2Yg'], // elevator
+  ['pill-bug-rolls-up', 'Vztflw-L_j4'], // pill-bug
+  ['scab-basics', 'ApSokG9qEVw'], // scab
+  ['moon-phases', 'iFdmo5XwT8Y'], // moon
+  ['tummy-rumble-basics', '5GbPnGZ4LQQ'], // tummy-rumble
+  ['mirror-left-right', 'RBaqTTXi0Ms'], // mirror
+  ['eye-tears-blink', 'C8eBLWkKGZI'], // eye-tears-blink
+  ['sky-cloud-white', 'V_ETW0Q7NKU'], // sky-cloud-white
+  ['utility-pole-transformer', 'OFeKc4LHN8o'], // power-lines
+  ['escalator-basics', '_xlwyGcvjmM'], // escalator
+  ['common-cold', 'af10HUs-0VQ'], // cold
+  ['autumn-leaves-color', 'Ud7auf3ulLM'], // autumn-leaves
+  ['nails-hair-basics', 'JB2vACJ-DVg'], // nails-and-hair
+  ['futon-warmth', 'NEfrxOfZ4T4'], // futon-warmth
+  ['tree-winter-leaves', '9PDxgZC9yCY'], // winter-trees
+  ['rain-snow', '2tW23uJrgog'], // rain-snow
+  ['toilet-water', 'cf0heREqx7k'], // toilet
+  ['steam-white-breath', '5ptJXkOa8oI'], // white-breath-steam
+  ['ant-trail-pheromone', 'Z6SrcFHlLFo'], // ant
+  ['digestion-to-poop', 'Lr5X15pMf3k'], // digestion
+  ['pencil-basics', 'OW438sxoKL0'], // pencil
+  ['baby-teeth', '2x5lcOFDZKk'], // baby-teeth
+  ['mosquito-bite-itch', 'oOr2zUcsG0Q'], // mosquito-bite
+  ['dandelion-seed-flight', '3v6S88ROGNQ'], // dandelion
+  ['bee-honeycomb-hexagon', 'cTlVfFm5EV4'], // honeycomb
+  ['rainbow-after-rain', 'yRMfCDlLzfw'], // rainbow
+  ['thunder-light-sound', 'a3_9FP6SY7c'], // thunder
+  ['faucet-water-pressure', 'Egr3BLyMuVk'], // faucet
+  ['voice-recorded', 'Np8WjbitOpo'], // recorded-voice
+  ['rain-ground-water', 'I27jNjKPxqk'], // rain-ground-water
+  ['ice-melt', 'kzQZYOsaw5Q'], // ice-melt
+  ['finger-wrinkles', 'F9Je8uChBo4'], // finger-wrinkles
+  ['goosebumps-cold', 'FW1EAHbHhGQ'], // goosebumps
+  ['shadow-shape', '06SiMgpvlgw'], // shadow
+  ['airplane-lift', '5d3rIp_tJyE'], // airplane
+  ['soap-bubble-round', 'VaxUWAJAg6s'], // soap-bubble
+  ['sea-salty', '0qzCdFEiNz8'], // sea-salty
+  ['wind-blow', 'iGM6SZiKTkY'], // wind
+  ['snow-white', '2gsJYmsajEQ'], // snow-white
+  ['sneeze-reflex', 'qU2E9fd_gtc'], // sneeze
+  ['soap-washing', '1JNoRYCsDsc'], // soap
+  ['cicada-summer-song', 'jJ1JRF9ec2g'], // cicada
+  ['fish-gills', 'GrfVuX1t-lY'], // fish-gills
+  ['bird-flight', '6WlAtUujSzQ'], // bird-fly
+  ['dog-panting', 'H-E4I2AyW08'], // dog-panting
+  ['lights-off-dark', 'LKQo5ngTBmw'], // lights-off-dark
+  ['train-wheel-curve', '8v61LTxlvVw'], // train-wheel-curve
+  ['poop-color', 'fpLT8Yj4yK4'], // poop-color
+  ['cold-mucus-color', 'ep285j-apv0'], // cold-mucus-color
+  ['fridge-warm-outside', 'kqNxYY8EFUI'], // fridge
+  ['washing-machine-spin', 'Fa6i9clxg14'], // washing-machine
+  ['rice-mochi-puff', 'd_mhV1T7nbg'], // mochi-puff
+  ['static-shock-door', 'pIaqLr2xVls'], // static-shock
+  ['mikan-white-threads', 'NIh-NvTk3uE'], // mikan-white-threads
+  ['hiccup-diaphragm', 'h5BdSPHXBAY'], // hiccup
+  ['heartbeat-running', '4gWbE8FRznU'], // heartbeat-running
+  ['sweat-why', 'oOADZO8V3wA'], // sweat
+  ['navel-umbilical-cord', 'LNJHbtu3VUk'], // navel
+  ['star-twinkle', 'MnHfTkeQLs4'], // star-twinkle
+  ['moon-follows-car', 'drgNtfEaIDw'], // moon-follows-car
+  ['itch-scratch', 'IEASO3mYQ6Q'], // itch
+  ['egg-supermarket-chick', '58zuayE64LA'], // supermarket-egg-chick
+  ['fish-aquarium-tankmates', 'UYJqMaXjaI0'], // aquarium-big-fish
+  ['bird-pigeon-babies', 'G7g6qc_59JI'], // pigeon-babies
+  ['snail-first-shell', 'DpUiPEgwLeg'], // snail-first-shell
+  ['banana-seeds', 'bARLouEX8OY'], // banana-seeds
+  ['strawberry-seeds', 'D-zwl6JbZ4Y'], // strawberry-seeds
+  ['fish-drink-seawater', 'gIaP6RfjMZc'], // fish-thirsty
+  ['mosquito-winter', 'B_pAuQ0PmiI'], // mosquito-winter
+  ['seiza-numb-legs', 'P-IyjjjOctc'], // numb-legs
+  ['nails-hair-bedhead', '82GeL5IuZF4'], // bed-hair
+  ['motion-sickness-car', 'HGuRGIiX-50'], // motion-sickness
+  ['snoring-sleep', 'UI3T7xwjAvs'], // snoring
 ]);
 
 function entryArticle(e, n, total, skipFig) {
