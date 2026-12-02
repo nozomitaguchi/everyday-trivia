@@ -357,4 +357,5 @@
       ${T(262, 96, 'ねもとを みる', 'tx-s')}
       ${T(160, 204, 'みる だけ。ひっぱらない', 'tx-s')}`,
   };
+  window.AHA_BANANA = { C, T, slice, fruit, plant, ground, sucker, panel, arrow, cross, seedBig, knife, hand, eye };
 })();
