@@ -335,4 +335,5 @@
       ${T(214, 40, 'おとなが かぎで', 'tx')}${T(214, 58, 'さきに タッチ', 'tx')}
       ${cross(124, 180, 7)}${T(144, 176, 'わざと バチッは', 'tx-s', 'start')}${T(144, 192, 'しない', 'tx-s', 'start')}`,
   };
+  window.AHA_ST = { C, T, ln, panel, pl, mi, arrow, spark, burst, door, knob, handPoint, kid, kidWalk, cross, ok, drop, key };
 })();

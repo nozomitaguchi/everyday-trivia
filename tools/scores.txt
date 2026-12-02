@@ -21,7 +21,6 @@ bird D3 O3 2026-11-24
 dog D4 O3 2026-12-02
 fridge D3 O3 2026-11-22
 mikan D3 O3 2026-11-23
-static-electricity D3 O3 2026-11-23
 washing-machine D3 O3 2026-11-23
 egg D4 O3 2026-12-02
 fish D3 O3 2026-11-24
@@ -103,3 +102,4 @@ banana D4 O3 2026-12-02
 strawberry D4 O4 2026-12-02
 teeth D4 O3 2026-12-02
 bread D4 O4 2026-12-02
+static-electricity D4 O4 2026-12-02
