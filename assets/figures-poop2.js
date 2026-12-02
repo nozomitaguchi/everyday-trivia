@@ -96,7 +96,7 @@
       ${T(160, 18, 'きょうは なんばん？', 'tx')}`,
   };
   const yog = (x0, y0, label, c) => `<path class="white" d="M${x0} ${y0}h84l-8 70h-68Z"/><path class="ln thin" d="M${x0} ${y0}h84l-8 70h-68Z"/><rect class="${c}" x="${x0 - 4}" y="${y0 - 8}" width="92" height="10" rx="3"/><rect class="${c}" x="${x0 + 6}" y="${y0 + 22}" width="72" height="22" rx="4"/>${T(x0 + 42, y0 + 37, label, 'tx-k')}`;
-  F['pp-look-label'] = {
+  F['poop-pp-look-label'] = {
     alt: 'ヨーグルトやにゅうさんきんいんりょうのいれもので、きんのなまえがかいてあるところをさがしてくらべる',
     box: '0 0 320 150',
     svg: `

@@ -81,7 +81,7 @@
       ${T(160, 184, '（こおると やく 10% ふえる）', 'tx-s')}`,
   };
 
-  F['sb-evaporate'] = {
+  F['steam-sb-evaporate'] = {
     alt: 'みずは おんどに かかわらず、みずめんから すこしずつ きたいに なって くうきの なかに でて いく。つめたい みずでも すこしずつ へる',
     box: '0 0 320 170',
     svg: `<path d="M70 70V140H170V70" class="ln"/><rect x="73" y="96" width="94" height="42" style="fill:#cde2e8"/>
@@ -435,7 +435,7 @@
       ${T(200, 120, 'かがくでは ただしくない', 'tx-s')}`,
   };
 
-  F['sw-look'] = {
+  F['steam-sw-look'] = {
     alt: 'すいはんきや でんきポットの「じょうき」と かいて ある ところを さがし、でて くる しろい ものは りかでは なにの つぶか かんがえる。ちかづかない、さわらない',
     box: '0 0 320 180',
     svg: `<rect x="40" y="90" width="110" height="70" rx="20" class="white"/><rect class="ln thin" x="40" y="90" width="110" height="70" rx="20"/>

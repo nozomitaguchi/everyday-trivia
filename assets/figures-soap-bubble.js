@@ -253,7 +253,7 @@
   // 13. かわきにくさ
   const slab = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" style="fill:${WATER}"/>`;
   const steam = (x, y) => `<path d="M${x} ${y}c-5 -6 5 -10 0 -16c-5 -6 5 -10 0 -16" style="fill:none;stroke:#8c939b;stroke-width:1.6;stroke-linecap:round"/>`;
-  F['sb-evaporate'] = {
+  F['soap-bubble-sb-evaporate'] = {
     alt: 'みずだけの まくは、みずが どんどん じょうはつして すぐに うすく なり われる。せっけんの まくは、ひょうめんを せっけんの つぶが おおって、じょうはつから すこし まもられる',
     box: '0 0 320 170',
     svg: `${slab(20, 90, 120, 18)}${[34, 58, 82, 106, 128].map(x => steam(x, 84)).join('')}
