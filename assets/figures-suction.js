@@ -361,4 +361,5 @@
       ${q(82, 62)}${q(238, 62)}
       ${T(160, 210, 'まどで ためす ときは おとなと いっしょに', 'tx-s')}`
   };
+  window.AHA_SUC = { C, T, ln, shape, panel, A, no, ok, q, dots, glassWall, roughWall, cup, handPush, horse };
 })();
