@@ -36,7 +36,7 @@ ambulance D3 O3 2026-11-29
 seasons D3 O3 2026-11-29
 spider D4 O3 2026-11-30
 water-strider D4 O3 2026-11-29
-bicycle D3 O3 2026-11-29
+bicycle D4 O4 2026-12-02
 umbrella D3 O3 2026-11-29
 clock D4 O3 2026-11-29
 plastic-bag D4 O4 2026-11-28
