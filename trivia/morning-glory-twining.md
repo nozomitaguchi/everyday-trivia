@@ -26,7 +26,7 @@ tags: [いきもの, 植物, 重力]
 
 ### 回る向きは、植物ごとに決まっている
 
-- アサガオのつるは、上から見て左巻き、つまり時計の針と反対の向きに巻きつく。ダーウィンも、マルバアサガオの先は「太陽と反対の向き」に回ると記録している（北半球では、太陽は上から見て時計の針と同じ向きに空を回る）
+- アサガオのつるは、上から見て左巻き、つまり時計の針と反対の向きに巻きつく。花のつぼみは、それとは反対の右巻きにねじれている（新潟大学「アサガオ開花の研究」。→[アサガオはなぜ朝さくのか](morning-glory-bloom.md)）。ダーウィンも、マルバアサガオの先は「太陽と反対の向き」に回ると記録している（北半球では、太陽は上から見て時計の針と同じ向きに空を回る）
 
 {{fig:mg-direction-top}}
 
@@ -175,6 +175,7 @@ tags: [いきもの, 植物, 重力]
 - [Kitazawa D. ほか, Shoot circumnutation and winding movements require gravisensing cells, PNAS 102(51):18742–18747, 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1310508/)
 - [東北大学大学院生命科学研究科 プレスリリース（2005年11月30日、枝垂れアサガオの原因遺伝子の発見）](https://www.tohoku.ac.jp/japanese/press_release/pdf2005/20051206.pdf)
 - [仁田坂英二・星野敦「アサガオの多様な変異体リソースと高精度ゲノム情報」BSJ-Review 10:169–178, 2019](https://bsj.or.jp/jpn/general/bsj-review/BSJ-Review10C_169-178.pdf)
+- [新潟大学理学部「アサガオ開花の研究」](https://www.sc.niigata-u.ac.jp/biologyindex/wada/p21/p21-1-1.html)：つぼみはつるの左巻きと反対の右巻きにねじれている
 - [白瀧義明「野山の花 ―身近な山野草の食効・薬効― アサガオ」New Food Industry 63(8):610–614, 2021（城西大学リポジトリ）](https://libir.josai.ac.jp/il/user_contents/02/G0000284repository/pdf/JOS-05470277-63%288%29-610.pdf)：上から見て左巻き
 - [名古屋市東山植物園 セルフガイドシート「よじのぼる植物」](https://www.higashiyama.city.nagoya.jp/document/education/selfguide_botanical_climbing.pdf)：キュウリの巻きひげ、右巻き・左巻きの呼び方は意見が分かれる
 - [医薬基盤・健康・栄養研究所「健康食品」の安全性・有効性情報 アサガオ](https://www.nibiohn.go.jp/eiken/info/pdf/k712.pdf)：種子（牽牛子）は下剤に使われ、食品には使えない

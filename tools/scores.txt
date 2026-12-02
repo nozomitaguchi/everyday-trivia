@@ -91,3 +91,4 @@ toilet D4 O4 2026-12-01
 magnifying-glass D4 O3 2026-12-02
 clothes D4 O3 2026-12-02
 hiccup D3 O3 2026-12-02
+morning-glory D4 O3 2026-12-02
