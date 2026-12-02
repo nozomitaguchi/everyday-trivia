@@ -75,6 +75,8 @@
   const check = (x, y, r = 10, c = C.green) => `<path d="M${x - r} ${y}L${f1(x - r * 0.25)} ${f1(y + r * 0.75)}L${x + r} ${f1(y - r * 0.8)}" style="fill:none;stroke:${c};stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round"/>`;
   const barn = (x, y, w, h) => `<path d="M${x} ${y + h}V${y + h * 0.35}L${x + w / 2} ${y}L${x + w} ${y + h * 0.35}V${y + h}Z" style="fill:${C.barn};stroke:${C.barnD};stroke-width:1.4;stroke-linejoin:round"/><path d="M${x - 6} ${y + h * 0.38}L${x + w / 2} ${y - 6}L${x + w + 6} ${y + h * 0.38}" style="fill:none;stroke:${C.red};stroke-width:5;stroke-linejoin:round;stroke-linecap:round"/>`;
 
+  window.AHA_EGG = { T, C, ln, panel, arrow, f1, egg, bird, chick, cracked, spot, ring, pack, thermo, cross, check, barn };
+
   F['egg-supermarket-chick'] = {
     alt: 'スーパーで かった たまごを あたためたら、ひよこは うまれるのかな？',
     box: '0 0 320 200',
