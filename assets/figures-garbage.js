@@ -349,4 +349,5 @@
     box: '0 0 270 120',
     svg: `${truck(10, 112, 1, {})}`,
   };
+  window.AHA_GT = { truck, bag, bags, plate, cyl, rotor, spinArrow, label, lead, fire, hopperBox };
 })();
