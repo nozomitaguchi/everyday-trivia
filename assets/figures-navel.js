@@ -99,6 +99,10 @@
   // はだ（おなかの アップの じめん）
   const skin = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="18" style="fill:${SKIN};stroke:${SKL};stroke-width:1.4"/>`;
 
+  // ほかの おへその え（figures-navel2.js など）でも つかう
+  window.AHA_NAVEL = { T, go, line, dot, cross, cord, fetus, fNavel, placenta, womb, kidFront, kNavel, navelUp, skin,
+    RED, PUR, YEL, BRN, SKIN, SKL, CORD, CORDL, WATER, PINK, INK, GRAY, GREEN, HAIR };
+
   // ---------- いちばん うえ ----------
   F['navel-umbilical-cord'] = {
     alt: 'おなかの なかに いた とき、あかちゃんは へそのおで たいばんと つながって いた。うまれた あと、へそのおが ついて いた ところの あとが、いまの おへそ',
