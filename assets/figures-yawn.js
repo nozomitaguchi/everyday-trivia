@@ -274,4 +274,5 @@
       ${T(76, 166, 'かぞくの あくび', 'tx-s')}${T(254, 124, 'しらない ひとの', 'tx-s')}${T(254, 140, 'あくび', 'tx-s')}
       ${T(160, 192, 'どっちが うつりやすい？', 'tx')}`,
   };
+  window.AHA_YAWN = { T, A, head, face, person, dog, chimp, chimpHead, heart, bar, tv, fua, tank };
 })();

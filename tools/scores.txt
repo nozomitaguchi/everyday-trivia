@@ -9,7 +9,7 @@ eyes D4 O4 2026-11-17
 remote-and-wifi D4 O4 2026-11-17
 futon D4 O4 2026-11-18
 air-conditioner D4 O4 2026-11-18
-yawn D3 O3 2026-11-21
+yawn D4 O3 2026-12-02
 voice D3 O3 2026-11-21
 ice D4 O4 2026-11-29
 cicada D4 O3 2026-12-02
