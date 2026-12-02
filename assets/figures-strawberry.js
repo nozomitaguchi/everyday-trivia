@@ -368,4 +368,5 @@
       ${T(236, 112, 'ふちに ならぶ', 'tx-s')}${T(236, 130, 'つぶを みる', 'tx-s')}
       ${T(160, 182, 'きるのは おとな。ほうちょうは さわらない', 'tx-s')}`,
   };
+  window.AHA_STRAWBERRY = { C, T, f1, panel, arrow, cross, ring, eye, shape, achene, berry, cut, acheneCut, flower, pistil, pollenDot, signal, ground, plant, calyx };
 })();
