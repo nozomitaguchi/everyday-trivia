@@ -432,4 +432,5 @@
       <circle cx="232" cy="102" r="64" style="fill:none;stroke:#5b5a52;stroke-width:3.4"/>
       ${T(270, 184, 'つながって いる？', 'tx-s')}`,
   };
+  window.AHA_BREAD = { T, C, panel, arrow, f1, cross, check, shokupan, baguette, doughBlob, bowl, yeast, gas, alc, lens, thermo, film, glutenNet, scatter, holeSvg, bubbleSvg, rng, sugarCube, ln };
 })();
