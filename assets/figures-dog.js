@@ -22,13 +22,13 @@
   // いぬ（よこから、みぎむき）。x,y は からだの まんなか、あしの さきは y+34。
   // pant=true で くちを あけて したを だす。short=true で はなの みじかい いぬ。
   const dog = (x, y, s = 1, dir = 1, o = {}) => {
-    const { pant = true, short = false, fill = C.dog, red = false, sleep = false } = o;
+    const { pant = true, short = false, fill = C.dog, red = false, sleep = false, ear: earType = 'down', tail: tailType = 'up' } = o;
     const sn = short ? 60 : 80;
     const legs = sleep ? '' : [-28, -16, 16, 27].map((lx, i) => `<rect x="${lx}" y="6" width="8" height="28" rx="3.5" style="fill:${i % 2 ? fill : C.dogD}"/><rect ${ln} x="${lx}" y="6" width="8" height="28" rx="3.5"/>`).join('');
     const body = sleep ? `<path d="M-40 10Q-40 -16 0 -16Q34 -16 40 4Q40 26 0 26Q-40 26 -40 10Z" style="fill:${fill}"/><path ${ln} d="M-40 10Q-40 -16 0 -16Q34 -16 40 4Q40 26 0 26Q-40 26 -40 10Z"/>`
       : `<ellipse cx="0" cy="0" rx="38" ry="17" style="fill:${fill}"/><ellipse ${ln} cx="0" cy="0" rx="38" ry="17"/>`;
     const neck = `<path d="M20 -10Q28 -30 38 -38L54 -24Q46 -6 32 8Z" style="fill:${fill}"/><path ${ln} d="M20 -10Q28 -30 38 -38M54 -24Q46 -6 32 8"/>`;
-    const tail = sleep ? `<path d="M-38 14Q-52 20 -40 26" style="fill:none;stroke:${C.dogD};stroke-width:6;stroke-linecap:round"/>` : `<path d="M-35 -6Q-52 -14 -50 -34" style="fill:none;stroke:${C.dogD};stroke-width:6;stroke-linecap:round"/>`;
+    const tail = (!sleep && tailType === 'curl') ? `<path d="M-35 -8Q-52 -30 -36 -36Q-24 -38 -30 -24" style="fill:none;stroke:${C.dogD};stroke-width:6;stroke-linecap:round"/>` : (!sleep && tailType === 'straight') ? `<path d="M-35 -4Q-54 4 -62 18" style="fill:none;stroke:${C.dogD};stroke-width:6;stroke-linecap:round"/>` : sleep ? `<path d="M-38 14Q-52 20 -40 26" style="fill:none;stroke:${C.dogD};stroke-width:6;stroke-linecap:round"/>` : `<path d="M-35 -6Q-52 -14 -50 -34" style="fill:none;stroke:${C.dogD};stroke-width:6;stroke-linecap:round"/>`;
     const upper = `M50 -40L${sn - 2} -36Q${sn + 3} -33 ${sn} -27L52 -25Z`;
     let mouth;
     if (pant && !sleep) {
@@ -43,7 +43,7 @@
     }
     const eye = sleep ? `<path d="M44 -33q3 2 6 0" style="fill:none;stroke:#2a2924;stroke-width:1.8;stroke-linecap:round"/>` : `<circle cx="47" cy="-33" r="2.3" class="coal"/>`;
     const head = `<circle cx="44" cy="-30" r="15" style="fill:${fill}"/><circle ${ln} cx="44" cy="-30" r="15"/>`;
-    const ear = `<path d="M36 -43Q26 -40 29 -22Q33 -16 38 -23Q41 -34 36 -43Z" style="fill:${C.dogD}"/><path ${ln} d="M36 -43Q26 -40 29 -22Q33 -16 38 -23Q41 -34 36 -43Z"/>`;
+    const ear = earType === 'up' ? `<path d="M32 -40L34 -60L46 -44Z" style="fill:${C.dogD}"/><path ${ln} d="M32 -40L34 -60L46 -44Z"/>` : `<path d="M36 -43Q26 -40 29 -22Q33 -16 38 -23Q41 -34 36 -43Z" style="fill:${C.dogD}"/><path ${ln} d="M36 -43Q26 -40 29 -22Q33 -16 38 -23Q41 -34 36 -43Z"/>`;
     const sleepShift = sleep ? 'translate(0 22)' : '';
     return `<g transform="translate(${x} ${y}) scale(${dir * s} ${s})">${tail}${legs}${body}<g transform="${sleepShift}">${neck}${mouth}<path d="${upper}" style="fill:${fill}"/><path ${ln} d="${upper}"/>${head}<circle cx="${sn}" cy="-32" r="3.4" class="coal"/>${eye}${ear}</g></g>`;
   };
@@ -320,4 +320,5 @@
       ${T(20, 30, 'ねて いる ときの いきを かぞえる', 'tx', 'start')}
       ${T(160, 188, 'おこさないで そっと みる', 'tx-s')}`,
   };
+  window.AHA_DOG = { dog, kid, person, panel, dash, drop, wave, sun, ng, C, A };
 })();

@@ -18,7 +18,7 @@ goosebumps D4 O3 2026-12-01
 fingers D4 O4 2026-11-29
 airplane D4 O3 2026-11-29
 bird D3 O3 2026-11-24
-dog D3 O3 2026-11-22
+dog D4 O3 2026-12-02
 fridge D3 O3 2026-11-22
 mikan D3 O3 2026-11-23
 static-electricity D3 O3 2026-11-23
