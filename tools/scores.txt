@@ -93,3 +93,4 @@ clothes D4 O3 2026-12-02
 hiccup D3 O3 2026-12-02
 morning-glory D4 O3 2026-12-02
 snoring D4 O3 2026-12-02
+sneeze D4 O3 2026-12-02
