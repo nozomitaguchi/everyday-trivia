@@ -304,4 +304,6 @@
       ${dash('M262 120L292 170')}${T(296, 184, 'ふち', 'tx-s')}
       ${no(170, 212, 8)}${T(184, 216, 'あざは おさない', 'tx-s', 'start')}`
   };
+  // ほかの ファイルでも つかう
+  window.AHA_BRUISE = { T, C, ln, shape, panel, A, dash, blob, skinCut, vessel, leg, kidFront, no, steps };
 })();
