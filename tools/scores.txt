@@ -85,7 +85,7 @@ thunder D4 O3 2026-11-29
 brain-freeze D4 O3 2026-11-29
 wind D4 O4 2026-11-29
 bee D4 O3 2026-11-29
-zipper D4 O3 2026-12-01
+zipper D4 O4 2026-12-07
 toilet D4 O4 2026-12-01
 magnifying-glass D4 O3 2026-12-02
 clothes D4 O3 2026-12-02
