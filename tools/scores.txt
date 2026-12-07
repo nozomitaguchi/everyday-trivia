@@ -109,3 +109,4 @@ navel D4 O3 2026-12-02
 shadow D4 O3 2026-12-02
 bruise D4 O3 2026-12-03
 sunburn D4 O3 2026-12-07
+motion-sickness D4 O3 2026-12-07

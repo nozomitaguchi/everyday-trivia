@@ -368,4 +368,5 @@
       ${no(244, 168, 8)}${T(256, 166, 'まどから', 'tx-s', 'start')}${T(256, 182, 'てを ださない', 'tx-s', 'start')}
       ${T(28, 168, 'シートベルトは', 'tx-s', 'start')}${T(28, 184, 'しめた まま', 'tx-s', 'start')}`
   };
+  window.AHA_MS = { T, C, ln, shape, panel, A, dash, no, ok, bubble, face, kidSit, kidStand, car, innerEar, headSide, wave, brain, eyeIcon, earIcon, mountain, pill };
 })();
