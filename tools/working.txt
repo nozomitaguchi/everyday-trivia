@@ -2,5 +2,4 @@
 # 1行に「<id> <開始したUTC時刻>」。3時間以上前の行は無視してよい。
 zipper 2026-12-07T21:48Z
 konbu-dashi 2026-12-07T21:56Z
-nosebleed 2026-12-07T21:57Z
 underwater-voice 2026-12-07T21:57Z
