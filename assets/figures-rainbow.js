@@ -115,7 +115,7 @@
       ${ground(172, 10, 310)}
       ${kid(EYE[0], 172, 0.9)}
       <path class="ln thin dash" d="M${SUN42.join(' ')}L${ANTI.join(' ')}"/>
-      <circle class="ink" cx="${ANTI[0]}" cy="${ANTI[1]}" r="3"/>
+      <circle class="coal" cx="${ANTI[0]}" cy="${ANTI[1]}" r="3"/>
       ${T(ANTI[0] + 6, ANTI[1] + 18, 'はんたいの てん', 'tx-s')}
       ${ray(`M${EYE.join(' ')}L${along(27, 250).join(' ')}`, RED, 3)}
       ${ray(`M${EYE.join(' ')}L${along(25, 250).join(' ')}`, VIO, 3)}
