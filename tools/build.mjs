@@ -187,7 +187,7 @@ function itemCard(it, { tags = true } = {}) {
       <span class="card-body">
         <span class="card-cat">${it.cat.name}</span>
         <span class="card-title">${it.name}</span>
-        <span class="card-sub">${countSay(it)}</span>
+        <span class="card-sub">${countSay(it)}${videoBadge(it.entries.some(e => VIDEO_IDS.has(e.slug)))}</span>
         ${tags ? `<span class="card-tags" data-lv="adult">${angles.map(a => `<span class="tag">${esc(angleLabels(a).adult)}</span>`).join('')}</span>` : ''}
       </span></a></li>`;
 }
@@ -203,7 +203,7 @@ function entryCard(e) {
       <span class="card-body">
         <span class="card-cat">${e.item.cat.name}・${e.item.name}</span>
         ${lvx({ small: kt, kid: kt, adult: shownTitle(e.title, e) }, 'span', 'card-title')}
-        <span class="card-sub">${angleSay(e.angle)}</span>
+        <span class="card-sub">${angleSay(e.angle)}${videoBadge(VIDEO_IDS.has(e.slug))}</span>
       </span></a></li>`;
 }
 const catNo = c => String(idx.cats.indexOf(c) + 1).padStart(2, '0');
@@ -557,7 +557,7 @@ const VIDEO_IDS = new Map([
   ['utility-pole-transformer', 'OFeKc4LHN8o'], // power-lines
   ['escalator-basics', '_xlwyGcvjmM'], // escalator
   ['common-cold', 'af10HUs-0VQ'], // cold
-  ['autumn-leaves-color', 'Ud7auf3ulLM'], // autumn-leaves
+  ['autumn-leaves-color', 'DzRBt02Bius'], // autumn-leaves
   ['nails-hair-basics', 'JB2vACJ-DVg'], // nails-and-hair
   ['futon-warmth', 'NEfrxOfZ4T4'], // futon-warmth
   ['tree-winter-leaves', '9PDxgZC9yCY'], // winter-trees
@@ -595,7 +595,7 @@ const VIDEO_IDS = new Map([
   ['train-wheel-curve', '8v61LTxlvVw'], // train-wheel-curve
   ['poop-color', 'fpLT8Yj4yK4'], // poop-color
   ['cold-mucus-color', 'ep285j-apv0'], // cold-mucus-color
-  ['fridge-warm-outside', 'kqNxYY8EFUI'], // fridge
+  ['fridge-warm-outside', 'DCSBkteE56M'], // fridge
   ['washing-machine-spin', 'Fa6i9clxg14'], // washing-machine
   ['rice-mochi-puff', 'd_mhV1T7nbg'], // mochi-puff
   ['static-shock-door', 'pIaqLr2xVls'], // static-shock
@@ -619,8 +619,46 @@ const VIDEO_IDS = new Map([
   ['nails-hair-bedhead', '82GeL5IuZF4'], // bed-hair
   ['motion-sickness-car', 'HGuRGIiX-50'], // motion-sickness
   ['snoring-sleep', 'UI3T7xwjAvs'], // snoring
+  ['height-growth-plate', 'SXxVHKoQFdQ'], // adult-height
+  ['eye-blink-why', 'bHC2D4b1u5I'], // blinking
+  ['bruise-color', 'EdW6x7uKRJw'], // bruise
+  ['eye-dark-adaptation', 'lN2ektvy4Rc'], // dark-adaptation
+  ['ear-earwax', 'o6hSuKD_qk8'], // earwax
+  ['myopia', 'jKsAbpNueTc'], // eyesight-blur
+  ['ice-cream-headache', 'GWj7M8BJ2qM'], // ice-cream-headache
+  ['konbu-dashi', 'xXqapsLDNz4'], // konbu-dashi
+  ['magnifying-glass-bigger', 'tcBgGplTSok'], // magnifying-glass
+  ['nosebleed-kids', 'qM8EIHRd1Ys'], // nosebleed
+  ['straw-drinking', 'RsqGO4TCBko'], // straw
+  ['suction-cup-sticks', 'WGjCfdq1SFE'], // suction-cup
+  ['sunburn-tan', '3_Gsn_glIq0'], // sunburn
+  ['tape-sticky', 'q_ZWQCfODi0'], // tape-sticky
+  ['voice-underwater', 'bt3bBmiZqcY'], // underwater-voice
 ]);
 
+// 公開ずみの動画を minomawari-videos から読んで足す（YouTube の動画IDは youtube-ids.json、記事は VIDEOS.md の元記事リンク）。
+// 読めないとき（オフラインなど）は上の表だけで作る。表にない動画も、公開されれば次のビルドでリンクがつく
+await (async () => {
+  const RAW = 'https://raw.githubusercontent.com/nozomitaguchi/minomawari-videos/main/';
+  const get = async f => { const r = await fetch(RAW + f, { signal: AbortSignal.timeout(10000) }); if (!r.ok) throw new Error(`${f} ${r.status}`); return r.text(); };
+  try {
+    const [ids, list] = await Promise.all([get('youtube-ids.json'), get('VIDEOS.md')]);
+    const videos = JSON.parse(ids).videos || {};
+    let added = 0;
+    for (const line of list.split('\n')) {
+      const m = line.match(/^\| `?([a-z0-9-]+)\/?`? \|.*?everyday-trivia\/blob\/main\/trivia\/([a-z0-9-]+)\.md/);
+      const v = m && videos[m[1]];
+      if (!v || v.privacy !== 'public' || !v.id || !md.has(m[2])) continue;
+      if (VIDEO_IDS.get(m[2]) !== v.id) { VIDEO_IDS.set(m[2], v.id); added++; }
+    }
+    console.log(`videos: ${VIDEO_IDS.size} linked (${added} from minomawari-videos)`);
+  } catch (err) {
+    console.log(`videos: using the built-in list only (${err.message})`);
+  }
+})();
+// 動画のあるお話は、タイトルのすぐ下に「動画で見る」を出す（長い記事の下までスクロールしなくても見つかるように）
+const videoLink = slug => VIDEO_IDS.has(slug) ? `<p class="video-link"><a href="https://www.youtube.com/watch?v=${VIDEO_IDS.get(slug)}" target="_blank" rel="noopener"><span class="play" aria-hidden="true"></span>${say('どうがで みる', 'どうがで みる', 'このお話を動画で見る')}</a></p>` : '';
+const videoBadge = has => has ? `<span class="video-badge"><span class="play" aria-hidden="true"></span>${say('どうが', 'どうが', '動画あり')}</span>` : '';
 function entryArticle(e, n, total, skipFig) {
   const m = md.get(e.slug);
   const views = Object.fromEntries(LV.map(l => [l, entryView(e, m, l)]));
@@ -632,10 +670,10 @@ function entryArticle(e, n, total, skipFig) {
       <article class="trivia" id="t-${e.slug}" aria-label="${esc(views.adult.title)}">
         <div class="trivia-meta">${total > 1 ? `<span class="trivia-n">${n + 1}<span>／${total}</span></span>` : ''}<p class="angle${e.angle === 'きほん' ? ' basic' : ''}">${angleSay(e.angle)}</p></div>
         ${lvx(headings, 'h2', 'trivia-title')}
+        ${videoLink(e.slug)}
         ${skipFig ? '' : figureHtml(e.slug)}
         ${lvx(bodies, 'div', 'trivia-text')}
         ${WIDGET_SLUGS.has(e.slug) ? `<div class="widget-mount" data-slug="${e.slug}"></div>` : ''}
-        ${VIDEO_IDS.has(e.slug) ? `<p><a href="https://www.youtube.com/watch?v=${VIDEO_IDS.get(e.slug)}">このお話を YouTube で見る</a></p>` : ''}
         ${src ? `<details class="sources" open><summary>出典</summary>${html(src)}</details>` : ''}
       </article>`;
 }

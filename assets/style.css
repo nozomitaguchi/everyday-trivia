@@ -1049,3 +1049,13 @@ html[data-level="kid"] .site .search, html[data-level="small"] .site .search, ht
 .site .logo picture { display: block; }
 .brand-wordmark { display: block; width: auto; height: 44px; }
 @media (max-width: 479px) { .site .brand-wordmark { height: 34px; } }
+
+/* 動画のあるお話：タイトルの下のボタンと、カードの小さなしるし */
+.play { display: inline-block; width: 0; height: 0; border-style: solid; border-width: 0.4em 0 0.4em 0.66em; border-color: transparent transparent transparent currentColor; }
+.video-link { margin: 0 0 var(--space-4); }
+.video-link a { display: inline-flex; align-items: center; gap: var(--space-2); padding: var(--space-2) var(--space-4); border-radius: var(--pill); background: var(--ink); color: var(--on-ink); font-size: var(--fs-sm); font-weight: 700; text-decoration: none; line-height: 1.6; }
+.video-link a:hover { opacity: 0.88; }
+.video-link .play { color: #e0574a; }
+.card-sub { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--space-2); }
+.video-badge { display: inline-flex; align-items: center; gap: 0.35em; font-size: var(--fs-xs); font-weight: 700; color: var(--muted); }
+.video-badge .play { color: #e0574a; font-size: 0.85em; }
