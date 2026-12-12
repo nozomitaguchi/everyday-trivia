@@ -2,7 +2,7 @@
 // 色の約束：とり＝あお・ちゃ、はね＝しろ、きょうりゅう＝みどり、かせき・いし＝ベージュ。1まいに ひとつの こと。
 (() => {
   const F = (window.AHA_FIGURES = window.AHA_FIGURES || {});
-  const { C, T, A, L, cap, sub, box, face, kid, adult, bar, sun, star, ng, ok } = window.AHA_KIT2;
+  const { C, T, A, L, cap, sub, box, face, kid, adult, bar, sun, star, ng, ok, chip } = window.AHA_KIT2;
   const BODY = '#6a98bd', BEAK = '#e5b844', STONE = '#e8dcc0', DINO = '#7fae6a';
   // よこむきの ことり（みぎむき）
   const bird = (x, y, s = 1, col = BODY, o = {}) => `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="0" rx="34" ry="24" style="fill:${col}"/><circle cx="28" cy="-18" r="16" style="fill:${col}"/>
@@ -102,5 +102,46 @@
     alt: 'みてみよう。ハトや ニワトリの あしを みて、きょうりゅうの あしと にて いる ところを さがす',
     svg: `<path d="M80 60V140M80 140L50 170M80 140L80 175M80 140L110 170" style="stroke:#c9634e;stroke-width:6;stroke-linecap:round"/>${T(80, 190, 'とりの あし', 'tx-s')}
       <path d="M240 60V140M240 140L210 170M240 140L240 175M240 140L270 170" style="stroke:${DINO};stroke-width:10;stroke-linecap:round"/>${T(240, 190, 'きょうりゅうの あし', 'tx-s')}`,
+  };
+  // ---------- みがき ----------
+  F['bdb-keratin'] = {
+    alt: 'はねは ケラチンと いう たんぱくしつで できて いる。けものの けや、うろこと おなじ なかま',
+    svg: `${feather(70, 96, 1.1, -10)}${T(70, 160, 'はね', 'tx-s')}<path d="M150 70v50M160 70v50M170 70v50" style="stroke:#6b4f3a;stroke-width:4"/>${T(160, 160, 'け', 'tx-s')}${[0, 1, 2].map(i => [0, 1].map(j => `<path d="M${226 + i * 22 + j * 11} ${80 + j * 18}q11 -14 22 0" style="fill:${DINO};stroke:#4f7a3a"/>`).join('')).join('')}${T(256, 160, 'うろこ', 'tx-s')}${sub('おなじ なかまの つくり', 192)}`,
+  };
+  F['bdb-940'] = {
+    alt: 'はねの かずは、ハチドリで やく940ぽん、スズメの なかまで 1500〜3000ぼん、コハクチョウで 2まん5126ぽん',
+    svg: `${bar(120, 46, 940 / 25126 * 160 + 4, 22, BODY, 'ハチドリ', '940')}${bar(120, 86, 3000 / 25126 * 160, 22, BODY, 'スズメ', '〜3000')}${bar(120, 126, 160, 22, '#c8d6e2', 'コハクチョウ', '25126')}${sub('はねの かず', 192)}`,
+  };
+  F['bdb-644'] = {
+    alt: 'にほんで きろくされた とりは 644しゅ（2024ねん）',
+    svg: `${bird(110, 100, 1.2)}${chip(240, 90, '644しゅ', '#d6e2ea', 40)}${T(240, 150, '2024ねん', 'tx-s')}${sub('にほんの とりは 644しゅ', 192)}`,
+  };
+  F['bird-words'] = {
+    alt: '「とり」の かんじは、とりの すがたを かたどった じ',
+    svg: `${bird(100, 100, 1.3)}${T(170, 108, '→', 'tx')}<g transform="translate(250 96) scale(3.2)">${T(0, 8, '鳥', 'tx-b')}</g>${sub('とりの かたちから できた じ', 192)}`,
+  };
+  F['bdw-tobu'] = {
+    alt: '「とり」は 712ねんの こじきにも でて くる。「とぶ」と かんけいが ある と いう せつも',
+    svg: `${bird(120, 90, 1)}${A('M60 140Q120 120 200 60')}${chip(250, 130, '712', '#e5b844', 24)}${sub('とぶ から とり？', 192)}`,
+  };
+  F['bdw-niwatori'] = {
+    alt: '「とり」だけで ニワトリを さす ことも ある。とりにくの とり',
+    svg: `<ellipse cx="110" cy="110" rx="44" ry="32" style="fill:#ffffff;stroke:#ccc"/><circle cx="146" cy="76" r="18" style="fill:#ffffff;stroke:#ccc"/><path d="M140 56q6 -10 12 0q6 -10 10 4" style="fill:#c9634e"/><path d="M162 78L174 82L162 86Z" style="fill:${BEAK}"/><circle cx="150" cy="72" r="2.5" class="coal"/>${chip(250, 96, 'とりにく', '#f3e0c8', 38)}${sub('とり＝ニワトリの ことも', 192)}`,
+  };
+  F['bdw-hada'] = {
+    alt: 'さむい ときの とりはだは、はねを むしった とりの かわに にて いる',
+    svg: `<rect x="40" y="70" width="110" height="70" rx="10" style="fill:${C.skin}"/>${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map(i => `<circle cx="${54 + (i % 6) * 17}" cy="${88 + Math.floor(i / 6) * 30}" r="3.5" style="fill:${C.skinD}"/>`).join('')}${T(95, 160, 'とりはだ', 'tx-s')}${T(170, 110, '＝', 'tx')}<rect x="190" y="70" width="110" height="70" rx="10" style="fill:#f6e6d0"/>${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map(i => `<circle cx="${204 + (i % 6) * 17}" cy="${88 + Math.floor(i / 6) * 30}" r="3.5" style="fill:#d9b98a"/>`).join('')}${T(245, 160, 'とりの かわ', 'tx-s')}${sub('にて いるから とりはだ', 192)}`,
+  };
+  F['bdw-muscle'] = {
+    alt: 'けの ねもとの りつもうきんが ちぢむと けが たって とりはだに なる',
+    svg: `<rect x="30" y="100" width="260" height="70" style="fill:${C.skin}"/><path d="M30 100H290" style="stroke:${C.skinD};stroke-width:3"/><path d="M110 150L150 60" style="stroke:#6b4f3a;stroke-width:3"/><path d="M118 150Q150 140 160 110" style="fill:none;stroke:#d98080;stroke-width:6"/>${L('M164 120L220 80')}${T(250, 74, 'りつもうきん', 'tx-s')}${sub('ちぢむと けが たつ', 192)}`,
+  };
+  F['bdw-english'] = {
+    alt: 'えいごの バードは、もとは ひなや わかい とりの こと',
+    svg: `<path d="M60 130Q100 100 140 130Z" style="fill:#c9a06a"/>${bird(100, 104, 0.6, '#e5b844', { wing: false })}${T(100, 160, 'ブリッド（ひな）', 'tx-s')}${T(170, 110, '→', 'tx')}${bird(240, 96, 1)}${T(240, 160, 'バード', 'tx-s')}${sub('もとは 「ひな」', 192)}`,
+  };
+  F['bdw-look'] = {
+    alt: 'みてみよう。「とり」の じを おおきく かいて、あたまや あしを さがす',
+    svg: `<rect x="50" y="30" width="130" height="140" rx="6" style="fill:#ffffff;stroke:${C.gray}"/><g transform="translate(115 96) scale(3.6)">${T(0, 8, '鳥', 'tx-b')}</g>${kid(250, 90, 0.85)}${sub('じの なかの とりを さがそう', 192)}`,
   };
 })();
