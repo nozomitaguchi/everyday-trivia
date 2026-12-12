@@ -113,7 +113,6 @@ sleep D3 O3 2026-12-12
 mikan D3 O3 2026-12-12
 pee D3 O3 2026-12-12
 mouth D3 O3 2026-12-12
-handedness D3 O3 2026-12-12
 sugar D3 O3 2026-12-12
 sunflower D3 O3 2026-12-12
 sakura D3 O3 2026-12-12
@@ -143,3 +142,4 @@ clover D4 O4 2026-12-12
 natto D4 O4 2026-12-12
 elephant D4 O4 2026-12-12
 fish D4 O4 2026-12-12
+handedness D4 O4 2026-12-12
