@@ -20,7 +20,6 @@ fridge D4 O3 2026-12-07
 mikan D3 O3 2026-11-23
 washing-machine D3 O3 2026-11-23
 egg D4 O3 2026-12-02
-fish D3 O3 2026-11-24
 nails-and-hair D4 O4 2026-11-24
 pencil D4 O4 2026-11-28
 pill-bug D4 O3 2026-11-28
@@ -115,7 +114,6 @@ mikan D3 O3 2026-12-12
 pee D3 O3 2026-12-12
 mouth D3 O3 2026-12-12
 handedness D3 O3 2026-12-12
-elephant D3 O3 2026-12-12
 sugar D3 O3 2026-12-12
 sunflower D3 O3 2026-12-12
 sakura D3 O3 2026-12-12
@@ -126,7 +124,6 @@ sweat D3 O3 2026-12-12
 itch D3 O3 2026-12-12
 washing-machine D3 O3 2026-12-12
 tree D3 O3 2026-12-12
-fish D3 O3 2026-12-12
 key D3 O3 2026-12-12
 post D4 O4 2026-12-12
 soap-bubble D4 O4 2026-12-12
@@ -144,3 +141,5 @@ fire-truck D4 O4 2026-12-12
 fireworks D4 O4 2026-12-12
 clover D4 O4 2026-12-12
 natto D4 O4 2026-12-12
+elephant D4 O4 2026-12-12
+fish D4 O4 2026-12-12
