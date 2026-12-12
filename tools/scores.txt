@@ -16,7 +16,6 @@ nails-and-hair D4 O4 2026-11-24
 pencil D4 O4 2026-11-28
 pill-bug D4 O3 2026-11-28
 car D4 O4 2026-11-28
-coin D4 O3 2026-11-30
 spider D4 O3 2026-11-30
 bicycle D4 O4 2026-12-02
 plastic-bag D4 O4 2026-11-28
@@ -29,7 +28,6 @@ escalator D4 O4 2026-11-28
 emergency-exit D4 O4 2026-11-28
 height D4 O3 2026-11-28
 garbage-truck D4 O4 2026-12-02
-paper D4 O3 2026-11-28
 mayonnaise D4 O3 2026-11-29
 moon D4 O4 2026-11-29
 plate D4 O4 2026-11-29
@@ -41,8 +39,6 @@ station D4 O4 2026-11-29
 vinyl D4 O4 2026-11-29
 rice D4 O3 2026-11-29
 dandelion D4 O3 2026-11-29
-faucet D4 O3 2026-11-29
-numbness D4 O3 2026-11-29
 wind D4 O4 2026-11-29
 zipper D4 O4 2026-12-07
 toilet D4 O4 2026-12-01
@@ -140,3 +136,7 @@ sunburn D4 O4 2026-12-12
 toothpaste D4 O4 2026-12-12
 goosebumps D4 O4 2026-12-12
 sneeze D4 O4 2026-12-12
+coin D4 O4 2026-12-12
+faucet D4 O4 2026-12-12
+paper D4 O4 2026-12-12
+numbness D4 O4 2026-12-12

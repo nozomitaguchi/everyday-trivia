@@ -284,4 +284,8 @@
       <path class="ln s-red" d="M200 20v30"/>${T(200, 12, 'たて？', 'tx-s')}
       ${T(160, 182, 'どっちが まっすぐか よそう', 'tx')}`,
   };
+  F['pp-bs-toothpaste'] = {
+    alt: 'しょくぶつの せんい セルロースを つかう みかたは、はみがきこにも つかえる',
+    svg: `<rect x="40" y="50" width="90" height="110" style="fill:#fff;stroke:#999"/>${T(85, 180, 'かみ', 'tx-s')}<rect x="200" y="80" width="90" height="40" rx="10" style="fill:#e8f2f8;stroke:#6a98bd"/><rect x="290" y="90" width="14" height="20" style="fill:#6a98bd"/>${T(245, 180, 'はみがきこ', 'tx-s')}${T(165, 110, '＝', 'tx')}${T(165, 30, 'セルロース', 'tx-s')}`,
+  };
 })();

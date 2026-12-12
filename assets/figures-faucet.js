@@ -251,4 +251,8 @@
       ${kid(40, 180, 1)}${eye(40, 120)}
       ${T(160, 204, 'したから みるだけ', 'tx-s')}`,
   };
+  F['faucet-straw-same'] = {
+    alt: 'うえから おす ちからで みずが うごく みかたは、ストローにも つかえる',
+    svg: `<rect x="40" y="30" width="60" height="40" style="fill:#cde2e8;stroke:#6a98bd"/><path d="M70 70V150H120" style="fill:none;stroke:#6a98bd;stroke-width:6"/>${T(70, 180, 'たかい ところの みず', 'tx-s')}<rect x="200" y="100" width="70" height="60" style="fill:#f3c98a;stroke:#b0835a"/><path d="M250 40V140" style="stroke:#c9634e;stroke-width:5"/>${A('M215 70V96')}${A('M265 70V96')}${T(235, 180, 'くうきが おす', 'tx-s')}`,
+  };
 })();
