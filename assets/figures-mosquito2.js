@@ -2,7 +2,7 @@
 // 色の約束：か＝こい はいいろ、みず＝みずいろ、おと＝うすい むらさきの なみ、けむり＝はいいろ。1まいに ひとつの こと。
 (() => {
   const F = (window.AHA_FIGURES = window.AHA_FIGURES || {});
-  const { C, T, A, sub, kid, adult, chip, bar, ok, ng, flow, sun, moon } = window.AHA_KIT2;
+  const { C, T, A, sub, kid, adult, chip, bar, ok, ng, flow, sun, moon, say } = window.AHA_KIT2;
   const BODY = '#4a4a52', WING = '#d6e2ea', WATER = '#8fc6e0', SOUND = '#a58ab8', GREEN = '#2e8a63', SMOKE = '#b8b8b8', COIL = '#3e6a3e';
   // よこむきの か（みぎが あたま）。stripes で しましま
   const mosq = (x, y, s = 1, stripes = false, male = false) => `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="-14" cy="0" rx="18" ry="5" style="fill:${BODY}"/>${stripes ? `<path d="M-24 -4V4M-16 -5V5M-8 -5V5" style="stroke:#ffffff;stroke-width:2"/>` : ''}<circle cx="8" cy="-2" r="6" style="fill:${BODY}"/><path d="M14 -2L34 4" style="stroke:${BODY};stroke-width:1.8"/>${male ? `<path d="M12 -6l10 -10M12 -6l4 -14M12 -6l12 -4" style="stroke:${BODY};stroke-width:1"/>` : `<path d="M12 -6L22 -14" style="stroke:${BODY};stroke-width:1"/>`}<ellipse cx="-6" cy="-14" rx="16" ry="6" transform="rotate(-20 -6 -14)" style="fill:${WING};opacity:.85"/><path d="M0 4L-6 22M4 4L4 22M-4 4L-16 20" style="stroke:${BODY};stroke-width:1.2"/></g>`;
@@ -92,5 +92,58 @@
   F['mqh-look'] = {
     alt: 'みてみよう。かとりせんこうの うずまきを、ゆびで なぞって ながさを そうぞう する（ひの ついて いない もので）',
     svg: `${coil(120, 100, 70, 4)}${kid(260, 90, 0.9)}${sub('うずまきを なぞって みよう', 192)}`,
+  };
+  // ---------- みがき ----------
+  const puff = (x, y) => [0, 1, 2].map(i => `<path d="M${x + i * 6} ${y - i * 22}q-12 -10 0 -20q12 -10 0 -20" style="fill:none;stroke:${SMOKE};stroke-width:4;stroke-linecap:round;opacity:${0.9 - i * 0.25}"/>`).join('');
+
+  F['mqb-100'] = {
+    alt: 'にほんには やく100しゅるいの かが いる。からだの ながさは 5〜6ミリ',
+    svg: `${mosq(120, 90, 2.2, true)}<path d="M70 140H170" class="ln"/><path d="M70 134V146M170 134V146" class="ln"/>${T(120, 164, '5〜6ミリ', 'tx-s')}${chip(250, 80, '100しゅ', '#e8eef2', 36)}${sub('にほんの かは やく100しゅるい', 192)}`,
+  };
+  F['mqb-boufuri'] = {
+    alt: 'ボウフラは みずの なかで からだを くねらせて あがったり さがったり する',
+    svg: `${waterLine(40)}${larva(110, 60, 1.3)}${larva(200, 110, 1.3)}${A('M140 70Q170 90 180 110')}${A('M230 110Q240 80 230 60')}${sub('くねって うきしずみ', 192)}`,
+  };
+  F['mqe-high'] = {
+    alt: 'はばたきが とても はやいので、かの はおとは たかい おとに なる',
+    svg: `${mosq(90, 96, 2)}${wave(170, 96, 4)}${T(250, 150, 'たかい おと', 'tx-s')}${sub('はやい はばたき → たかい おと', 192)}`,
+  };
+  F['mqh-kayari'] = {
+    alt: 'むかしは くさや きを いぶして、けむりで かを おいはらった。まんようしゅうにも かびが でて くる',
+    svg: `<path d="M110 150l-30 -10M110 150l30 -12M110 150l-6 -16" style="stroke:#8a6a3a;stroke-width:5;stroke-linecap:round"/><path d="M96 140q14 -20 28 0" style="fill:#e09d62"/>${puff(110, 128)}${mosq(240, 70, 1.4)}${A('M220 90L270 120')}${sub('けむりで おいはらう', 192)}`,
+  };
+  F['mqh-temp'] = {
+    alt: 'かとりせんこうの ひの さきは やく700〜800ど。すこし はなれた やく250どの ところから せいぶんが でる',
+    svg: `${coil(100, 100, 50, 3)}<circle cx="150" cy="100" r="6" style="fill:#e05a3a"/>${T(220, 60, 'ひの さき 700〜800ど', 'tx-s')}${T(240, 146, 'でる ところ 250ど', 'tx-s')}<path d="M156 96L190 66M150 110L180 134" class="ln"/>${sub('ひの さきは とても あつい', 192)}`,
+  };
+  F['mqh-electric'] = {
+    alt: '1963ねんに でんきの かとりきが でて、1980ねんには かとりせんこうより たくさん うれた',
+    svg: `${coil(90, 96, 40, 3)}${T(90, 160, 'せんこう', 'tx-s')}<rect x="200" y="60" width="60" height="70" rx="8" style="fill:#eef1f2;stroke:${C.gray};stroke-width:2"/><rect x="214" y="48" width="32" height="14" rx="3" style="fill:#7fb0c9"/>${T(230, 160, 'でんき', 'tx-s')}${chip(160, 50, '1980', '#e5b844', 22)}${sub('でんきの かとりきが ふえた', 192)}`,
+  };
+
+  // ---------- ことば ----------
+  F['mosquito-words'] = {
+    alt: '「か」と いう ことばは 794ねんの ほんにも でて くる。むかしは 「カー」と ながく いった',
+    svg: `${mosq(90, 90, 2)}${say(150, 50, 140, 60, 'カー', 120, 90)}${chip(270, 140, '794', '#e5b844', 22)}${sub('むかしは 「カー」', 192)}`,
+  };
+  F['mqw-sound'] = {
+    alt: '「か」は はおとを まねた ことば と いう せつが ある',
+    svg: `${mosq(90, 96, 2)}${wave(160, 96, 3)}${T(250, 104, '「かあ」', 'tx')}${sub('はおとから？', 192)}`,
+  };
+  F['mqw-bou'] = {
+    alt: 'ボウフラは 「ぼうふり」とも かく。からだを ふって およぐ',
+    svg: `${waterLine(40)}${larva(100, 70, 1.6)}<path d="M80 60q-10 20 0 40M124 60q10 20 0 40" style="fill:none;stroke:${BODY};stroke-width:2;stroke-dasharray:4 4"/>${chip(230, 100, 'ぼうふり', '#ffffff', 40)}${sub('ぼうを ふる みたい', 192)}`,
+  };
+  F['mqw-kayari'] = {
+    alt: 'けむりで かを おいはらう ことを 「かやり」と いう',
+    svg: `<path d="M110 150l-30 -10M110 150l30 -12" style="stroke:#8a6a3a;stroke-width:5;stroke-linecap:round"/><path d="M96 140q14 -20 28 0" style="fill:#e09d62"/>${puff(110, 128)}${chip(230, 90, 'かやり', '#eef1f2', 36)}${sub('けむりで かを やる', 192)}`,
+  };
+  F['mqw-english'] = {
+    alt: 'えいごの モスキートは スペインごで 「ちいさな ハエ」',
+    svg: `${flow(['ムスカ', 'モスカ', 'モスキート'], 80, 60, 100, 34, ['#eeeeee', '#eeeeee', '#d6e2ea'])}${T(60, 140, 'ハエ', 'tx-s')}${T(160, 140, 'ハエ', 'tx-s')}${T(260, 140, 'ちいさな ハエ', 'tx-s')}${sub('もとは 「ちいさな ハエ」', 192)}`,
+  };
+  F['mqw-look'] = {
+    alt: 'みてみよう。か、かやり、ぼうふらは なつの きご。かの でて くる はいくを さがす',
+    svg: `<rect x="50" y="40" width="100" height="120" rx="4" style="fill:#f3e6c8;stroke:#b89a64;stroke-width:2"/>${[80, 110, 130].map(x => `<path d="M${x} 56V146" style="stroke:#b89a64;stroke-width:2"/>`).join('')}${mosq(200, 60, 1)}${kid(250, 100, 0.85)}${sub('かの はいくを さがそう', 192)}`,
   };
 })();
