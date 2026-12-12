@@ -20,6 +20,10 @@ tags: [いきもの, ネコ, 目, 光, しくみ]
 
 {{fig:ceg-behind-light}}
 
+- 「光が来た方向へ光を返す」という見方は、自転車の反射板にも使える。反射板も自分では光らず、自動車のライトの光を返して、運転する人に自転車があることを知らせる。決まりでは、夜、後ろ100mから自動車のライトで照らしたときに、よく見えなければならない（警視庁）→[自転車の反射板は、前が白・後ろが赤・ペダルが黄色](bicycle-rules.md)
+
+{{fig:ceg-reflector}}
+
 ### 網膜のうしろにある鏡「タペタム」
 
 - 目に入った光は、ひとみを通って、奥の**網膜**（光を感じる細胞がならんだ膜）に届く。ネコの網膜のうしろには、**タペタム**（ラテン語で「かがやくじゅうたん」の意味）という層がある。結晶をふくむ細胞でできていて、網膜を通りぬけた光を網膜へはね返す（テネシー大学のブレイディー・フットさんの解説）。目の中で光が通る道は→[目とは何か](eye-basics.md)
@@ -72,7 +76,7 @@ tags: [いきもの, ネコ, 目, 光, しくみ]
 
 ### みてみよう
 
-- 夜に撮ったペットや家族の写真を見て、ネコやイヌの目の色と、人の目の色をくらべる。ネコの目は何色に光っている？ 新しく試すときも、動物の目に懐中電灯やフラッシュを近くから当てない。まぶしくて、こわがらせてしまう
+- 夜に撮ったペットや家族の写真を見て、ネコやイヌの目の色と、人の目の色をくらべる。ネコの目は何色に光っている？ 新しく試すときも、動物の目に懐中電灯やフラッシュを近くから当てない。まぶしくて、こわがらせてしまう。夜に自転車の反射板を、懐中電灯のすぐうしろから照らした時と、横から見た時でもくらべてみよう
 
 {{fig:ceg-look}}
 
@@ -148,3 +152,4 @@ tags: [いきもの, ネコ, 目, 光, しくみ]
 - [Texas Parks and Wildlife "Young Naturalist: Eyeshine"](https://tpwd.texas.gov/publications/nonpwdpubs/young_naturalist/animals/eyeshine/index.phtml)：光って見える目は光っておらず、そこにある光をはね返している、ライトや懐中電灯が必要でライトのすぐうしろにいないと見えない、人にはタペタムがなく網膜のうしろの細胞が光を吸収する、ワニは赤オレンジからピンク、シカとネコのなかまは黄や緑、ネコは黄金色から明るい緑、色は種類・光の量・光が当たる向きで変わる
 - [Ollivier FJ ほか「Comparative morphology of the tapetum lucidum (among selected species)」Veterinary Ophthalmology, 2004（PubMed）](https://pubmed.ncbi.nlm.nih.gov/14738502/)：網膜のタペタム（硬骨魚・ワニ・有袋類など）、脈絡膜の細胞性タペタム（肉食動物など）、線維性タペタム（ウシ・ヒツジ・ヤギ・ウマ）、霊長類・リス・鳥・アカカンガルー・ブタにはなく、多くは昼に動く動物
 - [Beckwith-Cohen B, Petersen-Jones SM「Manifestations of systemic disease in the retina and fundus of cats and dogs」Frontiers in Veterinary Science 11:1337062, 2024（PMC）](https://pmc.ncbi.nlm.nih.gov/articles/PMC10912207)：色の薄い目ではタペタムが小さい・まだら・ないことがある、虹彩異色では青い目は眼底の色素がうすくタペタムが小さいかないことがある
+- [警視庁「自転車の交通ルール」](https://www.keishicho.metro.tokyo.lg.jp/kotsu/jikoboshi/bicycle/rule.html)：反射器材は夜間、後方100メートルから自動車の前照灯で照らしたときに反射光が容易に確認できるもの

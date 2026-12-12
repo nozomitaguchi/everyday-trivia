@@ -159,4 +159,8 @@
       ${T(84, 140, 'みどり？', 'tx')}${T(236, 140, 'あか？', 'tx')}
       ${T(160, 172, 'しゃしんで くらべる', 'tx')}${T(160, 192, 'めに ライトを あてない', 'tx-s')}`,
   };
+  F['ceg-reflector'] = {
+    alt: 'ひかりが きた ほうへ ひかりを かえす みかたは、じてんしゃの はんしゃばんにも つかえる',
+    svg: `${bg()}${catFace(70, 90, 0.8, 'glow')}${T(70, 160, 'ネコの め', 'tx-w')}<circle cx="200" cy="110" r="26" style="fill:none;stroke:#bbb;stroke-width:4"/><circle cx="270" cy="110" r="26" style="fill:none;stroke:#bbb;stroke-width:4"/><path d="M200 110L230 80H262L270 110" style="fill:none;stroke:#bbb;stroke-width:4"/><rect x="186" y="80" width="14" height="10" rx="2" style="fill:#e05a4a"/>${sparkle(193, 72, 8)}${T(235, 160, 'はんしゃばん', 'tx-w')}`,
+  };
 })();

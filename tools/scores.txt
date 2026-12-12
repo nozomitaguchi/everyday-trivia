@@ -110,7 +110,6 @@ bruise D4 O3 2026-12-03
 sunburn D4 O3 2026-12-07
 motion-sickness D4 O3 2026-12-07
 rainbow D4 O3 2026-12-07
-cat D3 O3 2026-12-12
 lips D3 O3 2026-12-12
 nose D3 O3 2026-12-12
 sleep D3 O3 2026-12-12
@@ -146,3 +145,4 @@ rain-snow D4 O4 2026-12-12
 voice D4 O4 2026-12-12
 mosquito D4 O4 2026-12-12
 bones D4 O4 2026-12-12
+cat D4 O4 2026-12-12
