@@ -112,7 +112,6 @@ lips D3 O3 2026-12-12
 nose D3 O3 2026-12-12
 sleep D3 O3 2026-12-12
 mikan D3 O3 2026-12-12
-chameleon D3 O3 2026-12-12
 pee D3 O3 2026-12-12
 mouth D3 O3 2026-12-12
 handedness D3 O3 2026-12-12
@@ -123,8 +122,6 @@ sunflower D3 O3 2026-12-12
 clover D3 O3 2026-12-12
 sakura D3 O3 2026-12-12
 iron-bar D3 O3 2026-12-12 noword
-fireworks D3 O3 2026-12-12
-fire-truck D3 O3 2026-12-12
 konbu D3 O3 2026-12-12
 nosebleed D3 O3 2026-12-12
 sweat D3 O3 2026-12-12
@@ -144,3 +141,6 @@ airplane D4 O4 2026-12-12
 bird D4 O4 2026-12-12
 breathing D4 O4 2026-12-12
 bus D4 O4 2026-12-12
+chameleon D4 O4 2026-12-12
+fire-truck D4 O4 2026-12-12
+fireworks D4 O4 2026-12-12
