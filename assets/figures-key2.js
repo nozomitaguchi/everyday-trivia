@@ -116,4 +116,36 @@
     alt: 'いえの まどや げんかんの じょうに、シーピーマークが あるか さがして みよう',
     svg: `<rect x="40" y="30" width="120" height="140" rx="6" style="fill:${C.waterL};stroke:${C.gray};stroke-width:3"/>${badge(130, 150, 14)}<circle cx="130" cy="150" r="22" style="fill:none;stroke:${C.red};stroke-width:3;stroke-dasharray:4 3"/>${kid(240, 80, 1)}${sub('まどの すみを みてみよう', 194)}`,
   };
+  F['kgw-hook'] = {
+    alt: '「かぎ」は、さきが まがった どうぐの「かぎ（かぎ）」と おなじ ところから きた ことば',
+    svg: `${key(50, 90, 1)}${T(90, 140, 'かぎ', 'tx-s')}<path d="M230 30V110Q230 140 205 140Q185 140 185 120" style="fill:none;stroke:${IRON};stroke-width:7;stroke-linecap:round"/>${T(230, 170, 'さきが まがった かぎ', 'tx-s')}${T(150, 96, '＝', 'tx')}${sub('おなじ ねっこの ことば', 194)}`,
+  };
+  F['kgw-old'] = {
+    alt: '720ねんの『にほんしょき』に「かぎ」と よませる ことばが でて くる',
+    svg: `<rect x="70" y="40" width="180" height="110" rx="4" style="fill:#f1e3c4;stroke:#b0835a;stroke-width:2"/>${T(160, 85, 'かぎ', 'tx-b')}<path d="M100 110H220M100 125H200" style="stroke:${C.gray};stroke-width:2"/>${sub('720ねんの ほん', 186)}`,
+  };
+  F['kgw-hold'] = {
+    alt: '「かぎを にぎる」は、とくために いちばん だいじな ものを もって いる こと',
+    svg: `${adult(80, 110, 1)}${key(140, 70, 0.8)}${say(190, 40, 110, 46, 'これが だいじ', 175, 75)}${sub('かぎを にぎる', 190)}`,
+  };
+  F['kgh-ebi'] = {
+    alt: 'えびのように はんえんけいに まがった「えびじょう」。あすかじだいの ものも みつかって いる',
+    svg: `<path d="M90 110Q90 50 160 50Q230 50 230 110" style="fill:none;stroke:${IRON};stroke-width:8"/><rect x="80" y="100" width="160" height="30" rx="8" style="fill:${IRON}"/>${T(160, 166, 'えびじょう', 'tx')}${sub('あすかじだいの ものも ある', 192)}`,
+  };
+  F['kgh-egypt'] = {
+    alt: 'エジプトでは、やく 4000ねんまえの かべえに おおきな きの かぎが かかれて いる',
+    svg: `<rect x="40" y="30" width="240" height="130" rx="6" style="fill:#e9d7a8"/><path d="M90 60V140" style="stroke:${WOOD};stroke-width:10"/><path d="M90 60H200M180 60V80M195 60V80" style="stroke:${WOOD};stroke-width:10"/>${adult(240, 100, 0.6)}${sub('やく 4000ねんまえの かべえ', 188)}`,
+  };
+  F['kgk-fire'] = {
+    alt: 'どぞうの かべは 20〜30センチの あつさ。かじの ときは とびらを しめ、すきまを ねんどで ぬりこめた',
+    svg: `${kura(110, 110, 1)}<path d="M220 150Q230 110 245 140Q255 90 270 135Q280 115 285 150Z" style="fill:#e0625a"/>${T(110, 186, 'かべ 20〜30センチ', 'tx-s')}${T(250, 178, 'かじ', 'tx-s')}`,
+  };
+  F['kgc-attack'] = {
+    alt: 'ドア・じょう・ガラス・シャッターなどを、ほんとうの てぐちを もとに こうげきして ためす',
+    svg: `${lockBox(90, 100, 1)}<path d="M170 70L210 110M210 70L170 110" style="stroke:${LOCKD};stroke-width:5"/>${clock(250, 90, 26, 0, 25)}${sub('ほんとうの てぐちで ためす', 186)}`,
+  };
+  F['kgc-count'] = {
+    alt: '2026ねん 3がつの おわりには、17しゅるい 3545ひんもくが のって いる',
+    svg: `${['ドア', 'じょう', 'まど', 'ガラス'].map((s, i) => chip(70 + i * 60, 80, s, i % 2 ? C.grayL : '#f6e7b5', 27)).join('')}${T(160, 140, '17しゅるい 3545ひんもく', 'tx')}${sub('2026ねん 3がつ', 186)}`,
+  };
 })();
