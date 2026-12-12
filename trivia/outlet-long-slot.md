@@ -52,9 +52,13 @@ kidtitle: コンセントの あなの ながさ
 
 {{fig:ol-earth-wire}}
 
+- 「あぶない電気は、太い線で地面へにがす」という見方は、避雷針にも使える。避雷針はかみなりをよけるのではなく、建物の外の太い線を通して、地面にうめた金属へ電気を流す（NOAA 米国気象局「Lightning Rods」）→[避雷針はかみなりを呼んでいるのか、よけているのか](thunder-rod.md)
+
+{{fig:ol-thunder-same}}
+
 ### みてみよう
 
-- 家のコンセントで、2つの穴の長さをくらべる。長いほうはどちら側か、予想してから見る（何も差しこまず、見るだけ）
+- 家のコンセントで、2つの穴の長さをくらべる。長いほうはどちら側か、予想してから見る（何も差しこまず、見るだけ）。大きな建物の屋上の避雷針から、地面まで下りてくる線をさがしてみよう
 
 {{fig:ol-look-slot}}
 
@@ -118,3 +122,4 @@ kidtitle: コンセントの あなの ながさ
 - [パナソニック TERASU辞書「極性接地側表示」](https://www2.panasonic.biz/jp/terasu/skill/dictionary/Polargroundsidedisplay.html)：接地側極には「W」または「N」。接地側線（白線）、非接地側線（黒線）
 - [経済産業省 別表第四 配線器具（旧版、PDF）](https://www.meti.go.jp/policy/consumer/seian/denan/PDF/old_beppyou4.pdf)：接地側である旨の表示はN又はW
 - [日本配線システム工業会「配線器具Q&A コンセント」](https://www.jewa.or.jp/qa/receptacle.html)：Q.006 穴形状は元々アメリカの規格が基、左右の長さが異なるのは極性を設けることを考慮したため。一般的な2極プラグは刃の幅が同じで極性なし、一部の計測器は極性付プラグ。Q.001 接地極、日本では接地極付きが普及していないためアース線を壁のアースターミナルに接続
+- [NOAA National Weather Service "Lightning Rods"](https://www.weather.gov/safety/lightning-rods)：雷保護システムは、放電を地面（接地）へ安全に流す道

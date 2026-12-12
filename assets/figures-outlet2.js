@@ -492,4 +492,8 @@
       <circle class="ln" cx="196" cy="85" r="24"/>${T(270, 50, 'ひしがたの', 'tx-s')}${T(270, 66, 'マークは どこ？', 'tx-s')}
       ${eye(120, 150)}`,
   };
+  F['ol-thunder-same'] = {
+    alt: 'せんたくきの アースせんも ひらいしんも、あぶない でんきを じめんへ にがす',
+    svg: `<rect x="30" y="80" width="70" height="70" rx="6" style="fill:#eef2f5;stroke:#7d8a94;stroke-width:2"/><circle cx="65" cy="115" r="20" style="fill:#cfe3ef;stroke:#7d8a94;stroke-width:2"/><path d="M100 140 H120 V170" style="fill:none;stroke:#2e8b57;stroke-width:3"/>${T(65, 66, 'せんたくき', 'tx-s')}<rect x="200" y="70" width="60" height="100" style="fill:#e7e1d4;stroke:#8f8775;stroke-width:2"/><path d="M230 70 V44" style="stroke:#555;stroke-width:3"/><path d="M232 44 V170" style="stroke:#2e8b57;stroke-width:3"/><path d="M266 30 l-12 14 h10 l-12 14" style="fill:none;stroke:#e0a300;stroke-width:3"/>${T(160, 60, 'ひらいしん', 'tx-s')}<path d="M0 170 H320 V200 H0 Z" style="fill:#c9a777"/>${T(160, 190, 'どちらも じめんへ にがす', 'tx-s')}`,
+  };
 })();

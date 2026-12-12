@@ -16,6 +16,10 @@ tags: [いきもの, ダンゴムシ, そもそも]
 
 {{fig:pb-crustacean}}
 
+- 「ムシ」とよばれても昆虫とはかぎらない、という見方はクモにも使える。クモは体が2つに分かれ、脚が8本で、昆虫（脚6本）ではない（日本大百科全書「クモ」）→[クモとは何か、なぜ昆虫ではないのか](spider-basics.md)
+
+{{fig:pb-spider-same}}
+
 - 体は頭・胸・腹・尾に分かれる。胸は8節あるが、外から見ると7節に見える。腹は6節
 
 {{fig:pb-body-parts}}
@@ -70,7 +74,7 @@ tags: [いきもの, ダンゴムシ, そもそも]
 
 ### みてみよう
 
-- 地面を歩いているダンゴムシを見かけたら、「昆虫なら6本」と思い出してから、脚が何本あるか数えてみる。歩いていると数えにくいので、何回か見なおす（つかまえずに、見るだけ）
+- 地面を歩いているダンゴムシを見かけたら、「昆虫なら6本」と思い出してから、脚が何本あるか数えてみる。歩いていると数えにくいので、何回か見なおす（つかまえずに、見るだけ）。ダンゴムシとクモを見つけたら、脚の数を数えて、昆虫の6本とくらべてみよう
 
 {{fig:pb-look-legs}}
 
@@ -136,3 +140,4 @@ tags: [いきもの, ダンゴムシ, そもそも]
 - [Animal Diversity Web（ミシガン大学） Armadillidium vulgare（体長、外クチクラの方解石と内クチクラの非晶質炭酸カルシウム）](https://animaldiversity.org/accounts/Armadillidium_vulgare)
 - [Seidl & Ziegler (2012) Electron microscopic and preparative methods for the analysis of isopod cuticle. ZooKeys 176（等脚類のクチクラの4つの層、キチンとタンパク質の繊維、層ごとの炭酸カルシウム）](https://pmc.ncbi.nlm.nih.gov/articles/PMC3335406)
 - [戸田市 ダンゴムシのひみつ（PDF）](https://www.city.toda.saitama.jp/uploaded/attachment/23741.pdf)
+- [日本大百科全書（ニッポニカ）「クモ」（八木沼健夫）コトバンク](https://kotobank.jp/word/%E3%82%AF%E3%83%A2-1527620)：歩脚は4対ある（昆虫は3対）

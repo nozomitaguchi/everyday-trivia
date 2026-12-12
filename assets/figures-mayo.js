@@ -394,4 +394,8 @@
       <rect x="180" y="90" width="44" height="20" rx="4" style="fill:none;stroke:#e0563c;stroke-width:2.5"/>
       ${T(85, 172, 'きみだけ', 'tx-s')}${T(235, 172, 'たまご まるごと', 'tx-s')}`,
   };
+  F['my-soap-same'] = {
+    alt: 'きみの レシチンも せっけんも、みずと あぶらの さかいめに ならんで あぶらを つつむ',
+    svg: `${[0,1].map(k=>{const cx=80+k*160;return `<circle cx="${cx}" cy="96" r="30" style="fill:#f7e27a"/>`+Array.from({length:10},(_,i)=>{const a=i*Math.PI/5,x=cx+Math.cos(a)*30,y=96+Math.sin(a)*30,x2=cx+Math.cos(a)*46,y2=96+Math.sin(a)*46;return `<path d="M${x.toFixed(1)} ${y.toFixed(1)}L${x2.toFixed(1)} ${y2.toFixed(1)}" style="stroke:#8a6a45;stroke-width:2"/><circle cx="${x2.toFixed(1)}" cy="${y2.toFixed(1)}" r="4" style="fill:${k?'#5b9bd5':'#f2b02a'}"/>`}).join('')}).join('')}${T(80, 101, 'あぶら', 'tx-s')}${T(240, 101, 'よごれ', 'tx-s')}${T(80, 166, 'マヨネーズ（きみ）', 'tx-s')}${T(240, 166, 'せっけん', 'tx-s')}${T(160, 192, 'おなじ かたちで あぶらを つつむ', 'tx-s')}`,
+  };
 })();

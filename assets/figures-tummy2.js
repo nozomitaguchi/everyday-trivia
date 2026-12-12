@@ -279,4 +279,8 @@
       <circle class="ln s-red" cx="230" cy="52" r="24" style="stroke-width:2.5;fill:none"/>
       ${T(160, 16, 'みみの ところは なんぼん？', 'tx-s')}`,
   };
+  F['trh-heart-same'] = {
+    alt: 'かみの つつ ひとつで、しんぞうの おとも おなかの おとも きこえる',
+    svg: `${person(80, 175, 1.1)}<path d="M150 70 h60" style="stroke:#c9b48a;stroke-width:14;stroke-linecap:round"/>${T(180, 54, 'かみの つつ', 'tx-s')}<path d="M240 96 c-12 -16 -34 -4 -22 14 l22 22 l22 -22 c12 -18 -10 -30 -22 -14 Z" style="fill:#d8402a"/>${T(240, 150, 'しんぞう', 'tx-s')}<ellipse cx="180" cy="126" rx="18" ry="14" style="fill:#f2c1a0"/>${T(180, 166, 'おなか', 'tx-s')}${T(210, 190, 'どちらの おとも きける', 'tx-s')}`,
+  };
 })();

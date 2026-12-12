@@ -247,4 +247,8 @@
       ${T(160, 132, 'すう じかん 〜 すう じつ', 'tx-s')}
       ${T(160, 156, 'くうきの すいじょうきを すって ふくらむ', 'tx-s')}`,
   };
+  F['pb-spider-same'] = {
+    alt: 'ダンゴムシも クモも「むし」と よばれるが、こんちゅうでは ない。あしの かずで わかる',
+    svg: `${bug(70, 92, 1.1)}${T(70, 150, 'ダンゴムシ', 'tx-s')}${T(70, 170, 'あし 14ほん', 'tx-s')}<circle cx="160" cy="88" r="14" style="fill:#3a3a3a"/><circle cx="160" cy="112" r="18" style="fill:#3a3a3a"/>${[-1,1].map(s=>[0,1,2,3].map(i=>`<path d="M160 ${86+i*6} l${s*28} ${-14+i*10} l${s*10} ${12}" style="fill:none;stroke:#3a3a3a;stroke-width:2"/>`).join('')).join('')}${T(160, 150, 'クモ', 'tx-s')}${T(160, 170, 'あし 8ほん', 'tx-s')}<circle cx="250" cy="84" r="9" style="fill:#8a6a45"/><ellipse cx="250" cy="100" rx="9" ry="8" style="fill:#8a6a45"/><ellipse cx="250" cy="122" rx="11" ry="14" style="fill:#8a6a45"/>${[-1,1].map(s=>[0,1,2].map(i=>`<path d="M250 ${96+i*5} l${s*22} ${-6+i*10}" style="stroke:#8a6a45;stroke-width:2"/>`).join('')).join('')}${T(250, 150, 'こんちゅう', 'tx-s')}${T(250, 170, 'あし 6ほん', 'tx-s')}${T(160, 30, '「むし」と よぶけど…', 'tx-s')}`,
+  };
 })();

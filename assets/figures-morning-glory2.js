@@ -606,4 +606,8 @@
     svg: `${bloom(80, 96, 50)}${kikyo(240, 96, 52)}${T(80, 176, 'アサガオ', 'tx-s')}${T(240, 176, 'キキョウ', 'tx-s')}${T(160, 100, 'くらべる', 'tx-s')}`,
     box: '0 0 320 190',
   };
+  F['asa-f-sunflower-same'] = {
+    alt: 'あさがおも ひまわりも、からだの なかで じかんを はかって うごく',
+    svg: `<circle cx="80" cy="90" r="30" style="fill:#5b6fc4"/><circle cx="80" cy="90" r="9" style="fill:#f4f1fb"/>${T(80, 150, 'あさがお', 'tx-s')}${T(80, 170, 'くらく なって 10じかん', 'tx-s')}${Array.from({length:12},(_,i)=>{const a=i*Math.PI/6;return `<ellipse cx="${(240+Math.cos(a)*30).toFixed(1)}" cy="${(90+Math.sin(a)*30).toFixed(1)}" rx="10" ry="6" transform="rotate(${i*30} ${(240+Math.cos(a)*30).toFixed(1)} ${(90+Math.sin(a)*30).toFixed(1)})" style="fill:#e5b844"/>`}).join('')}<circle cx="240" cy="90" r="20" style="fill:#7a5230"/>${T(240, 150, 'ひまわり', 'tx-s')}${T(240, 170, 'よるの うちに ひがしへ', 'tx-s')}<circle cx="160" cy="90" r="20" style="fill:#fff;stroke:#2a2924;stroke-width:2"/><path d="M160 90 V76 M160 90 H170" style="stroke:#2a2924;stroke-width:2"/>${T(160, 34, 'からだの なかの とけい', 'tx-s')}`,
+  };
 })();

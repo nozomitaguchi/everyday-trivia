@@ -20,6 +20,10 @@ tags: [からだ, おなかの おと, 歴史]
 
 {{fig:trh-laennec}}
 
+- 「からだの中の音を、筒で耳まで運んで聞く」という見方は、心臓の歴史にもつながる。ラエネックが紙の筒で最初に聞いたのは、心臓の音だった（ワシントン大学「History of the Stethoscope」）→[血は体をめぐっている、それがわかるまで](heart-history.md)
+
+{{fig:trh-heart-same}}
+
 - ラエネックはすぐに木で中空の筒を作り、「ステトスコープ（聴診器）」と名づけた。1819年、その使い方をまとめた本『間接聴診法、または肺と心臓の病気の診断』を出した。片方の耳で聞く1本の筒だった
 
 {{fig:trh-1819}}
@@ -116,7 +120,7 @@ tags: [からだ, おなかの おと, 歴史]
 
 ### みてみよう
 
-絵本や病院のポスターで聴診器の絵を見つけたら、耳に入れる管が2本（両耳）か、1本の筒か、を見てみよう。ラエネックの最初の聴診器は、片方の耳で聞く1本の木の筒だった。いまの両耳の形と、どこがちがうかくらべよう。
+絵本や病院のポスターで聴診器の絵を見つけたら、耳に入れる管が2本（両耳）か、1本の筒か、を見てみよう。ラエネックの最初の聴診器は、片方の耳で聞く1本の木の筒だった。いまの両耳の形と、どこがちがうかくらべよう。紙を丸めた筒を胸に当てて、おなかの音と心臓の音がどうちがうか聞きくらべてみよう
 
 {{fig:trh-look}}
 
@@ -190,3 +194,4 @@ tags: [からだ, おなかの おと, 歴史]
 - [Kojima et al. 1999, Ghrelin is a growth-hormone-releasing acylated peptide from stomach（Nature, IDEAS）](https://ideas.repec.org/a/nat/nature/v402y1999i6762d10.1038_45230.html)
 - [Cummings et al. 2001（Diabetes, 要旨）](https://www.qxmd.com/r/11473029)
 - [モーニッケ（長崎大学附属図書館 医学分館）](https://www.lb.nagasaki-u.ac.jp/siryo-search/ecolle/igakushi/contents/08_mohnike.html)
+- [History of the Stethoscope（University of Washington, Advanced Physical Diagnosis）](https://depts.washington.edu/physdx/heart/history.html)：1816年、心臓病の症状の若い女性の胸に紙の筒を当てた

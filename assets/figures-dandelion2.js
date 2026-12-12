@@ -653,4 +653,8 @@
       ${eye(170, 70)}
       ${T(170, 100, 'みるだけ', 'tx-s')}`,
   };
+  F['df-sunflower-same'] = {
+    alt: 'たんぽぽも ひまわりも、ちいさな はなが たくさん あつまって ひとつに みえる',
+    svg: `${Array.from({length:16},(_,i)=>{const a=i*Math.PI/8;return `<ellipse cx="${(80+Math.cos(a)*24).toFixed(1)}" cy="${(92+Math.sin(a)*24).toFixed(1)}" rx="10" ry="3" transform="rotate(${i*22.5} ${(80+Math.cos(a)*24).toFixed(1)} ${(92+Math.sin(a)*24).toFixed(1)})" style="fill:${YEL}"/>`}).join('')}<circle cx="80" cy="92" r="14" style="fill:${YEL2}"/>${T(80, 150, 'たんぽぽ', 'tx-s')}${Array.from({length:14},(_,i)=>{const a=i*Math.PI/7;return `<ellipse cx="${(240+Math.cos(a)*34).toFixed(1)}" cy="${(92+Math.sin(a)*34).toFixed(1)}" rx="12" ry="6" transform="rotate(${i*180/7} ${(240+Math.cos(a)*34).toFixed(1)} ${(92+Math.sin(a)*34).toFixed(1)})" style="fill:${YEL}"/>`}).join('')}<circle cx="240" cy="92" r="24" style="fill:#7a5230"/>${T(240, 150, 'ひまわり', 'tx-s')}${T(160, 97, '＝', 'tx')}${T(160, 182, 'どちらも ちいさな はなの あつまり', 'tx-s')}`,
+  };
 })();
