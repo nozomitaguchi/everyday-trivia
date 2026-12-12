@@ -15,7 +15,6 @@ cicada D4 O3 2026-12-02
 tree D3 O3 2026-11-22
 goosebumps D4 O3 2026-12-01
 fingers D4 O4 2026-11-29
-bird D3 O3 2026-11-24
 dog D4 O3 2026-12-02
 fridge D4 O3 2026-12-07
 mikan D3 O3 2026-11-23
@@ -113,7 +112,6 @@ lips D3 O3 2026-12-12
 nose D3 O3 2026-12-12
 sleep D3 O3 2026-12-12
 mikan D3 O3 2026-12-12
-bird D3 O3 2026-12-12
 chameleon D3 O3 2026-12-12
 pee D3 O3 2026-12-12
 mouth D3 O3 2026-12-12
@@ -145,3 +143,4 @@ mosquito D4 O4 2026-12-12
 bones D4 O4 2026-12-12
 cat D4 O4 2026-12-12
 airplane D4 O4 2026-12-12
+bird D4 O4 2026-12-12
