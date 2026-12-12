@@ -1,5 +1,5 @@
 ---
-title: 体操の試合の鉄棒は、どれくらい大きいのか（高さは278センチでマット約30センチをふくむ、長さ240センチ、棒の太さ2.8センチ、棒ははがね（スチール）でできていて、いまの大きな大会ではステンレスのしんが入る、選手は革のプロテクターを手につける）
+title: 体操の試合の鉄棒は、どれくらい大きいのか（国際体操連盟のきまりで床から280センチ、試合では10センチ上げられる、長さ240センチ、棒の太さ2.8センチ、しなる棒でみがいたはがねの色、下に20センチのマット、ワイヤーで床に引っぱってとめる、1948年のオリンピックまでは自分たちの器具を持ちこめた）
 kidtitle: たいそうの しあいの てつぼうは、どれくらい おおきいの？
 tags: [あそび, てつぼう, スポーツ, 体操, かたち]
 ---
@@ -10,27 +10,37 @@ tags: [あそび, てつぼう, スポーツ, 体操, かたち]
 
 ## なぜそうなっているか
 
-### 高さは278センチ
+### 高さは280センチ
 
-- 試合の鉄棒の高さは**278センチ**。下にしくマット約30センチ分をふくんだ高さ。棒の長さは**240センチ**（国際体操連盟のきまり、Wikipedia「Horizontal bar」）
+- 国際体操連盟のきまりでは、鉄棒の棒の上のはしは、床から**280センチ**。棒の長さは**240センチ**（国際体操連盟「Apparatus Norms」）
 
 {{fig:iron-bar-gym}}
 
-- 棒の太さは**2.8センチ**（Wikipedia「Horizontal bar」）
+- 棒の太さは**2.8センチ**で、はしからはしまで同じ太さ（国際体操連盟「Apparatus Norms」）
 
 {{fig:ibg-thick}}
 
-### はがねの棒
+### しなる、はがね色の棒
 
-- 棒は、ふつう**はがね**（スチール）でできた、つつ形の金属の棒。いまの大きな大会では、ステンレスのしんが入っている（Wikipedia「Horizontal bar」）。金属がつめたく感じるわけは→[冬の鉄棒は、どうしてあんなにつめたいのか](iron-bar-cold.md)
+- 棒は、体重がかかるとしなる。色は、みがいたはがね（スチール）の色のまま（国際体操連盟「Apparatus Norms」）
 
 {{fig:ibg-steel}}
 
-### 手を守るプロテクター
+### マットとワイヤー
 
-- 選手は、ふつう**革（かわ）のプロテクター**（グリップ）を手につけて演技する（Wikipedia「Horizontal bar」）
+- 試合では、棒を10センチ上げてもよい。下には20センチの着地用マットをしき、まわりにも10センチのマットを2まいしく（国際体操連盟「Apparatus Norms」）
 
-{{fig:ibg-grip}}
+{{fig:ibg-raise}}
+
+- 大きく回っても動かないように、鉄棒は太さ1センチまでのワイヤーで床に引っぱってとめる。とめる場所は、たて550センチ、よこ400センチ（国際体操連盟「Apparatus Norms」）
+
+{{fig:ibg-cable}}
+
+### むかしは自分の器具で
+
+- 1948年のオリンピックまでは、チームが自分たちの器具を持ちこんでもよかった（Gymnastics History）。はじめての鉄棒をつくった人は→[鉄棒は、いつからあるのか](iron-bar-history.md)
+
+{{fig:ibg-own}}
 
 ### みてみよう
 
@@ -44,7 +54,7 @@ tags: [あそび, てつぼう, スポーツ, 体操, かたち]
 
 {{fig:iron-bar-gym}}
 
-ぼうは、じょうぶな きんぞくだよ。
+ぼうは、しなる きんぞくだよ。
 
 {{fig:ibg-steel}}
 
@@ -54,13 +64,13 @@ tags: [あそび, てつぼう, スポーツ, 体操, かたち]
 
 ## 6〜9歳むけ
 
-しあいの てつぼうの たかさは、278センチだよ。
+しあいの てつぼうの たかさは、280センチだよ。
 
 {{fig:iron-bar-gym}}
 
-なぜ てに かわを つけるのかな。てを まもる ためだよ。
+なぜ ワイヤーで とめるのかな。おおきく まわっても うごかない ためだよ。
 
-{{fig:ibg-grip}}
+{{fig:ibg-cable}}
 
 ぼうの ふとさは、2.8センチなんだ。
 
@@ -72,4 +82,6 @@ tags: [あそび, てつぼう, スポーツ, 体操, かたち]
 
 ## 出典
 
-- [Wikipedia「Horizontal bar」](https://en.wikipedia.org/wiki/High_bar)：国際体操連盟の器具規格で高さ278cm（約30cmの着地マットをふくむ）・長さ240cm・棒の直径2.8cm、棒はふつうスチールのつつ形の金属棒でいまのトップの大会はステンレスのしん、選手はふつうスエード革のグリップをつける
+- [国際体操連盟（FIG）「Apparatus Norms」Part I–III（2026年版、PDF）](https://www.gymnastics.sport/publicdir/rules/files/en_Apparatus%20Norms%20I-III.pdf)：MAG 6 鉄棒、棒の上端は床から280cm±1cm、試合では20cmの着地マットの上で10cm上げられる、棒の長さ240cm、直径2.8cmで一定、しなる棒でみがいたはがねの色、支柱の間は200cm以上、床への固定は550cm×400cm・ワイヤーは直径1cmまで、10cmの補助マット2枚
+- [Gymnastics History「The evolution of the apparatus dimensions in men’s artistic gymnastics」](https://www.gymnastics-history.com/2022/07/the-evolution-of-the-apparatus-dimensions-in-mens-artistic-gymnastics/)：1948年のオリンピックまでチームは自分の器具を持ちこめた
+- [Encyclopedia.com「Jahn, Friedrich Ludwig」](https://www.encyclopedia.com/sports/sports-fitness-recreation-and-leisure-magazines/jahn-freidrich-ludwig)：ヤーンが最初の鉄棒（ハイバー）をつくった

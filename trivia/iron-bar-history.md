@@ -1,5 +1,5 @@
 ---
-title: 鉄棒は、いつからあるのか（古代ギリシャやローマの曲芸師も棒を使っていた、1793年にドイツのグーツムーツが本『青少年のための体操』で体操にとりいれ、1811年にヤーンがベルリンでさらに広めた、1896年の第1回アテネ・オリンピックで鉄棒の試合があり、15人が出てドイツのヴァインゲルトナーが勝った）
+title: 鉄棒は、いつからあるのか（1793年にドイツのグーツムーツが体操の最初の教科書を書き、1811年にヤーンがベルリンのハーゼンハイデに体操場をひらいてはじめての鉄棒をつくった、1818年ごろプロイセンに体操場が約100か所、1820年に体操が禁止された、1896年の第1回アテネ・オリンピックの鉄棒はドイツのヴァインゲルトナーが優勝）
 kidtitle: てつぼうは、いつから あるの？
 tags: [あそび, てつぼう, スポーツ, 歴史, れきし]
 ---
@@ -10,27 +10,29 @@ tags: [あそび, てつぼう, スポーツ, 歴史, れきし]
 
 ## なぜそうなっているか
 
-### 昔の曲芸
+### 体操の教科書
 
-- 古代ギリシャやローマの曲芸師（きょくげいし）も、棒を使った芸をしていた（Wikipedia「Horizontal bar」）
-
-{{fig:ibh-ancient}}
-
-### 体操の道具に
-
-- 1793年、ドイツの**グーツムーツ**が、本『青少年のための体操』で、鉄棒を体操にとりいれた（Wikipedia「Horizontal bar」）
+- 1793年、ドイツの**グーツムーツ**が、体操の最初の教科書といわれる本『青少年のための体操』を書いた。体操は外でするものと考えていた（Encyclopedia.com）
 
 {{fig:ibh-book}}
 
-- 1811年、**ヤーン**が、鉄棒を使う体操をさらに広め、発展させた（Wikipedia「Horizontal bar」）
+### はじめての鉄棒
+
+- 1811年、**ヤーン**が、ベルリンのハーゼンハイデという原っぱに、外で体操をする場所（体操場）をひらいた（ドイツ連邦政治教育センター）
 
 {{fig:ibh-jahn}}
 
+- ヤーンは、はじめての鉄棒をつくった。平行棒や、とび箱のもとになる道具もヤーンが考えた（Encyclopedia.com）
+
 {{fig:iron-bar-history}}
+
+- 1818年ごろ、プロイセン（いまのドイツの一部）には体操場が約100か所、体操をする人が約6000人いた。でも1820年、国の命令で体操は禁止され、体操場はしめられた（ドイツ連邦政治教育センター）
+
+{{fig:ibh-turnen}}
 
 ### オリンピックへ
 
-- 1896年4月9日、第1回のアテネ・オリンピックで、男子の鉄棒の試合があった。4つの国から15人が出て、ドイツの**ヴァインゲルトナー**が勝った（Wikipedia）。いまの試合の鉄棒の大きさは→[体操の試合の鉄棒は、どれくらい大きいのか](iron-bar-gym.md)
+- 1896年の第1回アテネ・オリンピックで、男子の鉄棒の試合があった。1位はドイツの**ヴァインゲルトナー**、2位も同じドイツのフラトー。ドイツは団体の鉄棒でも勝った（オリンピック公式サイト）。いまの試合の鉄棒は→[体操の試合の鉄棒は、どれくらい大きいのか](iron-bar-gym.md)
 
 {{fig:ibh-1896}}
 
@@ -56,9 +58,9 @@ tags: [あそび, てつぼう, スポーツ, 歴史, れきし]
 
 ## 6〜9歳むけ
 
-ずっと むかしの きょくげいしも、ぼうを つかったよ。
+はじめての てつぼうは、ドイツの ヤーンが つくったよ。
 
-{{fig:ibh-ancient}}
+{{fig:iron-bar-history}}
 
 なぜ がっこうに あるのかな。からだを きたえる どうぐに なったからだよ。
 
@@ -74,5 +76,8 @@ tags: [あそび, てつぼう, スポーツ, 歴史, れきし]
 
 ## 出典
 
-- [Wikipedia「Horizontal bar」](https://en.wikipedia.org/wiki/High_bar)：古代ギリシャやローマの曲芸師も使った、1793年にグーツムーツが著書『青少年のための体操』で体操にとりいれた、1811年にヤーンがさらに使用と発展をうながした
-- [Wikipedia「Gymnastics at the 1896 Summer Olympics – Men's horizontal bar」](https://en.wikipedia.org/wiki/Gymnastics_at_the_1896_Summer_Olympics_%E2%80%93_Men%27s_horizontal_bar)：1896年4月9日、4か国15人が出場、ドイツのヘルマン・ヴァインゲルトナーが優勝
+- [Encyclopedia.com「GutsMuths, J. C. F. (1759–1839)」](https://encyclopedia.com/children/encyclopedias-almanacs-transcripts-and-maps/gutsmuths-j-c-f-1759-1839)：1793年の『Gymnastik für die Jugend』は最初の体操の教科書、体操は外でするもの、1786年からシュネッペンタールの学校で体操を担当
+- [ドイツ連邦政治教育センター（bpb）「200 Jahre Turnbewegung – von der Hasenheide bis heute」](https://www.bpb.de/apuz/33345/200-jahre-turnbewegung-von-der-hasenheide-bis-heute?p=all)：1811年にヤーンがベルリン南部ハーゼンハイデに体操場（Turnplatz）、1818年にプロイセンで約100の体操場と6000人、1820年の内閣命令で体操禁止・体操場閉鎖
+- [Encyclopedia.com「Jahn, Friedrich Ludwig」](https://www.encyclopedia.com/sports/sports-fitness-recreation-and-leisure-magazines/jahn-freidrich-ludwig)：1811年に最初の体操場、ヤーンが最初の鉄棒（ハイバー）・平行棒・跳馬をつくった
+- [オリンピック公式サイト「Athens 1896 Artistic Gymnastics results」](https://olympics.com/en/olympic-games/athens-1896/results/gymnastics-artistic)：1896年アテネ 男子鉄棒 金ヴァインゲルトナー、銀フラトー（ともにドイツ）
+- [オリンピック公式サイト「Weingartner spearheads German gymnastics masterclass」](https://olympics.com/en/news/weingartner-spearheads-german-gymnastics-masterclass)：ヴァインゲルトナーが鉄棒で優勝、ドイツは団体鉄棒・団体平行棒でも優勝
