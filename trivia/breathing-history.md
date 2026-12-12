@@ -16,6 +16,14 @@ tags: [からだ, いき, 酸素, 歴史, れきし]
 
 {{fig:brh-oxygen}}
 
+- プリーストリーの実験は1774年8月1日。レンズで日の光を集めて、水銀のさび（酸化水銀）をあたためた。出てきた気体の中では、ろうそくが明るくもえ、ネズミが長く生きていられた。プリーストリーは「ふつうの空気の5〜6倍よい空気を見つけた」と書いた（アメリカ物理学会）
+
+{{fig:brh-1774}}
+
+- ラボアジエは、プリーストリーの実験をくり返して、この気体を「酸素」と名づけた。ラボアジエは、妻のマリー＝アンヌといっしょに研究をすすめたが、1794年に処刑された（サイエンス・ヒストリー・インスティテュート）
+
+{{fig:brh-name}}
+
 ### 氷とモルモットの実験
 
 - ラボアジエは、**モルモット**を入れものに入れ、そのまわりを氷でかこみ、さらに外を雪でつつんだ。モルモットのからだの熱で、まわりの氷がとける。とけた氷の量から、モルモットが出した熱の量がわかる。ラボアジエはこれを「世界ではじめての動物の熱量計」とよんだ（スミソニアン・マガジン）
@@ -73,3 +81,5 @@ tags: [からだ, いき, 酸素, 歴史, れきし]
 ## 出典
 
 - [Smithsonian Magazine "The Father of Modern Chemistry Proved Respiration Occurred by Freezing a Guinea Pig"](https://www.smithsonianmag.com/smart-news/father-modern-chemistry-proved-respiration-occurred-freezing-guinea-pig-180964596/)：プリーストリーが1774年に酸素をはじめてとり出した、ラボアジエが酸素と名づけた（ギリシャ語で「酸をつくるもの」）、氷でかこみ雪でつつんだ入れものにモルモットを入れた「世界初の動物熱量計」、息がゆっくりした燃焼の一種であることを示した（ミズーリ大学図書館）
+- [アメリカ物理学会 APS News「This Month in Physics History: August 1, 1774: Joseph Priestley」（2010年）](https://www.aps.org/apsnews/2010/08/physics-history-joseph-priestley)：1774年8月1日、レンズで日光を集めて酸化水銀を加熱、出た気体でろうそくが明るくもえネズミが長く生きた、「ふつうの空気の5〜6倍よい空気」
+- [サイエンス・ヒストリー・インスティテュート「Antoine-Laurent Lavoisier」](https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/)：プリーストリーの実験をくり返し気体を「酸素」と命名、妻マリー＝アンヌと研究、1793年に逮捕され1794年春に処刑

@@ -16,6 +16,12 @@ tags: [からだ, おなか, 運動, ふしぎ, しくみ]
 
 {{fig:st-where}}
 
+### どれくらいの人に起こるのか
+
+- ランナーの約70%が、1年のあいだに横っ腹の痛みを経験する。965人の調査では、水泳（75%）、ランニング（69%）、乗馬（62%）で多く、自転車（32%）では少なかった。20歳より若い人は77%、40歳より上の人は40%で、若い人に多い。右がわが左がわの2倍ほど多い（モートンとキャリスター Sports Medicine 2015年）
+
+{{fig:st-sports}}
+
 ### 原因は、まだわかっていない
 
 - 「なぜ起こるのか、はっきりわかっている人はいない」。横隔膜、おなかの中の臓器をつるすひも（じん帯）、腸、神経、臓器を包む膜（腹膜）など、いくつもの説がある（Live Science）
@@ -97,3 +103,5 @@ tags: [からだ, おなか, 運動, ふしぎ, しくみ]
 ## 出典
 
 - [Live Science「What causes you to get a 'stitch in your side'?」](https://www.livescience.com/health/exercise/what-causes-you-to-get-a-stitch-in-your-side)：医学的には exercise-related transient abdominal pain（ETAP）、よくあるが重い病気ではない、典型的には運動で始まり休むと止まる腹部の片側の痛み、原因はだれにもはっきりわからない、1941年の横隔膜の血流不足説は横隔膜も運動中に働くため人気を失った、じん帯説は水泳・ボート・自転車を説明できない、2000年の900人以上の調査からの腹膜の内外の層がこすれる説がもっとも広く受け入れられている、直前の飲食で起こりやすく2004年の研究ではジュースや高糖度スポーツドリンクで水や無飲より多かった、食事は少なめにし高繊維・高脂肪の食事のあとは60〜90分以上あける、続く胸や腹の痛みは受診
+- [D. Morton・R. Callister「Exercise-Related Transient Abdominal Pain (ETAP)」Sports Medicine 45(1): 23–35（2015年）](https://pmc.ncbi.nlm.nih.gov/articles/PMC4281377)：ランナーの約70%が1年に経験、965人の調査で水泳75%・ランニング69%・乗馬62%・自転車32%、20歳未満77%・40歳超40%、右側が左側の最大2倍、腹膜の刺激がいちばん説明できるがまだ推測
+- [R. J. Shephard「The endurance athlete's “stitch”」The Health & Fitness Journal of Canada 8(3)（2015年）](https://hfjc.library.ubc.ca/index.php/HFJC/article/view/191)：持久系の大会ごとに約5人に1人、選手の約3分の2が1年に1回は経験、若い人・経験の少ない人に多い、直前の食べものやこい飲みものをさける、ペースを落とす・前にかがむ・おさえると楽になることがある
