@@ -2,7 +2,7 @@
 // 色の約束：きたい＝しろと はいいろ、うごく ところ＝オレンジ、くうき＝みずいろの やじるし、そと＝こん（さむい）。1まいに ひとつの こと。
 (() => {
   const F = (window.AHA_FIGURES = window.AHA_FIGURES || {});
-  const { C, T, A, L, cap, sub, box, face, kid, adult, sun, clock, bar, star, chip } = window.AHA_KIT2;
+  const { C, T, A, L, cap, sub, box, face, kid, adult, sun, clock, bar, star, chip, flow } = window.AHA_KIT2;
   const BODY = '#f5f6f8', EDGE = '#8a96a0', MOVE = '#e09d62', AIR = '#9cc6d8', NIGHT = '#2f3d55';
   // よこから みた りょかくき（みぎむき）。o.hl: 'wing'|'tail'|'engine'|'cockpit'|'flap'
   const plane = (x, y, s = 1, o = {}) => {
@@ -119,5 +119,44 @@
   F['apc-look'] = {
     alt: 'みてみよう。ひこうきに のったら、ちゃくりくの ころに ふくろや ペットボトルが へこむか みる',
     svg: `<rect x="60" y="60" width="50" height="100" rx="10" style="fill:${AIR};opacity:.7;stroke:${EDGE}"/>${A('M130 110H180')}<path d="M200 60h50v100h-50q10 -50 0 -100z" style="fill:${AIR};opacity:.7;stroke:${EDGE}"/>${sub('へこむ かな？', 186)}`,
+  };
+  // ---------- みがき ----------
+  const biplane = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-50" y="-22" width="100" height="6" rx="2" style="fill:#c9a06a"/><rect x="-50" y="10" width="100" height="6" rx="2" style="fill:#c9a06a"/><path d="M-30 -16V10M30 -16V10" style="stroke:#8a6a4a;stroke-width:2"/><rect x="-60" y="-4" width="80" height="8" style="fill:#e8dcc0"/><path d="M-60 -10V10" style="stroke:#8a6a4a;stroke-width:3"/><path d="M52 -14V14" style="stroke:#8a6a4a;stroke-width:3"/></g>`;
+
+  F['apb-speed'] = {
+    alt: 'とおくへ とぶ ジェットきは やく1まんメートル、ちかい びんは やく6000メートル。はやさは じそく800〜950キロ',
+    svg: `<rect x="0" y="0" width="320" height="200" style="fill:#e3f1f7"/><path d="M0 170H320" style="stroke:#9ab;stroke-width:2"/>${plane(220, 50, 0.45)}${T(80, 54, '1まんメートル', 'tx-s')}${plane(220, 110, 0.4)}${T(80, 114, '6000メートル', 'tx-s')}${T(160, 150, 'じそく 800〜950キロ', 'tx-s')}${sub('たかさと はやさ', 192)}`,
+  };
+  F['apb-jumbo'] = {
+    alt: 'ジャンボきの おもさは やく400トン。500にん いじょう のせて たいへいようを こえた',
+    svg: `${plane(160, 90, 1.1)}${chip(70, 40, '400トン', '#eef1f2', 34)}${chip(260, 150, '500にん', '#fde3c0', 32)}${sub('おおきな ジャンボき', 192)}`,
+  };
+  F['apc-502'] = {
+    alt: '502にんが 20じかんの にせの ひこうを した。きあつが ひくいと 3〜9じかんで きぶんが わるく なる ひとが ふえた',
+    svg: `<rect x="40" y="40" width="160" height="110" rx="20" style="fill:#eef1f2;stroke:${EDGE};stroke-width:3"/>${[0, 1, 2, 3].map(i => kid(70 + i * 36, 100, 0.45)).join('')}${clock(260, 80, 30, 9, 0)}${T(260, 140, '3〜9じかんで', 'tx-s')}${sub('ながい ひこうの じっけん', 192)}`,
+  };
+  F['airplane-words'] = {
+    alt: '「ひこうき」は とぶ・いく・きかいの 3つの じ。はじめは 「き」を べつの じで かいた',
+    svg: `${flow(['とぶ', 'いく', 'きかい'], 90, 60, 100, 34, ['#e3f1f7', '#e3f1f7', '#eef1f2'])}${T(160, 150, '1908ねん しんぶん', 'tx-s')}${sub('そらを とんで いく きかい', 192)}`,
+  };
+  F['apw-1910'] = {
+    alt: '1910ねん12がつ19にち、とうきょうの よよぎで にほんで はじめて ひこうきが とんだ',
+    svg: `<rect x="0" y="140" width="320" height="60" style="fill:#d6e6c0"/>${biplane(160, 80, 1.1)}${chip(270, 40, '1910', '#e5b844', 24)}${sub('よよぎで はじめて とんだ', 192)}`,
+  };
+  F['apw-narahara'] = {
+    alt: '1911ねん、にほんで つくった ひこうきが はじめて とんだ。たかさ やく4メートル、やく60〜70メートル',
+    svg: `<rect x="0" y="140" width="320" height="60" style="fill:#d6e6c0"/>${biplane(170, 100, 0.8)}<path d="M40 140Q170 90 290 140" style="fill:none;stroke:${MOVE};stroke-width:2;stroke-dasharray:6 5"/>${T(160, 172, 'やく60〜70メートル', 'tx-s')}${sub('にほんせいの はじめての ひこう', 192)}`,
+  };
+  F['apw-aero'] = {
+    alt: 'エアロプレーンは 「くうき」と 「すべるように とぶ」から できた ことば',
+    svg: `${chip(70, 90, 'エアロ', '#e3f1f7', 34)}${T(70, 150, 'くうき', 'tx-s')}${T(120, 96, '＋', 'tx')}${chip(170, 90, 'プラネ', '#eef1f2', 34)}${T(170, 150, 'すべるように とぶ', 'tx-s')}${plane(270, 90, 0.35)}${sub('エアロプレーン', 192)}`,
+  };
+  F['apw-plane'] = {
+    alt: 'プレーンには 「たいらな めん」と いう いみが ある。つばさの たいらな めん',
+    svg: `<path d="M40 120L150 90L280 120L170 150Z" style="fill:#eef1f2;stroke:${EDGE};stroke-width:2"/>${T(160, 60, 'たいらな めん＝プレーン', 'tx-s')}${sub('つばさは たいらな めん', 192)}`,
+  };
+  F['apw-look'] = {
+    alt: 'みてみよう。ひこうき、ひこうせん、ひこうじょう。ひこうの つく ことばを さがす',
+    svg: `${plane(90, 60, 0.4)}<ellipse cx="200" cy="60" rx="50" ry="20" style="fill:#d0d6da"/><rect x="40" y="120" width="140" height="20" style="fill:#9aa5a9"/>${kid(260, 100, 0.85)}${sub('ひこうの つく ことば', 192)}`,
   };
 })();
