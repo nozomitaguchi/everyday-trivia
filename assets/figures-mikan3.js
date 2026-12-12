@@ -2,7 +2,7 @@
 // 色の約束：みかん＝オレンジ、はっぱ＝みどり、たちばな＝きいろ、ひふ＝はだいろ、きいろく なった ところ＝きいろ。1まいに ひとつの こと。
 (() => {
   const F = (window.AHA_FIGURES = window.AHA_FIGURES || {});
-  const { C, T, A, L, cap, sub, box, face, kid, adult, bar, sun, star } = window.AHA_KIT2;
+  const { C, T, A, L, cap, sub, box, face, kid, adult, bar, sun, star, chip, flow } = window.AHA_KIT2;
   const OR = '#f0a040', ORD = '#d9822b', LEAF = '#2e8a63', TACHI = '#e5c84a';
   const mikan = (x, y, r = 30, col = OR, leaf = true) => `<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r * 0.82}" style="fill:${col}"/>${Array.from({ length: 6 }, (_, i) => `<circle cx="${x - r * 0.5 + (i % 3) * r * 0.5}" cy="${y - r * 0.3 + Math.floor(i / 3) * r * 0.5}" r="${r * 0.05}" style="fill:${ORD}"/>`).join('')}
       <circle cx="${x}" cy="${y - r * 0.78}" r="${r * 0.12}" style="fill:${LEAF}"/>${leaf ? `<path d="M${x} ${y - r * 0.8}q${r * 0.5} ${-r * 0.5} ${r} ${-r * 0.2}q${-r * 0.5} ${r * 0.3} ${-r} ${r * 0.2}z" style="fill:${LEAF}"/>` : ''}`;
@@ -102,5 +102,50 @@
   F['mky-look'] = {
     alt: 'みてみよう。みかんを よく たべる じきに、じぶんの てのひらと かぞくの てのひらの いろを くらべる',
     svg: `${palm(90, 120, 1.2, '#f3d6a8')}${palm(230, 120, 1.2)}${sub('いろ、ちがう？', 190)}`,
+  };
+  // ---------- みがき ----------
+  F['mkb-satsuma'] = {
+    alt: 'うんしゅうみかんは がいこくでも 「サツマ」と よばれる。アメリカには 1876ねんに つたわった',
+    svg: `${mikan(90, 100, 40)}${chip(220, 70, 'サツマ', '#fde3c0', 36)}${T(220, 140, '1876ねん アメリカへ', 'tx-s')}${sub('がいこくでの なまえ', 192)}`,
+  };
+  F['mky-carrot'] = {
+    alt: 'にんじんや かぼちゃを たくさん たべても てが きいろく なる',
+    svg: `<path d="M60 60L100 150L86 60Z" style="fill:#e8862a"/><path d="M80 60q-10 -20 0 -30q6 14 6 30" style="fill:${LEAF}"/>${T(80, 170, 'にんじん', 'tx-s')}<ellipse cx="170" cy="110" rx="40" ry="30" style="fill:#6a8a3a"/><path d="M170 80v-12" style="stroke:#8a6a3a;stroke-width:4"/>${T(170, 170, 'かぼちゃ', 'tx-s')}${palm(260, 100, 0.9, '#f2d36a')}${sub('みかんだけじゃ ない', 192)}`,
+  };
+  F['mky-eye'] = {
+    alt: 'かんぴしょうでは しろめは きいろく ならない',
+    svg: `<ellipse cx="110" cy="96" rx="60" ry="32" style="fill:#ffffff;stroke:${C.gray};stroke-width:2"/><circle cx="110" cy="96" r="22" style="fill:#6b4f3a"/><circle cx="110" cy="96" r="10" class="coal"/>${T(110, 160, 'しろめは しろい', 'tx-s')}${palm(250, 100, 0.9, '#f2d36a')}${T(250, 160, 'ては きいろ', 'tx-s')}${sub('めは きいろく ならない', 192)}`,
+  };
+  F['mky-bone'] = {
+    alt: 'みかんの いろの もとが ちの なかに おおい ひとは、ほねが もろく なりにくかった',
+    svg: `${[0, 1, 2, 3].map(i => mikan(50 + i * 40, 80, 16, OR, false)).join('')}${T(110, 120, '1にち 4こ くらい', 'tx-s')}<g transform="translate(250 96)"><rect x="-10" y="-40" width="20" height="80" rx="8" style="fill:#f5f1ea;stroke:#c9b48a;stroke-width:2"/><circle cx="-12" cy="-42" r="10" style="fill:#f5f1ea;stroke:#c9b48a;stroke-width:2"/><circle cx="12" cy="-42" r="10" style="fill:#f5f1ea;stroke:#c9b48a;stroke-width:2"/><circle cx="-12" cy="42" r="10" style="fill:#f5f1ea;stroke:#c9b48a;stroke-width:2"/><circle cx="12" cy="42" r="10" style="fill:#f5f1ea;stroke:#c9b48a;stroke-width:2"/></g>${sub('ほねの けんきゅう', 192)}`,
+  };
+  F['mkh-mikkan'] = {
+    alt: 'こうじの あとに あまい しゅるいが きて 「みつかん」と よばれた。むかしは ミッカンと よんだ',
+    svg: `${mikan(80, 100, 26, TACHI, false)}${T(80, 150, 'こうじ', 'tx-s')}${T(140, 106, '→', 'tx')}${mikan(210, 100, 34)}${T(210, 160, 'ミッカン', 'tx-s')}${sub('あまい 「みつかん」', 192)}`,
+  };
+  F['mikan-words'] = {
+    alt: '「みかん」の かんじの はじめは はちみつの 「みつ」。みつのように あまい',
+    svg: `<path d="M60 70h60v70q-30 16 -60 0z" style="fill:#f2c94c;stroke:#c99a2e;stroke-width:2"/>${T(90, 166, 'はちみつ', 'tx-s')}${T(150, 106, '＋', 'tx')}${mikan(230, 100, 40)}${sub('みつのように あまい', 192)}`,
+  };
+  F['mkw-kigo'] = {
+    alt: 'みかんの みは ふゆの きご、はなは なつの きご',
+    svg: `${mikan(90, 100, 34)}${T(90, 160, 'み＝ふゆ', 'tx-s')}${[0, 1, 2, 3, 4].map(i => `<ellipse cx="${230 + Math.cos(i * 1.256) * 14}" cy="${96 + Math.sin(i * 1.256) * 14}" rx="9" ry="6" transform="rotate(${i * 72} ${230 + Math.cos(i * 1.256) * 14} ${96 + Math.sin(i * 1.256) * 14})" style="fill:#ffffff;stroke:#ccc"/>`).join('')}<circle cx="230" cy="96" r="5" style="fill:#f2c94c"/>${T(230, 160, 'はな＝なつ', 'tx-s')}${sub('はいくの きせつ', 192)}`,
+  };
+  F['mkw-satsuma'] = {
+    alt: 'えいごでは うんしゅうみかんを 「サツマ」と よぶ。さつまの くにの なまえから',
+    svg: `<path d="M70 150q-10 -40 20 -70q30 -20 40 10q10 30 -20 60z" style="fill:#d6ecd0;stroke:#5d8a3e;stroke-width:2"/>${T(100, 170, 'さつまの くに', 'tx-s')}${T(170, 110, '→', 'tx')}${chip(250, 100, 'サツマ', '#fde3c0', 40)}${sub('くにの なまえが みかんの なまえに', 192)}`,
+  };
+  F['mkw-route'] = {
+    alt: 'オレンジは サンスクリットごの ナーランガから いろいろな くにを へて えいごに',
+    svg: `${flow(['ナーランガ', 'ナランジ', 'オレンジ'], 90, 60, 100, 38, ['#eeeeee', '#eeeeee', '#fde3c0'])}${T(60, 146, 'インド', 'tx-s')}${T(160, 146, 'アラビア', 'tx-s')}${T(260, 146, 'えいご', 'tx-s')}${sub('ことばの たび', 192)}`,
+  };
+  F['mkw-color'] = {
+    alt: 'いろの なまえの オレンジは 1510ねんだいから。くだものの なまえが さき',
+    svg: `${mikan(90, 100, 36, '#f08a20')}${T(160, 106, '→', 'tx')}<rect x="200" y="66" width="80" height="60" rx="8" style="fill:#f08a20"/>${T(240, 150, 'いろ 1510ねんだい', 'tx-s')}${sub('くだものから いろの なまえ', 192)}`,
+  };
+  F['mkw-look'] = {
+    alt: 'みてみよう。みかんの はこや ふくろに サツマや うんしゅうの じが ないか さがす',
+    svg: `<rect x="40" y="70" width="150" height="90" rx="4" style="fill:#d9b98a;stroke:#a8865a;stroke-width:2"/>${[0, 1, 2].map(i => mikan(80 + i * 40, 64, 18, OR, false)).join('')}<rect x="70" y="100" width="90" height="30" style="fill:#ffffff"/>${kid(250, 90, 0.85)}${sub('はこの じを さがそう', 192)}`,
   };
 })();
