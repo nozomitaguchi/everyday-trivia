@@ -20,11 +20,23 @@ tags: [いきもの, カメレオン, ことば, 名前]
 
 {{fig:cmw-crest}}
 
+- 英語のライオン（lion）も、もとはギリシャ語の「レオン」。ラテン語とフランス語をへて、1100年代の終わりに英語に入った。タンポポの英語ダンデライオンも、フランス語の「ライオンの歯」から（オンライン語源辞典）
+
+{{fig:cmw-lion}}
+
 ### 英語では「変わりやすい人」にも
 
 - 英語には、1300年代の半ばに camelion という形で入った。1580年代には、カメレオンが色を変えることから、「すぐに考えや態度を変える人」という意味でも使われるようになった（Online Etymology Dictionary）。本当の色を変えるしくみは→[カメレオンは、どうやって色を変えるのか](chameleon-color.md)
 
 {{fig:cmw-person}}
+
+- いまのアメリカの辞書でも、「カメレオン」には、トカゲのほかに「まわりに気に入られようとして、考えや行動をよく変える人」「見た目がすぐに変わるもの」という意味がのっている（メリアム・ウェブスター）
+
+{{fig:cmw-dict}}
+
+- 英語には、ギリシャ語からラテン語の「カマエレオン」、フランス語をへて、1300年代に入ってきた（メリアム・ウェブスター）
+
+{{fig:cmw-route}}
 
 - カメレオンの体のつくりは→[カメレオンとは何か](chameleon-basics.md)。昔の人が信じていた言い伝えは→[カメレオンは、昔どう思われていたのか](chameleon-history.md)
 
@@ -71,3 +83,5 @@ tags: [いきもの, カメレオン, ことば, 名前]
 ## 出典
 
 - [Online Etymology Dictionary "chameleon"](https://www.etymonline.com/word/chameleon)：ギリシャ語 khamaileon、khamai「地面の上の」（「小さな」の意も）＋leon「ライオン」、ライオンの部分は一部の種の大きな頭のかざりがたてがみににていたことからかもしれない、英語には14世紀半ばに camelion として、1580年代に「変わりやすい人」の意味
+- [メリアム・ウェブスター英語辞典「chameleon」](https://merriam-webster.com/dictionary/chameleon)：トカゲのほか、人に気に入られるためなどに考えや行動をよく変える人、見た目がすぐ変わるもの、初出は14世紀、中英語 camelion←中フランス語←ラテン語 chamaeleon←ギリシャ語 chamaileōn（chamai「地面の上」＋leōn「ライオン」）
+- [オンライン語源辞典「lion」](https://www.etymonline.com/jp/word/lion)：古フランス語 lion←ラテン語 leo←ギリシャ語 leon、英語には12世紀後半、dandelion は古フランス語 dent de lion（ライオンの歯）から

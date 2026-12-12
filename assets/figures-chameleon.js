@@ -2,7 +2,7 @@
 // 色の約束：カメレオン＝みどり、した＝ピンク、えだ＝ちゃいろ、むし＝オレンジ。1まいに ひとつの こと。
 (() => {
   const F = (window.AHA_FIGURES = window.AHA_FIGURES || {});
-  const { C, T, A, L, cap, sub, box, face, kid, adult, bug, ng, ok, bar } = window.AHA_KIT2;
+  const { C, T, A, L, cap, sub, box, face, kid, adult, bug, ng, ok, bar, chip, drop, sun } = window.AHA_KIT2;
   const GR = '#5fa04e', GRD = '#3f7a34', TONGUE = '#e3aab2', BR = '#8a6a4a';
   const branch = (x1, y, x2) => `<path d="M${x1} ${y}H${x2}" style="stroke:${BR};stroke-width:8;stroke-linecap:round"/>`;
   // えだに とまる カメレオン（みぎむき）。o.tongue: したの ながさ
@@ -111,5 +111,34 @@
   F['cmw-look'] = {
     alt: 'みてみよう。カメレオンの あたまの かたちを しゃしんで みて、ライオンに にて いるか かんがえる',
     svg: `${cham(110, 120, 1.4)}<circle cx="250" cy="90" r="34" style="fill:${C.yellow}"/>${T(180, 186, 'にてる？', 'tx-s')}`,
+  };
+  // ---------- みがき ----------
+  F['cmb-match'] = {
+    alt: 'いちばん ちいさい リーフカメレオンは やく16ミリで、マッチの あたまに のるほど',
+    svg: `<rect x="40" y="120" width="200" height="10" rx="3" style="fill:#e8d2a0"/><ellipse cx="250" cy="125" rx="16" ry="12" style="fill:#c9634e"/>${cham(244, 110, 0.32, { col: '#a08a5a' })}${T(150, 160, 'マッチ', 'tx-s')}${T(250, 80, 'やく16ミリ', 'tx-s')}${sub('マッチの あたまに のる', 192)}`,
+  };
+  F['cmb-mood'] = {
+    alt: 'いろを かえるのは、きもちや ひかり、おんど、しめりけに よる',
+    svg: `${cham(90, 100, 1, { col: '#c9634e' })}${chip(220, 50, 'きもち', '#f8dcd6', 30)}${chip(270, 110, 'ひかり', '#f6e08a', 30)}${chip(200, 140, 'おんど', '#d6e2ea', 30)}${sub('きもちや てんきで いろが かわる', 192)}`,
+  };
+  F['cmb-casque'] = {
+    alt: 'エボシカメレオンは あたまの かぶとで よるの みずてきを あつめる。たまごは 1かいに 20〜70こ',
+    svg: `${branch(30, 130, 180)}${cham(100, 110, 1.1)}<path d="M120 76L140 50L150 80Z" style="fill:${GRD}"/>${drop(146, 40, 0.6, C.water)}${[0, 1, 2, 3, 4, 5].map(i => `<ellipse cx="${220 + (i % 3) * 22}" cy="${110 + Math.floor(i / 3) * 24}" rx="8" ry="10" style="fill:#f5f1ea;stroke:#c9b48a"/>`).join('')}${T(242, 80, '20〜70こ', 'tx-s')}${sub('かぶとで みずを あつめる', 192)}`,
+  };
+  F['cmt-25'] = {
+    alt: 'からだ 47ミリの ちいさな カメレオンの したは、からだの 2.5ばいまで のびた',
+    svg: `${branch(20, 130, 90)}${cham(60, 110, 0.6, { tongue: 180 })}<path d="M40 150H90" class="ln"/>${T(65, 170, 'からだ', 'tx-s')}<path d="M90 150H300" class="ln" style="stroke-dasharray:5 4"/>${T(200, 170, 'した 2.5ばい', 'tx-s')}${sub('からだの 2.5ばいの した', 192)}`,
+  };
+  F['cmw-dict'] = {
+    alt: 'いまの じしょでも、カメレオンには かんがえを よく かえる ひと と いう いみが ある',
+    svg: `<rect x="50" y="40" width="110" height="130" rx="6" style="fill:#6a98bd"/><rect x="60" y="50" width="90" height="110" style="fill:#ffffff"/>${[70, 90, 110, 130].map(y => `<path d="M70 ${y}H140" style="stroke:${C.gray};stroke-width:2"/>`).join('')}${face(240, 90, 1)}${T(240, 150, 'よく かわる ひと', 'tx-s')}${sub('じしょの いみ', 192)}`,
+  };
+  F['cmw-route'] = {
+    alt: 'ギリシャごから ラテンご、フランスごを へて えいごに はいった',
+    svg: `${['ギリシャ', 'ラテン', 'フランス', 'えいご'].map((t, i) => `${chip(50 + i * 74, 90, t, i === 3 ? '#d6ecd0' : '#eeeeee', 30)}${i < 3 ? T(87 + i * 74, 96, '→', 'tx-s') : ''}`).join('')}${T(272, 140, '1300ねんだい', 'tx-s')}${sub('ことばの たび', 192)}`,
+  };
+  F['cmw-lion'] = {
+    alt: 'えいごの ライオンも ギリシャごの レオンから。ダンデライオンは 「ライオンの は」',
+    svg: `<circle cx="90" cy="90" r="40" style="fill:#d9a04a"/><circle cx="90" cy="90" r="26" style="fill:#f0c878"/><circle cx="82" cy="86" r="3" class="coal"/><circle cx="98" cy="86" r="3" class="coal"/>${T(90, 160, 'ライオン', 'tx-s')}<circle cx="230" cy="80" r="20" style="fill:#f2c94c"/><path d="M230 100V150" style="stroke:#5d8a3e;stroke-width:4"/><path d="M230 140l-30 -10l10 -6l-14 -8M230 140l30 -10l-10 -6l14 -8" style="fill:none;stroke:#5d8a3e;stroke-width:3"/>${T(230, 170, 'ダンデライオン', 'tx-s')}${sub('どちらも 「ライオン」', 192)}`,
   };
 })();

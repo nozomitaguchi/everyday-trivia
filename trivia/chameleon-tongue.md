@@ -42,6 +42,10 @@ tags: [いきもの, カメレオン, は虫類, しくみ]
 
 {{fig:cmt-small}}
 
+- アンダーソンさんは、20種55ひきのカメレオンが虫をとる279回を調べた。体長47ミリの小さなカメレオンでは、舌が体の長さの2.5倍までのびた。舌のいちばん速いときの速さは、秒速約2.9〜5.4メートルだった（アンダーソン、2016年）
+
+{{fig:cmt-25}}
+
 ### みてみよう
 
 - カメレオンが虫をとる動画を、スロー再生やコマ送りで見る。舌が出てからもどるまで、何コマかかるか数えてみよう。舌の先が丸くふくらんでいるところもさがす
@@ -88,3 +92,4 @@ tags: [いきもの, カメレオン, は虫類, しくみ]
 
 - [Brown University "Chameleon tongues pack a powerful punch"（2016年1月4日）](https://www.brown.edu/news/2016-01-04/chameleon)：クリストファー・アンダーソン、Scientific Reports、20種を調査、*Rhampholeon spinosus* は数インチで舌を体長の2.5倍のばし最大加速度264g、筋肉1kgあたり1万4040ワットでは虫類・鳥・ほ乳類で最大・脊椎動物ではサンショウウオについで2番目、エネルギーの多くは弾性組織にたくわえられ反動で増す、小さい種ほど体にくらべ発射装置が大きい、*Furcifer oustaleti* はその18％未満
 - [National Geographic "Chameleons"](https://www.nationalgeographic.com/animals/reptiles/facts/chameleons)：舌は体長の2倍、先はすいつくよう、体重の30％までのえものをとれる
+- [C. V. Anderson「Off like a shot: scaling of ballistic tongue projection reveals extremely high performance in small chameleons」Scientific Reports 6: 18625（2016年）](https://pmc.ncbi.nlm.nih.gov/articles/PMC4698635)：20種9属55個体・279回の捕食を測定、最大加速度約2590 m/s²（約264g）、筋肉1kgあたり1万4040W、体長47mmの個体で舌は体長の2.5倍、最大速度は2.91〜5.41 m/s
