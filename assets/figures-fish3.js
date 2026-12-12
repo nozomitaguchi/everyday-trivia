@@ -2,7 +2,7 @@
 // 色の約束：さかな＝あお、ひれ＝こい あお、うろこ＝しろの せん、えら＝あか、うきぶくろ＝しろ、みず＝うすい みずいろ。1まいに ひとつの こと。
 (() => {
   const F = (window.AHA_FIGURES = window.AHA_FIGURES || {});
-  const { C, T, A, sub, kid, adult, chip, ok, ng } = window.AHA_KIT2;
+  const { C, T, A, L, sub, kid, adult, chip, ok, ng, flow, say } = window.AHA_KIT2;
   const BODY = '#6a98bd', FIN = '#4f7a9e', GILL = '#d9776c', BLAD = '#f4f6f8', SEA = '#e3f1f7', FOSSIL = '#c9b48a', ROCK = '#e8dcc0';
   // よこむきの さかな（みぎが あたま）
   const fish = (x, y, s = 1, col = BODY, extra = '') => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-70 0L-96 -22V22Z" style="fill:${FIN}"/><path d="M-20 -26L0 -44L20 -26Z" style="fill:${FIN}"/><path d="M-30 24L-20 38L-8 24Z" style="fill:${FIN}"/><path d="M14 22L26 36L32 20Z" style="fill:${FIN}"/><ellipse cx="0" cy="0" rx="72" ry="30" style="fill:${col}"/><path d="M36 -16Q28 0 36 16" style="fill:none;stroke:${GILL};stroke-width:3"/><path d="M40 6L54 18L44 4Z" style="fill:${FIN}"/><circle cx="52" cy="-8" r="5" style="fill:#ffffff"/><circle cx="53" cy="-8" r="2.5" style="fill:#222"/>${extra}</g>`;
@@ -61,5 +61,58 @@
   F['fsh-look'] = {
     alt: 'みてみよう。はくぶつかんで、さかなの かせきを さがして みる',
     svg: `<rect x="40" y="50" width="150" height="100" rx="6" style="fill:${ROCK};stroke:#a89c86;stroke-width:2"/><path d="M70 100Q115 80 160 100Q115 116 70 100Z" style="fill:none;stroke:#8a7450;stroke-width:3"/>${kid(260, 90, 0.9)}${sub('はくぶつかんで かせきを みよう', 192)}`,
+  };
+  // ---------- みがき ----------
+  F['fsb-28000'] = {
+    alt: 'さかなは せかいに やく2まん8000しゅ。いちばん ちいさいのは やく7.9ミリ、ジンベエザメは 20メートル ちかく',
+    svg: `${fish(70, 110, 0.15)}${T(70, 140, '7.9ミリ', 'tx-s')}<g transform="translate(200 100) scale(0.9)"><ellipse rx="100" ry="34" style="fill:#5a6e86"/>${[0, 1, 2, 3, 4, 5, 6, 7].map(i => `<circle cx="${-70 + i * 18}" cy="${-10 + (i % 2) * 12}" r="3" style="fill:#ffffff"/>`).join('')}<path d="M90 0L124 -26V26Z" style="fill:#5a6e86"/></g>${T(200, 160, 'ジンベエザメ 20メートル', 'tx-s')}${chip(60, 50, '2まん8000しゅ', '#e3f1f7', 44)}${sub('ちいさい さかなと おおきい さかな', 192)}`,
+  };
+  F['fsb-hole'] = {
+    alt: 'そくせんは うろこに ならんだ あなで、みずの ながれや ふるえを かんじる',
+    svg: `${sea()}${fish(150, 100, 1.4, BODY, scales + lateral)}${[0, 1, 2].map(i => `<path d="M${20 + i * 12} ${70 + i * 10}q8 10 0 20" style="fill:none;stroke:#6a98bd;stroke-width:2"/>`).join('')}${sub('みずの ゆれを かんじる', 192)}`,
+  };
+  F['fsb-lung'] = {
+    alt: 'うきぶくろは もとは いきを する ふくろ。ハイギョは いまも うきぶくろで くうきを すう',
+    svg: `${sea()}${fish(140, 110, 1.2, '#7a8a6a', bladder)}<path d="M150 0V60" style="stroke:#9ab;stroke-width:2;stroke-dasharray:4 4"/>${[0, 1, 2].map(i => `<circle cx="${150 + i * 6}" cy="${40 - i * 14}" r="5" style="fill:#ffffff;stroke:#9ab"/>`).join('')}${T(250, 60, 'くうきを すう', 'tx-s')}${sub('ハイギョの うきぶくろ', 192)}`,
+  };
+  F['fsh-510'] = {
+    alt: 'アメリカの ワイオミングしゅうでは やく5おく1000まんねんまえの さかなの かせきも みつかった',
+    svg: `<rect x="40" y="60" width="240" height="100" rx="10" style="fill:${ROCK}"/>${fish(160, 110, 0.6, FOSSIL)}${chip(270, 50, '5おく', '#e5b844', 24)}${sub('ワイオミングの かせき', 192)}`,
+  };
+  F['fsh-shark'] = {
+    alt: 'サメや エイの なかまは やく4おくねんまえに あらわれた',
+    svg: `${sea()}<g transform="translate(150 100)"><path d="M-90 0Q-40 -30 40 -14L70 0L40 14Q-40 30 -90 0Z" style="fill:#7a8a96"/><path d="M-10 -20L10 -48L20 -18Z" style="fill:#7a8a96"/><path d="M-90 0L-118 -26L-108 0L-118 24Z" style="fill:#7a8a96"/><circle cx="46" cy="-4" r="3" class="coal"/></g>${chip(270, 46, '4おく', '#e5b844', 24)}${sub('サメの なかまは 4おくねんまえ', 192)}`,
+  };
+  F['fsh-search'] = {
+    alt: 'かわの さんかくすの ちそうを ねらって、5かいめの ちょうさで ティクターリクを みつけた',
+    svg: `<rect x="0" y="120" width="320" height="80" style="fill:${ROCK}"/>${adult(90, 40, 0.9)}<path d="M110 116l30 -30" style="stroke:#8a6a4a;stroke-width:4"/>${fish(230, 150, 0.6, FOSSIL)}${chip(260, 60, '5かいめ', '#f3e0c8', 30)}${sub('ねらいを つけて さがした', 192)}`,
+  };
+  F['fish-words'] = {
+    alt: '「さかな」は もとは 「さかな（さけの な）」で、おさけと いっしょに たべる もの',
+    svg: `<path d="M70 70h40l-6 80h-28z" style="fill:#ffffff;stroke:${C.gray};stroke-width:2"/>${T(90, 168, 'おさけ', 'tx-s')}${T(140, 112, '＋', 'tx')}<ellipse cx="230" cy="130" rx="70" ry="16" style="fill:#ffffff;stroke:${C.gray};stroke-width:2"/>${fish(230, 110, 0.55)}${T(230, 168, 'な（おかず）', 'tx-s')}${sub('さけ＋な ＝ さかな', 192)}`,
+  };
+  F['fsw-chusei'] = {
+    alt: '「さかな」が さかな ぜんたいを さす ことばに なったのは ちゅうせいから',
+    svg: `${[0, 1, 2].map(i => fish(80 + i * 80, 100, 0.5, ['#6a98bd', '#c9634e', '#e5b844'][i])).join('')}${T(160, 160, 'ぜんぶ 「さかな」', 'tx-s')}${sub('ちゅうせいから', 192)}`,
+  };
+  F['fsw-uo'] = {
+    alt: 'むかしは さかなを 「うお」「いお」と よんだ',
+    svg: `${fish(90, 100, 0.7)}${say(170, 40, 120, 50, 'うお・いお', 130, 90)}${sub('むかしの よびかた', 192)}`,
+  };
+  F['fsw-irokuzu'] = {
+    alt: 'うろこが あるので、さかなを 「いろくず」とも よんだ',
+    svg: `${fish(110, 100, 1.2, BODY, scales)}${chip(260, 90, 'いろくず', '#e3f1f7', 36)}${sub('うろこ から いろくず', 192)}`,
+  };
+  F['fsw-kanji'] = {
+    alt: '「さかな」の かんじは、さかなの かたちから できた',
+    svg: `${fish(100, 100, 0.8)}${T(180, 108, '→', 'tx')}<g transform="translate(250 96) scale(3.2)">${T(0, 8, '魚', 'tx-b')}</g>${sub('さかなの かたちの じ', 192)}`,
+  };
+  F['fsw-star'] = {
+    alt: 'えいごの フィッシュは むかし みずに すむ いきもの ぜんたいにも つかった。スターフィッシュは ヒトデ',
+    svg: `<path d="M90 50L102 84L138 84L109 104L120 138L90 118L60 138L71 104L42 84L78 84Z" style="fill:#e09d62"/>${T(90, 160, 'スターフィッシュ', 'tx-s')}<path d="M210 120Q240 60 270 120Z" style="fill:#e8d2b0;stroke:#b0835a;stroke-width:2"/>${T(240, 160, 'シェルフィッシュ', 'tx-s')}${sub('さかな じゃなくても フィッシュ', 192)}`,
+  };
+  F['fsw-look'] = {
+    alt: 'みてみよう。「さかな」の じが はいった ことばを さがして よみかたを くらべる',
+    svg: `${chip(70, 70, 'うおいちば', '#e3f1f7', 34)}${chip(160, 70, 'きんぎょ', '#f8dcd6', 34)}${chip(115, 140, 'さかなや', '#f3e0c8', 34)}${kid(250, 90, 0.85)}${sub('よみかたを くらべよう', 192)}`,
   };
 })();
