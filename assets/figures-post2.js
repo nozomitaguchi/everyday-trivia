@@ -140,4 +140,22 @@
     alt: 'ポストの ただしい なまえは ゆうびん さしだしばこ。1997ねんに やく 16まん8せんこ あった',
     svg: `${[60, 110, 160, 210, 260].map(x => square(x, 110, 0.55)).join('')}${T(160, 160, 'やく 16まん8せんこ', 'tx-b')}${sub('1997ねん の ポストの かず', 190)}`,
   };
+  // ---------- あげ（れきし） ----------
+  const runner = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})"><circle cx="0" cy="-40" r="10" style="fill:#f1d9c0"/><path d="M0 -30L-4 0L-18 24M-4 0L12 22M-2 -24L-20 -14M-2 -24L16 -30" style="fill:none;stroke:#555;stroke-width:5;stroke-linecap:round"/><path d="M16 -30V-50" style="stroke:#8a7a60;stroke-width:3"/><rect x="8" y="-60" width="16" height="12" style="fill:${PAPER};stroke:#999"/></g>`;
+  F['psh-hikyaku'] = {
+    alt: 'えどじだいは ひきゃくが はしって てがみを はこんだ。えどから おおさかまで 4〜5にち',
+    svg: `${runner(50, 120)}${A('M85 110H125')}${runner(160, 120)}${T(260, 80, 'えど→おおさか', 'tx-s')}${T(260, 115, '4〜5にち', 'tx-b')}${sub('ひとから ひとへ うけわたす', 186)}`,
+  };
+  F['psh-machi'] = {
+    alt: 'まちの ひとの てがみは、まちびきゃくの みせが みせごと・みちごとに ばらばらに はこんだ',
+    svg: `${[60, 160, 260].map((x, i) => `<rect x="${x - 36}" y="60" width="72" height="60" style="fill:${['#e8d8b0', '#d9e4c8', '#e6d0dc'][i]};stroke:#8a7a60"/><path d="M${x - 44} 64L${x} 36L${x + 44} 64Z" style="fill:#8a7a60"/>${T(x, 96, ['じょう', 'さんど', 'ほか'][i], 'tx-s')}`).join('')}${sub('みせごとに ばらばら', 160)}`,
+  };
+  F['psh-change'] = {
+    alt: '1871ねんに くにの ゆうびんが はじまり、ひきゃくは なくなった。にもつの ひきゃくは うんそうがいしゃに かわった',
+    svg: `${runner(60, 110, 0.9)}${A('M100 100H150')}${round(210, 120, 0.8)}${T(210, 186, 'ゆうびん', 'tx-s')}${T(60, 186, 'ひきゃく', 'tx-s')}${T(285, 80, '1871', 'tx-b')}`,
+  };
+  F['psh-redsame'] = {
+    alt: 'すぐ みつけて ほしい ものを あかく する みかたは、しょうぼうしゃにも つかえる',
+    svg: `${square(80, 120, 0.9)}<rect x="170" y="80" width="120" height="56" rx="6" style="fill:${RED}"/><circle cx="195" cy="140" r="12" style="fill:#333"/><circle cx="265" cy="140" r="12" style="fill:#333"/><rect x="250" y="88" width="30" height="20" style="fill:#cde2e8"/>${T(160, 186, 'どちらも めだつ あか', 'tx-s')}`,
+  };
 })();

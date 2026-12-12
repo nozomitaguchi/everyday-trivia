@@ -15,6 +15,9 @@ Counts the holes the 済 rule cannot see, most holes first:
   word   = the item has no ことば entry (write "noword" on its line in tools/scores.txt if no origin can be confirmed)
   score  = no D/O self-score recorded in tools/scores.txt, or D or O below 3
 An item is 磨 (polished) when all of these are 0. tools/scores.txt: one line per item, "<id> D<1-4> O<1-4> <date> [noword]".
+
+Third stage, 上げ (raise), for items that are already 磨:  python3 tools/coverage.py -u
+Lists the items whose self-score is below D4 or O4 (D4 = 昔→困りごと→今 with names and years; O4 = a link that uses the same way of seeing on another item).
 """
 import os, re, sys
 
@@ -94,6 +97,14 @@ for it in items:
     scorehole = 0 if (sc and sc[0] >= 3 and sc[1] >= 3) else 1
     total = sum(len(v) for v in holes.values()) + word + scorehole
     polish.append((total, it, holes, word, sc, done))
+
+if '-u' in sys.argv:
+    low = [(sc, it) for total, it, holes, word, sc, done in polish if not sc or sc[0] < 4 or sc[1] < 4]
+    low.sort(key=lambda r: ((r[0][0] + r[0][1]) if r[0] else 0, r[1]['slug']))
+    print(f'上げ: のこり {len(low)} / {len(polish)}')
+    for sc, it in low:
+        print(f"  {'D%d O%d' % sc[:2] if sc else '-':6} {it['name']} ({it['slug']})")
+    sys.exit(0)
 
 if '-p' in sys.argv:
     polish.sort(key=lambda r: (-r[0], r[1]['slug']))
