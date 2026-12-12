@@ -104,7 +104,6 @@ bruise D4 O3 2026-12-03
 sunburn D4 O3 2026-12-07
 motion-sickness D4 O3 2026-12-07
 rainbow D4 O3 2026-12-07
-sunflower D3 O3 2026-12-12
 tree D3 O3 2026-12-12
 post D4 O4 2026-12-12
 soap-bubble D4 O4 2026-12-12
@@ -141,3 +140,4 @@ sugar D4 O4 2026-12-12
 washing-machine D4 O4 2026-12-12
 sweat D4 O4 2026-12-12
 sakura D4 O4 2026-12-12
+sunflower D4 O4 2026-12-12
