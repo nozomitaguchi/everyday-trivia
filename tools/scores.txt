@@ -111,3 +111,4 @@ bruise D4 O3 2026-12-03
 sunburn D4 O3 2026-12-07
 motion-sickness D4 O3 2026-12-07
 rainbow D4 O3 2026-12-07
+cat D3 O3 2026-12-12
