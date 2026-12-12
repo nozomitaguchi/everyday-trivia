@@ -132,3 +132,4 @@ natto D3 O3 2026-12-12
 sugar D3 O3 2026-12-12
 sunflower D3 O3 2026-12-12
 clover D3 O3 2026-12-12
+sakura D3 O3 2026-12-12
