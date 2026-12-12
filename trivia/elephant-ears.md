@@ -28,6 +28,12 @@ tags: [いきもの, ゾウ, 耳, 体温, しくみ]
 
 {{fig:epe-kinds}}
 
+### うすい耳の皮ふ
+
+- ゾウの皮ふは平均約18ミリの厚さで、せなかは20〜30ミリもある。でも耳の皮ふは2ミリより薄い。アジアゾウは、足のほかには、あせを出すところがほとんどない（サンディエゴ動物園）。だから、うすくて血管の多い耳が、熱をにがすのに役立つ
+
+{{fig:epe-skin}}
+
 ### 暑い時間は、ひと休み
 
 - アジアゾウは、1日のうちいちばん暑い時間に、休んだり昼ねをしたりする。立ったままでも、横になってもねむれる（スミソニアン国立動物園）
@@ -76,3 +82,4 @@ tags: [いきもの, ゾウ, 耳, 体温, しくみ]
 
 - [Smithsonian's National Zoo "Asian elephant"](https://nationalzoo.si.edu/animals/asian-elephant)：大きな耳は体をひやす装置で、耳をぱたぱたさせると耳の血管から熱がにげる、いちばん暑い時間に休んだり昼ねをしたりし、立っても横になってもねむれる
 - [Live Science "Elephants: Facts about Earth's largest living land animals"](https://www.livescience.com/27320-elephants.html)：アフリカゾウの耳は大きく、アジアゾウの耳は小さく丸い
+- [サンディエゴ動物園 野生生物同盟「Asian Elephant Fact Sheet: Physical Characteristics」](https://ielc.libguides.com/sdzg/factsheets/asianelephant/characteristics)：耳は血管（毛細血管）が多く熱をにがし、ぱたぱたで体をひやす、皮ふは平均約18mm・せなかや腰は20〜30mm・耳は2mm未満、アジアゾウはあせ腺がほぼない（足はあるかもしれない）
