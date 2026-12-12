@@ -2,7 +2,7 @@
 // 色の約束：くちびる＝あか、は＝しろ、した＝ピンク、つば＝みずいろ、みらい＝きいろの つぶ。1まいに ひとつの こと。
 (() => {
   const F = (window.AHA_FIGURES = window.AHA_FIGURES || {});
-  const { C, T, A, L, cap, sub, box, face, kid, adult, drop, chip, flow, ok, ng } = window.AHA_KIT2;
+  const { C, T, A, L, cap, sub, box, face, kid, adult, drop, chip, flow, ok, ng, bar, say } = window.AHA_KIT2;
   const LIP = '#c9634e', TONGUE = '#e88f99', TOOTH = '#ffffff', SPIT = '#9cc8e0', BUD = '#e5b844';
   // ひらいた くち（まえから）
   const mouth = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})">
@@ -112,5 +112,57 @@
   F['mtm-paper'] = {
     alt: '1901ねん、ドイツの ヘーニッヒが、したの ばしょごとに どれくらい うすい あじまで わかるかを しらべて グラフに した',
     svg: `${box(60, 30, 140, 130, '#ffffff')}<rect x="60" y="30" width="140" height="130" rx="10" style="fill:none;stroke:${C.gray};stroke-width:2"/><path d="M80 140H185M80 140V50" class="ln"/><path d="M84 120Q110 60 130 100T180 80" style="fill:none;stroke:${C.blue};stroke-width:3"/>${tongue(260, 96, 0.55)}${sub('1901ねん ドイツの ろんぶん', 192)}`,
+  };
+  // ---------- みがき（きほん・みらい・れきし） ----------
+  F['mob-size'] = {
+    alt: 'おとなの したは、ながさ やく7センチ、はば やく4.7センチ。うごかす きんにくは 7つ',
+    svg: `${tongue(110, 100, 1)}<path d="M178 40V170" class="ln"/><path d="M172 40H184M172 170H184" class="ln"/>${T(236, 100, 'やく7センチ', 'tx-s')}<path d="M60 20H160" class="ln"/>${T(110, 14, 'やく4.7センチ', 'tx-s')}${sub('おとなの したの おおきさ', 192)}`,
+  };
+  F['mob-glands'] = {
+    alt: 'つばは おとなで 1にち やく1から1.5リットル。あごの したから いちばん おおく でる',
+    svg: `${face(90, 90, 1)}<circle cx="64" cy="100" r="8" style="fill:${SPIT}"/><circle cx="96" cy="128" r="10" style="fill:${SPIT}"/><circle cx="90" cy="118" r="5" style="fill:${SPIT}"/>${T(40, 70, 'みみの した', 'tx-s')}${T(130, 150, 'あごの した', 'tx-s')}
+      <rect x="196" y="56" width="70" height="100" rx="8" style="fill:#eef6fb;stroke:${C.gray};stroke-width:2"/><rect x="200" y="80" width="62" height="72" rx="6" style="fill:${SPIT}"/>${T(231, 48, '1にち', 'tx-s')}${T(231, 120, '1リットル', 'tx-s')}${sub('つばは 1にち やく1リットルいじょう', 192)}`,
+  };
+  F['mtb-v'] = {
+    alt: 'したの おくには おおきな つぶが ななめに ならぶ。かずは 8から15こ',
+    svg: `${tongue(110, 100, 1)}${[[-34, -36], [-22, -28], [-10, -20], [10, -20], [22, -28], [34, -36]].map(([a, b]) => `<circle cx="${110 + a}" cy="${100 + b}" r="6" style="fill:${BUD};stroke:#c99a2e;stroke-width:2"/>`).join('')}${L('M150 66L206 60')}${T(250, 56, 'おおきな つぶ', 'tx-s')}${T(250, 80, '8〜15こ', 'tx-s')}${T(110, 26, 'のど がわ', 'tx-s')}${sub('おくに ならぶ おおきな つぶ', 192)}`,
+  };
+  F['mtb-bud'] = {
+    alt: 'みらいは はなの つぼみの かたち。ながさは やく0.07ミリで めでは みえない',
+    svg: `${bud(100, 96, 1.3)}${T(100, 160, 'つぼみの かたち', 'tx-s')}<circle cx="236" cy="96" r="2" style="fill:#333"/><circle cx="236" cy="96" r="34" style="fill:none;stroke:${C.gray};stroke-width:2;stroke-dasharray:5 4"/>${T(236, 150, 'やく0.07ミリ', 'tx-s')}${sub('めでは みえない ちいささ', 192)}`,
+  };
+  F['mth-2002'] = {
+    alt: '2002ねん、2つの たんぱくしつが くみに なって うまみの もとを うけとる しくみが みつかった',
+    svg: `<rect x="100" y="70" width="40" height="80" rx="14" style="fill:${BUD}"/><rect x="146" y="70" width="40" height="80" rx="14" style="fill:#f0c96a"/>${[0, 1, 2].map(i => `<circle cx="${143}" cy="${30 + i * 0}" r="10" style="fill:#8cc47a"/>`).join('')}<path d="M143 42V64" class="arw"/>${T(240, 40, 'うまみの もと', 'tx-s')}${T(250, 120, '2つで ひとくみ', 'tx-s')}${sub('2002ねん うけとる しくみ', 192)}`,
+  };
+
+  // ---------- ことば ----------
+  F['mouth-words'] = {
+    alt: 'いりぐち、でぐち、ひとくち。くちは からだの くち だけで なく、でいりする ところにも つかう',
+    svg: `${mouth(80, 90, 0.6)}${chip(190, 60, 'いりぐち', '#d6ecf5', 32)}${chip(270, 60, 'でぐち', '#d6ecf5', 32)}${chip(230, 126, 'ひとくち', '#f3e0c8', 32)}${sub('いろいろな くち', 192)}`,
+  };
+  F['mow-kojiki'] = {
+    alt: '「くち」と いう ことばは、712ねんの こじきにも でて くる',
+    svg: `<rect x="90" y="40" width="140" height="110" rx="4" style="fill:#f3e6c8;stroke:#b89a64;stroke-width:2"/>${[66, 86, 106, 126].map(y => `<path d="M110 ${y}H210" style="stroke:#b89a64;stroke-width:2"/>`).join('')}${chip(250, 50, '712', '#e5b844', 26)}${sub('712ねんの こじきにも ある', 192)}`,
+  };
+  F['mow-fudoki'] = {
+    alt: '「した」も ふるい ことばで、715ねんごろの ほんに でて くる',
+    svg: `<rect x="90" y="40" width="140" height="110" rx="4" style="fill:#f3e6c8;stroke:#b89a64;stroke-width:2"/>${[66, 86, 106, 126].map(y => `<path d="M110 ${y}H210" style="stroke:#b89a64;stroke-width:2"/>`).join('')}${chip(250, 50, '715', '#e5b844', 26)}${sub('715ねんごろの ほんにも ある', 192)}`,
+  };
+  F['mow-speak'] = {
+    alt: 'したが まわる、したたらず。したは ことばを はなす ちからも あらわす',
+    svg: `${kid(90, 90, 0.9)}${say(150, 40, 150, 60, 'したが まわる', 120, 80)}${sub('したで はなす', 192)}`,
+  };
+  F['mow-koban'] = {
+    alt: 'えどじだいの くだけた ことばでは、こばんを 「した」と よんだ。「した ごまい」は 5りょう',
+    svg: `${[0, 1, 2, 3, 4].map(i => `<ellipse cx="${80 + i * 40}" cy="96" rx="16" ry="26" style="fill:#e5b844;stroke:#b88a24;stroke-width:2"/>`).join('')}${T(160, 150, 'こばん 5まい ＝ 5りょう', 'tx-s')}${sub('こばんを 「した」と よんだ', 192)}`,
+  };
+  F['mow-tongue'] = {
+    alt: 'えいごの タンは、したの ほかに 「ことば」と いう いみも もつ',
+    svg: `${tongue(90, 96, 0.7)}${T(160, 100, '＝', 'tx')}${say(190, 50, 110, 50, 'ことば', 180, 120)}${sub('タン＝した、ことば', 192)}`,
+  };
+  F['mow-look'] = {
+    alt: 'みてみよう。いりぐち、でぐち、かいさつぐち。くちの つく ことばを さがす',
+    svg: `<rect x="40" y="40" width="160" height="40" rx="6" style="fill:#2e8a63"/>${T(120, 66, 'でぐち', 'tx-s')}<rect x="50" y="90" width="60" height="80" style="fill:#c8d2d8"/><rect x="130" y="90" width="60" height="80" style="fill:#c8d2d8"/>${kid(260, 100, 0.85)}${sub('くちの つく ことばを さがそう', 192)}`,
   };
 })();
