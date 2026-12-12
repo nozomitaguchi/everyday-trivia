@@ -111,11 +111,9 @@ nose D3 O3 2026-12-12
 sleep D3 O3 2026-12-12
 mikan D3 O3 2026-12-12
 pee D3 O3 2026-12-12
-mouth D3 O3 2026-12-12
 sugar D3 O3 2026-12-12
 sunflower D3 O3 2026-12-12
 sakura D3 O3 2026-12-12
-konbu D3 O3 2026-12-12
 nosebleed D3 O3 2026-12-12
 sweat D3 O3 2026-12-12
 itch D3 O3 2026-12-12
@@ -143,3 +141,5 @@ handedness D4 O4 2026-12-12
 hiccup D4 O4 2026-12-12
 iron-bar D4 O4 2026-12-12 noword
 key D4 O4 2026-12-12
+konbu D4 O4 2026-12-12
+mouth D4 O4 2026-12-12
