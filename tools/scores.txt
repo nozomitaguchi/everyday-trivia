@@ -105,15 +105,11 @@ bruise D4 O3 2026-12-03
 sunburn D4 O3 2026-12-07
 motion-sickness D4 O3 2026-12-07
 rainbow D4 O3 2026-12-07
-nose D3 O3 2026-12-12
 sleep D3 O3 2026-12-12
-pee D3 O3 2026-12-12
 sugar D3 O3 2026-12-12
 sunflower D3 O3 2026-12-12
 sakura D3 O3 2026-12-12
-nosebleed D3 O3 2026-12-12
 sweat D3 O3 2026-12-12
-itch D3 O3 2026-12-12
 washing-machine D3 O3 2026-12-12
 tree D3 O3 2026-12-12
 post D4 O4 2026-12-12
@@ -142,3 +138,7 @@ konbu D4 O4 2026-12-12
 mouth D4 O4 2026-12-12
 lips D4 O4 2026-12-12
 mikan D4 O4 2026-12-12
+nose D4 O4 2026-12-12
+nosebleed D4 O4 2026-12-12
+itch D4 O4 2026-12-12
+pee D4 O4 2026-12-12
