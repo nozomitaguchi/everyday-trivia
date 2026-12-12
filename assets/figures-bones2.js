@@ -190,4 +190,21 @@
     alt: 'みてみよう。「ほね」や「骨」の つく ことばを あつめる',
     svg: `${['ほねぐみ', 'ほねおり', 'こっせつ', 'せぼね'].map((s, i) => chip(55 + i * 70, 90, s, i % 2 ? C.pale : C.grayL, 32)).join('')}${sub('ほかにも あるかな？', 170)}`,
   };
+  // ---------- みがき（ほね） ----------
+  F['bnf-mesh'] = {
+    alt: 'おれた ところに ちが たまって かたまり、その なかに ほそい いとの あみが できる。そこから ほねづくりが はじまる',
+    svg: `<rect x="30" y="80" width="110" height="34" rx="12" style="fill:${BONE};stroke:${EDGE};stroke-width:2"/><rect x="180" y="80" width="110" height="34" rx="12" style="fill:${BONE};stroke:${EDGE};stroke-width:2"/><ellipse cx="160" cy="97" rx="42" ry="36" style="fill:${MARROW};opacity:.55"/>${Array.from({ length: 5 }, (_, i) => `<path d="M${128 + i * 16} 70L${136 + i * 16} 124M${124} ${76 + i * 11}H${196}" style="stroke:#fff;stroke-width:1.2"/>`).join('')}${T(160, 160, 'ちの かたまりと いとの あみ', 'tx-s')}${sub('ここから ほねが できはじめる', 190)}`,
+  };
+  F['bnf-greenstick'] = {
+    alt: 'こどもの ほねは やわらかいので、わかい えだの ように まがって ひびが はいる「わかぎこっせつ」が おおい',
+    svg: `<path d="M40 110Q80 108 100 90" style="fill:none;stroke:#7a9a50;stroke-width:8;stroke-linecap:round"/><path d="M100 90Q118 104 150 100" style="fill:none;stroke:#7a9a50;stroke-width:8;stroke-linecap:round"/>${T(95, 150, 'わかい えだ', 'tx-s')}<path d="M180 110Q220 108 240 90" style="fill:none;stroke:${EDGE};stroke-width:14;stroke-linecap:round"/><path d="M240 90Q258 104 290 100" style="fill:none;stroke:${EDGE};stroke-width:14;stroke-linecap:round"/><path d="M183 110Q220 108 240 92Q258 104 287 100" style="fill:none;stroke:${BONE};stroke-width:10;stroke-linecap:round"/><path d="M236 84l6 8l-4 6" style="fill:none;stroke:#c0392b;stroke-width:2"/>${T(235, 150, 'こどもの ほね', 'tx-s')}${sub('まがって ひびが はいる', 190)}`,
+  };
+  F['bb-twoway'] = {
+    alt: 'ほねの できかたは ふたとおり。あたまの ほねは まくから じかに、てあしの ほねは なんこつの かたから できる',
+    svg: `<ellipse cx="80" cy="85" rx="50" ry="42" style="fill:${SOFT};opacity:.7"/><ellipse cx="80" cy="85" rx="34" ry="28" style="fill:${BONE};stroke:${EDGE};stroke-width:1.5"/>${T(80, 150, 'あたま：まくから', 'tx-s')}${bone(195, 85, 40, 18, 0, SOFT)}${A('M226 85H246')}${bone(280, 85, 40, 18)}${T(238, 150, 'てあし：なんこつから', 'tx-s')}${sub('ほねの できかた', 190)}`,
+  };
+  F['bb-sen2'] = {
+    alt: 'まえの だいせんもんは ひしがたで 1さいから 1さいはんごろに とじる。うしろの しょうせんもんは さんかくで 3かげつごろに とじる',
+    svg: `<ellipse cx="110" cy="95" rx="66" ry="80" style="fill:${BONE};stroke:${EDGE};stroke-width:1.5"/><path d="M110 15V175" style="stroke:${EDGE};stroke-width:2"/><path d="M110 58L124 72L110 86L96 72Z" style="fill:${SOFT};stroke:${EDGE}"/><path d="M110 150L100 164H120Z" style="fill:${SOFT};stroke:${EDGE}"/>${T(110, 40, 'まえ', 'tx-s')}${L('M128 72L190 62')}${T(250, 56, 'だいせんもん', 'tx-s')}${T(250, 78, '1さい〜1さいはん', 'tx-s')}${L('M122 158L190 140')}${T(250, 134, 'しょうせんもん', 'tx-s')}${T(250, 156, '3かげつ', 'tx-s')}`,
+  };
 })();
