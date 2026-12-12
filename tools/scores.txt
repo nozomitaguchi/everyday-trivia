@@ -134,3 +134,4 @@ sunflower D3 O3 2026-12-12
 clover D3 O3 2026-12-12
 sakura D3 O3 2026-12-12
 iron-bar D3 O3 2026-12-12
+fireworks D3 O3 2026-12-12
