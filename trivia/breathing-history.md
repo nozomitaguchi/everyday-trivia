@@ -10,6 +10,16 @@ tags: [からだ, いき, 酸素, 歴史, れきし]
 
 ## なぜそうなっているか
 
+### もえると「フロギストン」が出ていく？
+
+- 1700年代には、炭や金属のように、もえるものの中には「**フロギストン**」というものが入っていて、もえるとそれが空気の中へ出ていく、という考え（フロギストン説）が広く信じられていた（サイエンス・ヒストリー・インスティテュート）
+
+{{fig:brh-phlogiston}}
+
+- でも、なまりやすずのような金属は、もやすと重くなる。フロギストンが出ていくなら、軽くなるはずだった。この合わないところを、ラボアジエが説明しなおすことになる（サイエンス・ヒストリー・インスティテュート）
+
+{{fig:brh-heavier}}
+
 ### 酸素が見つかる
 
 - 1774年、イギリスの**プリーストリー**が、空気の中から**酸素**をはじめてとり出した。フランスのラボアジエはこの気体を調べ、「**酸素**」と名づけた。名前は、ギリシャ語の「酸をつくるもの」からきている（スミソニアン・マガジン）
@@ -39,6 +49,10 @@ tags: [からだ, いき, 酸素, 歴史, れきし]
 - いまでは、肺でとり入れた酸素が血に入り、からだの中でできた二酸化炭素が、はく息で出ていくことがわかっている→[肺のおくで、空気はどうやって血に入るのか](breathing-alveoli.md)
 
 {{fig:brh-fire}}
+
+- 「からだの中でゆっくりもやして、息で出す」という見方は、体のあぶらにも使える。ダイエットでへった脂肪は、ほとんどが二酸化炭素になって、はく息で出ていく。脂肪10kgのうち8.4kgが息から出る（ミーアマンさんとブラウンさん、2014年）→[脂肪が使われると、どこへ消えるのか](body-fat-where-it-goes.md)
+
+{{fig:brh-fat}}
 
 ### みてみよう
 
@@ -82,4 +96,5 @@ tags: [からだ, いき, 酸素, 歴史, れきし]
 
 - [Smithsonian Magazine "The Father of Modern Chemistry Proved Respiration Occurred by Freezing a Guinea Pig"](https://www.smithsonianmag.com/smart-news/father-modern-chemistry-proved-respiration-occurred-freezing-guinea-pig-180964596/)：プリーストリーが1774年に酸素をはじめてとり出した、ラボアジエが酸素と名づけた（ギリシャ語で「酸をつくるもの」）、氷でかこみ雪でつつんだ入れものにモルモットを入れた「世界初の動物熱量計」、息がゆっくりした燃焼の一種であることを示した（ミズーリ大学図書館）
 - [アメリカ物理学会 APS News「This Month in Physics History: August 1, 1774: Joseph Priestley」（2010年）](https://www.aps.org/apsnews/2010/08/physics-history-joseph-priestley)：1774年8月1日、レンズで日光を集めて酸化水銀を加熱、出た気体でろうそくが明るくもえネズミが長く生きた、「ふつうの空気の5〜6倍よい空気」
-- [サイエンス・ヒストリー・インスティテュート「Antoine-Laurent Lavoisier」](https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/)：プリーストリーの実験をくり返し気体を「酸素」と命名、妻マリー＝アンヌと研究、1793年に逮捕され1794年春に処刑
+- [サイエンス・ヒストリー・インスティテュート「Antoine-Laurent Lavoisier」](https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/)：プリーストリーの実験をくり返し気体を「酸素」と命名、妻マリー＝アンヌと研究、1793年に逮捕され1794年春に処刑、フロギストン説（もえるものはフロギストンをふくみ、もえると空気へ出ていく）、なまりやすずはもやすと重くなる
+- [Meerman R, Brown AJ「When somebody loses weight, where does the fat go?」BMJ 349:g7257（2014年）](https://www.bmj.com/content/349/bmj.g7257)：へった脂肪10kgのうち8.4kgが二酸化炭素として肺から出ていく

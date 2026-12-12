@@ -122,4 +122,16 @@
     alt: 'みてみよう。「いき」の つく ことばを さがす。ためいき、ひといき、いきぬき',
     svg: `${kid(70, 50, 1.1)}${chip(200, 60, 'ためいき', '#e6eef0', 34)}${chip(260, 130, 'ひといき', '#e6eef0', 34)}${sub('「いき」を さがそう', 192)}`,
   };
+  F['brh-phlogiston'] = {
+    alt: 'むかしは、もえる ものの なかの「フロギストン」が もえると でて いくと かんがえられて いた',
+    svg: `<rect x="50" y="110" width="80" height="40" rx="6" style="fill:#555"/><path d="M70 110Q80 70 90 100Q100 60 110 110Z" style="fill:#e09d62"/>${[0, 1, 2].map(i => `<circle cx="${100 + i * 30}" cy="${70 - i * 15}" r="8" style="fill:#c9a0d8;opacity:.8"/>`).join('')}${T(230, 90, 'フロギストン？', 'tx-b')}${sub('むかしの かんがえ', 186)}`,
+  };
+  F['brh-heavier'] = {
+    alt: 'でも きんぞくは もやすと おもく なる。フロギストンが でて いくなら かるく なる はずだった',
+    svg: `<path d="M60 140H260" style="stroke:#777;stroke-width:4"/><path d="M160 140V80" style="stroke:#777;stroke-width:4"/><path d="M90 90L230 70" style="stroke:#777;stroke-width:4"/><rect x="70" y="92" width="40" height="22" style="fill:#aab"/><rect x="210" y="72" width="40" height="18" style="fill:#aab"/>${T(90, 130, 'もやした あと', 'tx-s')}${T(230, 110, 'まえ', 'tx-s')}${sub('もやすと おもく なった', 186)}`,
+  };
+  F['brh-fat'] = {
+    alt: 'からだの あぶらも、つかわれると ほとんどが にさんかたんそに なって はく いきで でて いく',
+    svg: `${face(90, 95, 1.1)}${[0, 1, 2].map(i => `<circle cx="${150 + i * 26}" cy="${96 - i * 4}" r="${8 + i * 2}" style="fill:#cde2e8"/>`).join('')}${T(250, 80, '10kgの うち', 'tx-s')}${T(250, 110, '8.4kg', 'tx-b')}${sub('あぶらは いきで でて いく', 186)}`,
+  };
 })();
