@@ -38,7 +38,7 @@ tags: [いきもの, ネコ, 目, 光, しくみ]
 
 ### そのかわり、くっきりとは見えにくい
 
-- はね返った光は、網膜の上で少し散らばるので、像が少しぼやける。フットさんの解説では、明るい部屋で人と同じくらいくっきり見るには、ネコはものに**約7倍近く**よらなければならない。暗いところでよく見えるかわりに、くっきり見る力を少しゆずっている
+- そのかわり、くっきり見る力は人ほど強くない。フットさんの解説では、明るい部屋で人と同じくらいくっきり見るには、ネコはものに**約7倍近く**よらなければならない。暗いところでよく見えるかわりに、くっきり見る力を少しゆずっている
 
 {{fig:ceg-blur}}
 
@@ -60,7 +60,7 @@ tags: [いきもの, ネコ, 目, 光, しくみ]
 
 {{fig:ceg-day-night}}
 
-- 同じネコやイヌのなかまでも、タペタムがないものがいる。フットさんの解説によると、小さな飼いイヌの中にはタペタムがないものがいて、青い目で白や明るい色の毛の動物の多くもタペタムをなくしている。左右で目の色がちがうネコでは、青いほうの目だけ赤く光ることがある
+- 同じネコやイヌのなかまでも、タペタムがないものがいる。フットさんの解説によると、小さな飼いイヌの中にはタペタムがないものがいて、青い目で白や明るい色の毛の動物の多くもタペタムをなくしている。左右で目の色がちがうネコやイヌでは、青いほうの目は、タペタムが小さかったり、なかったりすることがある（ベックウィズ＝コーエンさんとピーターセン＝ジョーンズさん、2024年）
 
 {{fig:ceg-blue-eye}}
 
@@ -147,4 +147,4 @@ tags: [いきもの, ネコ, 目, 光, しくみ]
 - [Braidee Foote「Why do cats' eyes glow in the dark? A veterinary student explains」The Conversation（WGBH掲載、2022年）](https://www.wgbh.org/news/national/2022-04-11/why-do-cats-eyes-glow-in-the-dark)：tapetum lucidum はラテン語で「かがやくじゅうたん」、網膜のうしろにあり結晶をふくむ細胞が光を網膜へはね返し、もう一度光を吸収するチャンスを与える、ネコではリボフラビン、飼いネコは人が必要な明るさの16%で見える、ひとみは暗い所で人より最大50%大きい、桿体が多い、明るい部屋で人と同じくっきりさで見るには約7倍近づく必要、ネコの目は黄緑や黄オレンジに光り色は個体でちがう、小さな飼いイヌの一部はない、青い目で白や明るい毛の動物の多くはなくしている、ブタ・鳥・爬虫類・多くのげっ歯類・多くの霊長類・人にはない
 - [Texas Parks and Wildlife "Young Naturalist: Eyeshine"](https://tpwd.texas.gov/publications/nonpwdpubs/young_naturalist/animals/eyeshine/index.phtml)：光って見える目は光っておらず、そこにある光をはね返している、ライトや懐中電灯が必要でライトのすぐうしろにいないと見えない、人にはタペタムがなく網膜のうしろの細胞が光を吸収する、ワニは赤オレンジからピンク、シカとネコのなかまは黄や緑、ネコは黄金色から明るい緑、色は種類・光の量・光が当たる向きで変わる
 - [Ollivier FJ ほか「Comparative morphology of the tapetum lucidum (among selected species)」Veterinary Ophthalmology, 2004（PubMed）](https://pubmed.ncbi.nlm.nih.gov/14738502/)：網膜のタペタム（硬骨魚・ワニ・有袋類など）、脈絡膜の細胞性タペタム（肉食動物など）、線維性タペタム（ウシ・ヒツジ・ヤギ・ウマ）、霊長類・リス・鳥・アカカンガルー・ブタにはなく、多くは昼に動く動物
-- [Tapetum lucidum（Wikipedia 英語版）](https://en.wikipedia.org/wiki/Tapetum_lucidum)：網膜を通して光をはね返し像を少しぼやけさせる、左右で目の色がちがうネコやイヌでは青い目が赤く光ることがある（Ollivier 2004 ほかを引用）
+- [Beckwith-Cohen B, Petersen-Jones SM「Manifestations of systemic disease in the retina and fundus of cats and dogs」Frontiers in Veterinary Science 11:1337062, 2024（PMC）](https://pmc.ncbi.nlm.nih.gov/articles/PMC10912207)：色の薄い目ではタペタムが小さい・まだら・ないことがある、虹彩異色では青い目は眼底の色素がうすくタペタムが小さいかないことがある

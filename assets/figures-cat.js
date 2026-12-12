@@ -289,4 +289,8 @@
     svg: `${catFace(70, 100, 0.9, C.cat, { mouth: true })}${[['ニャー', 60], ['ニャオ', 100], ['ミャウ', 140]].map(([s, y]) => `<rect x="150" y="${y - 22}" width="110" height="30" rx="14" class="white"/><rect class="ln thin" x="150" y="${y - 22}" width="110" height="30" rx="14"/>${T(205, y - 2, s, 'tx-s')}`).join('')}
       ${T(205, 180, 'どう きこえる？', 'tx-s')}`,
   };
+  F['ctw-goi'] = {
+    alt: '「みょうぶ」は、ごいより うえの くらいを もつ きゅうちゅうの おんなの ひとの よびな。ネコも おなじ よびなを もらった',
+    svg: `${catSit(90, 110, 1.3, '#f2f2f2', '#bbb')}${T(160, 110, '＝', 'tx-b')}<circle cx="240" cy="70" r="18" style="fill:#f1d9c0"/><path d="M210 150Q214 96 240 92Q266 96 270 150Z" style="fill:#c98aa8"/><path d="M222 60Q240 40 258 60L258 110L222 110Z" style="fill:#333;opacity:.85"/><circle cx="240" cy="72" r="16" style="fill:#f1d9c0"/>${T(240, 176, 'ごいより うえ', 'tx-s')}${T(90, 176, 'ネコ', 'tx-s')}`,
+  };
 })();
