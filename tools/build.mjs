@@ -42,14 +42,23 @@ const itemMd = new Map(allItems.map(i => [i.id, fs.existsSync(path.join(ROOT, `i
 // figures: the figure files only build strings (no DOM), so they run in one shared context with a fake window,
 // in the order index.html loads them (some files use helpers that earlier files put on window);
 // figure files not listed in index.html yet come after, in name order.
+// 古いまとめファイル（figures-home.js など）の絵を、ものごとのファイルで描き直したもの。上書きでよい
+const LEGACY_FIG_OVERRIDES = new Set(['paper-making', 'cardboard-structure', 'outlet-long-slot', 'building-exit-sign-colors']);
 const F = {};
 const figCtx = { window: { AHA_FIGURES: F } };
 vm.createContext(figCtx);
 {
   const listed = [...read('index.html').matchAll(/<script src="assets\/(figures-[^"]+\.js)"><\/script>/g)].map(m => m[1]);
   const all = fs.readdirSync(path.join(ROOT, 'assets')).filter(f => /^figures-.*\.js$/.test(f)).sort();
+  // 同じ名前の絵が2つのファイルにあると、あとから読んだほうで上書きされ、別の記事の絵が入れかわってしまう。見つけたら知らせる
+  const owner = {};
   for (const f of [...listed.filter(f => all.includes(f)), ...all.filter(f => !listed.includes(f))]) {
+    const before = { ...F };
     try { vm.runInContext(read(`assets/${f}`), figCtx, { filename: f }); } catch (e) { console.warn(`warning: ${f}: ${e.message}`); }
+    for (const k of Object.keys(F)) if (F[k] !== before[k]) {
+      if (owner[k] && !LEGACY_FIG_OVERRIDES.has(k)) console.warn(`warning: figure '${k}' in ${f} replaces the one in ${owner[k]}`);
+      owner[k] = f;
+    }
   }
 }
 const hasFig = n => !!(n && F[n]);
