@@ -145,3 +145,4 @@ washing-machine D3 O3 2026-12-12
 tree D3 O3 2026-12-12
 mosquito D3 O3 2026-12-12
 rain-snow D3 O3 2026-12-12
+fish D3 O3 2026-12-12
