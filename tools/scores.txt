@@ -17,7 +17,6 @@ goosebumps D4 O3 2026-12-01
 fingers D4 O4 2026-11-29
 dog D4 O3 2026-12-02
 fridge D4 O3 2026-12-07
-washing-machine D3 O3 2026-11-23
 egg D4 O3 2026-12-02
 nails-and-hair D4 O4 2026-11-24
 pencil D4 O4 2026-11-28
@@ -105,12 +104,7 @@ bruise D4 O3 2026-12-03
 sunburn D4 O3 2026-12-07
 motion-sickness D4 O3 2026-12-07
 rainbow D4 O3 2026-12-07
-sleep D3 O3 2026-12-12
-sugar D3 O3 2026-12-12
 sunflower D3 O3 2026-12-12
-sakura D3 O3 2026-12-12
-sweat D3 O3 2026-12-12
-washing-machine D3 O3 2026-12-12
 tree D3 O3 2026-12-12
 post D4 O4 2026-12-12
 soap-bubble D4 O4 2026-12-12
@@ -142,3 +136,8 @@ nose D4 O4 2026-12-12
 nosebleed D4 O4 2026-12-12
 itch D4 O4 2026-12-12
 pee D4 O4 2026-12-12
+sleep D4 O4 2026-12-12
+sugar D4 O4 2026-12-12
+washing-machine D4 O4 2026-12-12
+sweat D4 O4 2026-12-12
+sakura D4 O4 2026-12-12
