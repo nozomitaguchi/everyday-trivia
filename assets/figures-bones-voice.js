@@ -203,4 +203,8 @@
     alt: 'からだが まわると、めが ひとりでに こきざみに うごく。みて いる ものから めが はなれないように する しくみ',
     svg: `<ellipse cx="110" cy="100" rx="50" ry="30" style="fill:#fff;stroke:#555;stroke-width:2"/><circle cx="110" cy="100" r="16" style="fill:#4a3b30"/>${T(110, 165, '← →', 'tx-b')}${star(250, 100, 18)}${L('M130 100H225')}${sub('めが ちょこちょこ うごく', 28)}`,
   };
+  F['vc-mosquito'] = {
+    alt: 'ふるえる ものの はやさで おとの たかさが きまる。かの はおとが たかいのは、1びょうに やく 470かいも はばたくから',
+    svg: `<ellipse cx="90" cy="100" rx="22" ry="8" style="fill:#555"/><ellipse cx="78" cy="78" rx="8" ry="20" transform="rotate(-25 78 78)" style="fill:#cde2e8;stroke:#888"/><ellipse cx="100" cy="78" rx="8" ry="20" transform="rotate(25 100 78)" style="fill:#cde2e8;stroke:#888"/><path d="M70 104L60 124M90 106L90 126M106 104L118 124" style="stroke:#555;stroke-width:1.5"/><path d="M110 100L130 104" style="stroke:#555;stroke-width:2"/>${T(90, 150, 'か：470かい', 'tx-s')}${T(230, 90, 'プーン', 'tx-b')}${T(230, 120, 'たかい おと', 'tx-s')}${sub('ふるえが はやいと たかい', 186)}`,
+  };
 })();
