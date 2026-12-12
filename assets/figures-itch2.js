@@ -2,7 +2,7 @@
 // 色の約束：ひふ＝はだいろ、あかい ふくらみ＝うすい あか、あぶら＝きいろ、みず＝みずいろ。1まいに ひとつの こと。
 (() => {
   const F = (window.AHA_FIGURES = window.AHA_FIGURES || {});
-  const { C, T, A, sub, kid, adult, chip, bug, sun, ok, ng, clock } = window.AHA_KIT2;
+  const { C, T, A, sub, kid, adult, chip, bug, sun, ok, ng, clock, say } = window.AHA_KIT2;
   const SKIN = '#f3d9c2', SKIND = '#e2b896', WHEAL = '#f0a8a0', WHEALD = '#d9776c', OIL = '#e5c860', WATER = '#8fc6e0', CREAM = '#f4efe2', CRACK = '#b0835a';
   const skin = (y = 110, h = 60) => `<rect x="20" y="${y}" width="280" height="${h}" style="fill:${SKIN}"/><path d="M20 ${y}H300" style="stroke:${SKIND};stroke-width:3"/>`;
   const wheal = (x, y, rx = 22, ry = 12) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" style="fill:${WHEAL};stroke:${WHEALD};stroke-width:2"/><ellipse cx="${x}" cy="${y}" rx="${rx * 0.4}" ry="${ry * 0.4}" style="fill:#f8dcd6"/>`;
@@ -113,5 +113,57 @@
   F['ikr-look'] = {
     alt: 'みてみよう。かゆみの しくみを しらべて いる けんきゅうの ニュースを おとなと さがす',
     svg: `<rect x="60" y="50" width="130" height="100" rx="6" style="fill:#e6eef0;stroke:#9ab;stroke-width:2"/><path d="M74 76H176M74 96H166M74 116H156" style="stroke:#9ab;stroke-width:2"/>${kid(250, 90, 0.9)}${sub('けんきゅうの ニュースを さがそう', 192)}`,
+  };
+  // ---------- みがき ----------
+  F['ikh-common'] = {
+    alt: 'じんましんは、いっしょうの うちに 10にんに 1〜2にんが いちどは なる。ふくらみは すうふんから すうじかんで きえる',
+    svg: `${[0,1,2,3,4,5,6,7,8,9].map(i => `<circle cx="${50 + i * 24}" cy="70" r="9" style="fill:${i < 2 ? WHEALD : '#c8d2d8'}"/><rect x="${43 + i * 24}" y="82" width="14" height="24" rx="5" style="fill:${i < 2 ? WHEALD : '#c8d2d8'}"/>`).join('')}${T(160, 140, '10にんに 1〜2にん', 'tx-s')}${sub('めずらしく ない', 192)}`,
+  };
+  F['ikh-month'] = {
+    alt: 'すうじつで おさまるのが きゅうせい、1かげつ いじょう くりかえすのが まんせい',
+    svg: `<path d="M30 110H290" class="ln"/>${wheal(60, 100, 14, 8)}${wheal(84, 100, 14, 8)}${T(72, 140, 'すうじつ', 'tx-s')}${[0,1,2,3,4,5].map(i => wheal(150 + i * 26, 100, 12, 7)).join('')}${T(215, 140, '1かげつ いじょう', 'tx-s')}${sub('きゅうせいと まんせい', 192)}`,
+  };
+  F['ikh-119'] = {
+    alt: 'いきが くるしい、のどが しまる かんじが したら すぐ 119ばん',
+    svg: `${kid(100, 70, 1)}<path d="M150 70q10 -8 20 0q10 8 20 0" style="fill:none;stroke:${C.gray};stroke-width:2"/>${chip(240, 90, '119', '#c9634e', 34)}${sub('いきが くるしい ときは すぐ 119ばん', 192)}`,
+  };
+  F['ikd-flake'] = {
+    alt: 'かわいた ひふには、ぬかのような こまかい こなが ふいたり、あさい ひびわれが できたり する',
+    svg: `${skin(100, 70)}<path d="M60 120l20 10l-10 14M150 118l14 16l-16 10M230 122l18 8l-6 16" style="fill:none;stroke:${CRACK};stroke-width:2"/>${[0,1,2,3,4,5,6,7,8,9,10,11].map(i => `<rect x="${40 + i * 21}" y="${86 - (i % 3) * 8}" width="6" height="4" style="fill:#ffffff;stroke:#ccc"/>`).join('')}${sub('こなが ふく、ひびわれる', 192)}`,
+  };
+  F['ikd-season'] = {
+    alt: 'ひふの かわきは こどもと おとしよりに おおい。ふゆに ひどく なり、なつには よく なる',
+    svg: `${kid(70, 70, 0.8)}${adult(130, 50, 0.8)}${T(230, 70, 'ふゆ：ひどい', 'tx-s')}${T(230, 120, 'なつ：よくなる', 'tx-s')}${sun(290, 112, 10)}${sub('こどもと おとしよりに おおい', 192)}`,
+  };
+  F['ikr-pain'] = {
+    alt: 'うけての ない ネズミは あまり かかなかった。でも いたみには ふつうに はんのうした',
+    svg: `<ellipse cx="90" cy="110" rx="40" ry="22" style="fill:#c8c2b8"/><circle cx="130" cy="96" r="14" style="fill:#c8c2b8"/><circle cx="126" cy="84" r="6" style="fill:#e3aab2"/>${T(90, 160, 'あまり かかない', 'tx-s')}${chip(230, 70, 'かゆみ', '#e8d9f0', 30)}${chip(230, 136, 'いたみ', '#f8dcd6', 30)}${ok(276, 136, 10)}${sub('かゆみと いたみは べつの みち', 192)}`,
+  };
+  // ---------- ことば ----------
+  const nettle = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 60V-50" style="stroke:#4f7a3a;stroke-width:4"/>${[-30, 0, 30].map(v => `<path d="M0 ${v}Q-34 ${v - 20} -40 ${v - 4}Q-30 ${v + 8} 0 ${v}Z" style="fill:#6a9a4a"/><path d="M0 ${v - 10}Q34 ${v - 30} 40 ${v - 14}Q30 ${v - 2} 0 ${v - 10}Z" style="fill:#6a9a4a"/>`).join('')}${[-40, -20, 0, 20, 40].map(v => `<path d="M0 ${v}l-6 -4M0 ${v}l6 -4" style="stroke:#2f4a22;stroke-width:1.2"/>`).join('')}</g>`;
+
+  F['itch-words'] = {
+    alt: '「かゆい」は 850ねんごろの ほんにも でて くる ふるい ことば。「じんましん」は くさの なまえから',
+    svg: `${scroll(40, 50, 110, 90)}${[70, 90, 110].map(y => `<path d="M56 ${y}H134" style="stroke:#a89c86;stroke-width:2"/>`).join('')}${chip(150, 50, '850', '#e5b844', 22)}${T(95, 160, 'かゆい', 'tx-s')}${nettle(240, 90, 0.9)}${T(240, 170, 'じんま（くさ）', 'tx-s')}${sub('ふるい ことばと くさの なまえ', 192)}`,
+  };
+  F['itw-motokashi'] = {
+    alt: '「かゆい」には、おもうように ならず もどかしい と いう いみも ある',
+    svg: `${kid(90, 80, 1)}${say(150, 40, 140, 56, 'もどかしい', 120, 80)}${sub('かゆい＝もどかしい', 192)}`,
+  };
+  F['itw-nettle'] = {
+    alt: 'イラクサの とげの けに さされた ひぶくれに、じんましんの みためが にて いる',
+    svg: `${nettle(80, 90, 1)}${T(160, 100, '＝', 'tx')}<rect x="190" y="80" width="110" height="80" rx="10" style="fill:${SKIN};stroke:${SKIND};stroke-width:2"/>${wheal(230, 110, 22, 12)}${wheal(268, 136, 16, 9)}${sub('さされた あとに にて いる', 192)}`,
+  };
+  F['itw-ira'] = {
+    alt: 'イラは いたみの ある しげきの こと。とげの けには ギさんが ふくまれる',
+    svg: `<path d="M160 160V40" style="stroke:#6a9a4a;stroke-width:16;stroke-linecap:round"/>${[50, 75, 100, 125, 150].map(v => `<path d="M168 ${v}l22 -10M152 ${v}l-22 -10" style="stroke:#2f4a22;stroke-width:2"/>`).join('')}${T(70, 70, 'イラ', 'tx')}${T(70, 100, '＝いたい しげき', 'tx-s')}${chip(260, 100, 'ギさん', '#f3e0c8', 30)}${sub('とげの けに ギさん', 192)}`,
+  };
+  F['itw-english'] = {
+    alt: 'えいごの イッチは、やりたくて むずむずする きもちの いみも ある',
+    svg: `${kid(90, 80, 1)}${scratchLines(122, 110)}${say(160, 40, 140, 56, 'やりたい！', 120, 80)}${sub('イッチ＝かゆい、やりたくて むずむず', 192)}`,
+  };
+  F['itw-look'] = {
+    alt: 'みてみよう。ずかんや こうえんの あんないで イラクサを さがす。みつけても さわらない',
+    svg: `${nettle(90, 90, 1)}${ng(90, 30, 12)}${kid(230, 90, 0.85)}${sub('イラクサは みるだけ', 192)}`,
   };
 })();

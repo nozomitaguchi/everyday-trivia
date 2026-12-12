@@ -36,6 +36,10 @@ tags: [からだ, かゆみ, 医学, 科学者, れきし]
 
 {{fig:ikr-2007}}
 
+- この「受け手」をもたないネズミは、かゆくなる物質をあたえても、ふつうのネズミよりずっと少ししかかかなかった。でも、いたみには、ふつうに反応した。かゆみといたみは、脊髄でべつべつの道を通ると考えられた（ワシントン大学 2007年）
+
+{{fig:ikr-pain}}
+
 ### みてみよう
 
 - かゆみのしくみは、いまも研究がつづいている。大人といっしょに、かゆみの研究のニュースをさがしてみよう
@@ -77,3 +81,5 @@ tags: [からだ, かゆみ, 医学, 科学者, れきし]
 ## 出典
 
 - [Pruritus: Progress toward Pathogenesis and Treatment（PMC）](https://pmc.ncbi.nlm.nih.gov/articles/PMC6502296)：121年ごろスエトニウスがアウグストゥスのアトピー性皮膚炎に似た症状を記述、1660年ハーフェンレッファーの定義、1997年 Schmelz らが人の皮膚のかゆみ特異的C受容器を報告、2007年 Sun と Chen が脊髄のガストリン放出ペプチド受容体（GRPR）がかゆみを仲介すると報告（マウス）
+- [ワシントン大学医学部ニュース「Scratch no more: Gene for itch sensation discovered」（2007年7月）](https://source.washu.edu/2007/07/scratch-no-more-gene-for-itch-sensation-discovered/)：チェンとスンがNature誌に発表、GRPRは中枢神経でかゆみにかかわる初めての遺伝子、GRPRのないネズミはかゆみ物質でかく回数がずっと少ないが少しはかく、いたみへの反応はふつうでかゆみといたみは脊髄で別の遺伝子が運ぶ
+- [Sun Y.-G., Chen Z.-F.「A gastrin-releasing peptide receptor mediates the itch sensation in the spinal cord」Nature 448（2007年）](https://link.springer.com/article/10.1038/nature06029)：脊髄のガストリン放出ペプチド受容体（GRPR）がかゆみの感覚を伝える（マウス）
