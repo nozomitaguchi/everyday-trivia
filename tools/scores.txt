@@ -85,7 +85,6 @@ zipper D4 O4 2026-12-07
 toilet D4 O4 2026-12-01
 magnifying-glass D4 O3 2026-12-02
 clothes D4 O3 2026-12-02
-hiccup D3 O3 2026-12-02
 morning-glory D4 O3 2026-12-02
 snoring D4 O3 2026-12-02
 sneeze D4 O3 2026-12-02
@@ -116,7 +115,6 @@ mouth D3 O3 2026-12-12
 sugar D3 O3 2026-12-12
 sunflower D3 O3 2026-12-12
 sakura D3 O3 2026-12-12
-iron-bar D3 O3 2026-12-12 noword
 konbu D3 O3 2026-12-12
 nosebleed D3 O3 2026-12-12
 sweat D3 O3 2026-12-12
@@ -143,3 +141,5 @@ natto D4 O4 2026-12-12
 elephant D4 O4 2026-12-12
 fish D4 O4 2026-12-12
 handedness D4 O4 2026-12-12
+hiccup D4 O4 2026-12-12
+iron-bar D4 O4 2026-12-12 noword
