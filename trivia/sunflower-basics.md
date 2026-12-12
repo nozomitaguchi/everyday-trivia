@@ -36,6 +36,12 @@ tags: [しょくぶつ, ひまわり, 夏, きほん]
 
 {{fig:sunflower-east}}
 
+### 世界一高いひまわり
+
+- 世界一高いひまわりは、2025年9月にアメリカのインディアナ州ではかった10.90メートル。それまでの記録は、2014年にドイツでそだった9.17メートルだった（ギネス世界記録）
+
+{{fig:sfb-record}}
+
 ### みてみよう
 
 - 夏に、ひまわりのせの高さと、自分のせの高さをくらべてみる。毎週はかると、どれくらいのびるかもわかる
@@ -78,3 +84,4 @@ tags: [しょくぶつ, ひまわり, 夏, きほん]
 
 - [コトバンク「ひまわり」（日本大百科全書・世界大百科事典・ブリタニカ国際大百科事典・マイペディア）](https://kotobank.jp/word/%E3%81%B2%E3%81%BE%E3%82%8F%E3%82%8A-169018)：キク科ヒマワリ属、北アメリカ原産、草丈1〜3m（日本大百科全書）、頭花の直径10〜40cm（日本大百科全書）、名前は太陽の動きに合わせて花が回るとみられたことによる（日本大百科全書）
 - [野田市「ヒマワリ」（PDF）](https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/027/337/himawari.pdf)：7月〜9月にさく、茎の先に直径30cmくらいの大きな花
+- [ギネス世界記録「Tallest sunflower – as high as a three-storey house – topples decade-old record」（2025年9月）](https://www.guinnessworldrecords.com/news/2025/9/tallest-sunflower-as-high-as-a-three-storey-house-topples-decade-old-record)：2025年9月3日にアメリカ・インディアナ州フォートウェインで10.90mのひまわりを計測、それまでの記録は2014年のドイツ・カールストのハンス＝ペーター・シファーさんの9.17m
