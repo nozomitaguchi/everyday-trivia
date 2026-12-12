@@ -141,3 +141,4 @@ konbu D3 O3 2026-12-12
 nosebleed D3 O3 2026-12-12
 sweat D3 O3 2026-12-12
 itch D3 O3 2026-12-12
+washing-machine D3 O3 2026-12-12
