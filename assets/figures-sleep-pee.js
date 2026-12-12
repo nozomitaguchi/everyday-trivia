@@ -2,7 +2,7 @@
 // 色の約束：ねむり＝こい あお、メラトニン＝むらさきの つぶ、ひかり＝きいろ、きんにく＝あかピンク、ビリルビン＝オレンジ、ウロビリン＝きいろ、さいきん＝オレンジの むし。
 (() => {
   const F = (window.AHA_FIGURES = window.AHA_FIGURES || {});
-  const { C, T, A, L, cap, sub, box, face, kid, adult, drop, star, dot, bug, ng, ok, sun, moon, clock, chip, flow } = window.AHA_KIT2;
+  const { C, T, A, L, cap, sub, box, face, kid, adult, drop, star, dot, bug, ng, ok, sun, moon, clock, chip, flow, bar, say } = window.AHA_KIT2;
   const MEL = C.purple, MUSC = '#d98080';
   const bed = (x, y, s = 1, eyes = 'closed') => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-90" y="10" width="180" height="26" rx="8" style="fill:${C.pale}"/><rect x="-86" y="-6" width="40" height="18" rx="8" style="fill:#ffffff;stroke:${C.gray}"/><rect x="-46" y="-8" width="130" height="24" rx="10" style="fill:${C.blue}"/>${face(-62, -14, 0.8, { eyes })}</g>`;
   const cloud = (x, y, w, h) => `<ellipse cx="${x}" cy="${y}" rx="${w}" ry="${h}" style="fill:#ffffff;stroke:${C.gray};stroke-width:1.5"/>`;
@@ -189,5 +189,46 @@
     svg: `${sun(50, 40, 12)}${cup(90, 100, '#e0b83c')}${drop(210, 40, 1.2)}${cup(230, 100, '#f7f2cf')}
       ${T(90, 160, 'あさ', 'tx-s')}${T(230, 160, 'みずの あと', 'tx-s')}
       ${cap('いろを くらべる', 190)}`,
+  };
+  // ---------- みがき（ねむけ・ゆめ・あしが つる） ----------
+  F['sn-size'] = {
+    alt: 'しょうかたいは ながさ やく8ミリ、おもさ やく0.2グラム。まつの みの かたち',
+    svg: `${brain(100, 96, 1.3)}<ellipse cx="112" cy="96" rx="7" ry="10" style="fill:${MEL}"/>${L('M120 96L200 70')}<g transform="translate(240 70)"><ellipse rx="18" ry="26" style="fill:#b0835a"/>${[-14, -4, 6, 16].map(v => `<path d="M-16 ${v}Q0 ${v - 8} 16 ${v}" style="fill:none;stroke:#7a5a3a;stroke-width:2"/>`).join('')}</g>${T(240, 120, 'まつの みの かたち', 'tx-s')}${T(240, 140, 'やく8ミリ', 'tx-s')}${sub('ちいさな しょうかたい', 192)}`,
+  };
+  F['sn-descartes'] = {
+    alt: '17せいきの てつがくしゃ デカルトは、しょうかたいを こころの ある ばしょと かんがえた',
+    svg: `${adult(80, 50, 1)}${brain(220, 90, 1)}<ellipse cx="226" cy="90" rx="6" ry="8" style="fill:${MEL}"/>${say(150, 20, 120, 36, 'こころの ばしょ？', 210, 70)}${sub('17せいき デカルトの かんがえ', 192)}`,
+  };
+  F['sn-clock24'] = {
+    alt: 'たいないどけいは やく24じかんの リズムで、ねむりや たいおん、けつあつを ととのえる',
+    svg: `${clock(90, 96, 50, 0, 0)}${T(90, 172, 'やく24じかん', 'tx-s')}${chip(220, 50, 'ねむり', '#d6e2ea', 30)}${chip(270, 110, 'たいおん', '#f3d9c2', 30)}${chip(200, 140, 'けつあつ', '#f8dcd6', 30)}${sub('からだの なかの とけい', 192)}`,
+  };
+  F['dr-five'] = {
+    alt: 'レムすいみんは ひとばんに 5かいほど くる。ゆめも 5かいくらい みて いる',
+    svg: `<path d="M30 70H290" class="ln thin"/>${[0, 1, 2, 3, 4].map(i => `<rect x="${44 + i * 52}" y="60" width="${14 + i * 4}" height="20" rx="4" style="fill:${C.purple}"/>${cloud(52 + i * 52, 110, 18, 12)}`).join('')}${T(160, 150, 'ひとばんに 5かいくらい', 'tx-s')}${sub('ゆめは なんども みて いる', 192)}`,
+  };
+  F['dr-1957'] = {
+    alt: 'レムすいみんで おこすと 80パーセントで ゆめを はなした。ほかの ときは 6.9パーセント',
+    svg: `${T(70, 74, 'レム', 'tx-s', 'end')}<rect x="80" y="60" width="160" height="22" rx="4" style="fill:${C.purple}"/>${T(248, 76, '80', 'tx-s', 'start')}${T(70, 124, 'ほか', 'tx-s', 'end')}<rect x="80" y="110" width="14" height="22" rx="4" style="fill:#b9d3e6"/>${T(102, 126, '6.9', 'tx-s', 'start')}${sub('ゆめを はなした わりあい', 192)}`,
+  };
+  F['dr-color'] = {
+    alt: 'いろの ついた ゆめを みる ひとは、おんなの ひと 62.1パーセント、おとこの ひと 43.1パーセント',
+    svg: `${cloud(160, 80, 70, 40)}${[[-30, '#c9634e'], [0, '#e5b844'], [30, '#6a98bd']].map(([d, c]) => `<circle cx="${160 + d}" cy="80" r="12" style="fill:${c}"/>`).join('')}${T(90, 150, 'おんな 62.1', 'tx-s')}${T(230, 150, 'おとこ 43.1', 'tx-s')}${sub('いろの ある ゆめ', 192)}`,
+  };
+  F['dr-negoto'] = {
+    alt: 'ねごとは レムすいみんで ない ときに おおい。レムの ときは あごや くちの きんにくが ゆるんで いる',
+    svg: `${bed(160, 110, 0.9)}${say(170, 30, 110, 40, 'むにゃ…', 130, 90)}${sub('ねごとは レムでない ときに おおい', 192)}`,
+  };
+  F['dr-dog'] = {
+    alt: 'いぬも レムすいみんの ときに うなったり ちいさく ほえたり する',
+    svg: `<ellipse cx="120" cy="120" rx="60" ry="24" style="fill:${C.brown}"/><circle cx="70" cy="108" r="22" style="fill:${C.brown}"/><path d="M58 104h10M74 104h10" style="stroke:#3a2a1a;stroke-width:2"/><ellipse cx="60" cy="90" rx="8" ry="14" style="fill:#8a6440"/>${cloud(230, 70, 50, 30)}${T(230, 76, 'ウー…', 'tx-s')}${sub('いぬも ゆめを みる？', 192)}`,
+  };
+  F['cr-muscles'] = {
+    alt: 'こむらは ふくらはぎの こと。ひふくきんと ひらめきんと いう おおきな きんにくが ある',
+    svg: `<path d="M150 24V150" style="stroke:${C.skin};stroke-width:46;stroke-linecap:round"/><ellipse cx="164" cy="80" rx="18" ry="34" style="fill:${MUSC}"/><ellipse cx="160" cy="122" rx="14" ry="22" style="fill:#e8a0a0"/>${L('M182 80L220 60')}${T(260, 56, 'ひふくきん', 'tx-s')}${L('M174 126L220 130')}${T(260, 134, 'ひらめきん', 'tx-s')}${sub('ふくらはぎの きんにく', 192)}`,
+  };
+  F['cr-doctor'] = {
+    alt: 'なんども くりかえす ときは、おいしゃさんに そうだんする',
+    svg: `${kid(100, 80, 1)}${adult(220, 40, 1)}<path d="M200 100h20M210 90v20" style="stroke:${C.red};stroke-width:4"/>${sub('なんども つる ときは そうだん', 192)}`,
   };
 })();
