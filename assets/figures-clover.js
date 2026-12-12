@@ -154,4 +154,8 @@
     alt: 'みてみよう。クローバーの はが みっつ あるか かぞえて、「トリ」の いみを おもいだそう',
     svg: `${kid(70, 50, 1.1)}${trefoil(220, 96, 22)}${T(220, 170, 'いち、に、さん', 'tx-s')}`,
   };
+  F['cvr-natto'] = {
+    alt: 'ちいさな いきものと いっしょに はたらく みかた。クローバーの こんりゅうきん、だいずの なっとうきん',
+    svg: `<path d="M80 60V120" style="stroke:#5ea35a;stroke-width:4"/><path d="M80 120Q60 140 50 170M80 120Q100 140 110 170M80 130V175" style="fill:none;stroke:#b0835a;stroke-width:3"/>${[[58, 150], [104, 155], [80, 165]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="6" style="fill:#e3aab2"/>`).join('')}<circle cx="80" cy="50" r="14" style="fill:#f6f6f6;stroke:#ccc"/>${T(80, 196, 'こんりゅうきん', 'tx-s')}${[0, 1, 2, 3].map(i => `<ellipse cx="${215 + (i % 2) * 30}" cy="${90 + Math.floor(i / 2) * 26}" rx="16" ry="12" style="fill:#d9b56a;stroke:#a8843a"/>`).join('')}<path d="M200 80Q230 60 260 82M205 120Q235 140 262 118" style="fill:none;stroke:#e8e2d0;stroke-width:2"/>${T(230, 196, 'なっとうきん', 'tx-s')}`,
+  };
 })();
