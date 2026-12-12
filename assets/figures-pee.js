@@ -120,4 +120,60 @@
     alt: 'みてみよう。おうちの トイレの みずが どこへ ながれて いくか、おとなに きいて みる',
     svg: `${toilet(90, 120, 1.3)}${A('M130 160H200')}<rect x="210" y="130" width="90" height="50" rx="6" style="fill:${C.waterL}"/>${T(255, 160, 'げすいどう？', 'tx-s')}`,
   };
+  F['pub-nephron'] = {
+    alt: 'じんぞう 1つに ネフロンが やく 100まん こ。しきゅうたいで こして、にょうさいかんで みずを ちに もどす',
+    svg: `<circle cx="80" cy="80" r="26" style="fill:#e7b3a8"/><circle cx="80" cy="80" r="14" style="fill:${KID}"/>${T(80, 130, 'しきゅうたい', 'tx-s')}<path d="M106 80C150 80 140 130 180 130S220 60 280 80" style="fill:none;stroke:${URINE};stroke-width:8"/><path d="M150 150C180 140 210 120 260 110" style="fill:none;stroke:#d9534f;stroke-width:4"/>${A('M200 112L196 126')}${T(220, 170, 'にょうさいかん', 'tx-s')}${sub('ネフロンは やく 100まん こ', 194)}`,
+  };
+  F['pub-water'] = {
+    alt: 'おしっこは およそ 95パーセントが みず',
+    svg: `<rect x="100" y="40" width="120" height="120" rx="8" style="fill:#ffffff;stroke:${C.gray};stroke-width:2"/><rect x="104" y="50" width="112" height="104" style="fill:#cfe6f2"/><rect x="104" y="44" width="112" height="6" style="fill:${URINE}"/>${T(160, 108, 'みず', 'tx')}${sub('ほとんどが みず', 186)}`,
+  };
+  F['puy-baby'] = {
+    alt: 'うまれて 1かげつの あかちゃんは 78パーセントが こうそを もって いないが、1さいの おわりには もって いないのは 5パーセント',
+    svg: `${bar(120, 60, 156, 28, '#c9c2b2', 'うまれて 1かげつ', '78')}${bar(120, 110, 10, 28, '#c9c2b2', '1さいの おわり', '5')}${sub('こうそを もって いない わりあい', 186)}`,
+  };
+  F['pud-urge'] = {
+    alt: 'ぼうこうに 200〜350ミリリットル たまると、いきたい かんじが はじまる',
+    svg: `<ellipse cx="100" cy="110" rx="50" ry="42" style="fill:${BLAD}"/><clipPath id="pudu"><ellipse cx="100" cy="110" rx="44" ry="36"/></clipPath><rect x="50" y="110" width="100" height="40" style="fill:${URINE}" clip-path="url(#pudu)"/>${A('M150 90L200 60')}<circle cx="235" cy="55" r="26" style="fill:${BRAIN}"/>${T(100, 176, '200〜350ミリリットル', 'tx-s')}${T(235, 110, 'いきたいな', 'tx-s')}`,
+  };
+  F['pun-def'] = {
+    alt: '5さいを すぎて、つきに 1かい いじょうの おねしょが 3かげつより ながく つづくと「やにょうしょう」と よぶ',
+    svg: `${['1', '2', '3'].map((m, i) => `<rect x="${50 + i * 80}" y="50" width="60" height="60" rx="6" style="fill:#ffffff;stroke:${C.gray};stroke-width:2"/>${moon(80 + i * 80, 74, 10)}${T(80 + i * 80, 102, m + 'かげつめ', 'tx-s')}`).join('')}${sub('5さいを すぎて つきに 1かい いじょう', 160)}${sub('やにょうしょう', 186)}`,
+  };
+  F['pun-three'] = {
+    alt: 'めが さめにくい、ぼうこうに ためられる りょうが すくない、よるの おしっこが おおい、が かさなると おねしょに なりやすい',
+    svg: `<circle cx="100" cy="80" r="42" style="fill:#d9d0f0;opacity:.8"/><circle cx="160" cy="80" r="42" style="fill:${BLAD};opacity:.8"/><circle cx="130" cy="125" r="42" style="fill:${URINE};opacity:.8"/>${T(80, 70, 'めざめ', 'tx-s')}${T(180, 70, 'ぼうこう', 'tx-s')}${T(130, 145, 'よるの りょう', 'tx-s')}${T(260, 100, 'かさなる', 'tx-s')}`,
+  };
+  F['pun-evening'] = {
+    alt: 'ねる 2〜3じかん まえからは のみものを ひかえめに。ねて いる こを むりに おこさない',
+    svg: `${clock(80, 80, 30, 7, 0)}<rect x="60" y="130" width="40" height="30" rx="4" style="fill:#cfe6f2;stroke:${C.gray}"/>${ng(100, 125, 14)}${moon(230, 60, 14)}${face(230, 120, 1.2, { eyes: 'closed' })}${T(230, 172, 'おこさない', 'tx-s')}${T(80, 186, 'のみものは ひかえめ', 'tx-s')}`,
+  };
+  F['puh-osaka'] = {
+    alt: 'おおさかの まわりの むらは 1769ねんに なかまを つくった。しょうわ30ねんだいに かがくひりょうが ひろまると、つかうことは きゅうに へった',
+    svg: `<path d="M30 150H140" style="stroke:#8a6a4a;stroke-width:4"/><rect x="50" y="110" width="40" height="40" style="fill:#c9a06a"/><rect x="95" y="118" width="30" height="32" style="fill:#c9a06a"/>${T(85, 180, '1769ねん', 'tx-s')}${A('M150 120H180')}<rect x="200" y="90" width="50" height="60" rx="4" style="fill:#ffffff;stroke:${C.gray};stroke-width:2"/>${T(225, 125, 'ひりょう', 'tx-s')}${T(225, 180, 'しょうわ30ねんだい', 'tx-s')}`,
+  };
+  F['pee-words'] = {
+    alt: '「にょう」は、ひとが たって おしっこを する かたちから できた じ',
+    svg: `${adult(105, 88, 0.85)}<path d="M114 110Q140 125 145 160" style="fill:none;stroke:${URINE};stroke-width:4;stroke-dasharray:4 4"/>${A('M180 100H210')}${T(255, 110, '尿', 'tx-b')}${sub('かたちから できた じ', 194)}`,
+  };
+  F['puw-old'] = {
+    alt: 'むかしは ゆばり・いばり・しと・ししとも いった',
+    svg: `${['ゆばり', 'いばり', 'しと', 'しし'].map((s, i) => `<rect x="${30 + i * 70}" y="60" width="56" height="56" rx="8" style="fill:#f1e3c4"/>${T(58 + i * 70, 94, s, 'tx-s')}`).join('')}${sub('むかしの よびかた', 170)}`,
+  };
+  F['puw-names'] = {
+    alt: 'しょうべん・しょうすい・しょうよう・おしっこは、おなじ ものを さす ことば',
+    svg: `<circle cx="160" cy="95" r="26" style="fill:${URINE}"/>${[['しょうべん', 70, 50], ['しょうすい', 250, 50], ['しょうよう', 70, 140], ['おしっこ', 250, 140]].map(([s, x, y]) => `<path d="M160 95L${x} ${y}" style="stroke:${C.gray};stroke-width:1.5"/><rect x="${x - 44}" y="${y - 16}" width="88" height="30" rx="14" style="fill:#ffffff;stroke:${C.gray}"/>${T(x, y + 5, s, 'tx-s')}`).join('')}${sub('1120ねんごろの ほんにも', 192)}`,
+  };
+  F['puw-water'] = {
+    alt: 'えいごの ユーリンは、「みず」や「えきたい」を あらわす ことばに つながる',
+    svg: `${T(90, 96, 'ユーリン', 'tx')}${A('M140 90H180')}<path d="M240 50C265 85 275 100 275 115A35 35 0 0 1 205 115C205 100 215 85 240 50Z" style="fill:#cfe6f2"/>${T(240, 120, 'みず', 'tx-s')}${sub('もとは「みず」の ことば', 186)}`,
+  };
+  F['puw-urea'] = {
+    alt: 'にょうその えいご ユリアも、ユーリンの なかまの ことば',
+    svg: `<rect x="40" y="60" width="100" height="50" rx="25" style="fill:${URINE}"/>${T(90, 92, 'ユーリン', 'tx-s')}<rect x="180" y="60" width="100" height="50" rx="25" style="fill:#f7e8b8"/>${T(230, 92, 'ユリア', 'tx-s')}${T(230, 140, 'にょうそ', 'tx-s')}${sub('なかまの ことば', 186)}`,
+  };
+  F['puw-look'] = {
+    alt: 'みてみよう。おしっこを、かぞくが どんな ことばで よんで いるか きいて みる',
+    svg: `${kid(80, 100, 0.9)}${adult(245, 92, 0.85)}<rect x="120" y="40" width="90" height="34" rx="14" style="fill:#ffffff;stroke:${C.gray}"/>${T(165, 62, 'なんて よぶ？', 'tx-s')}${sub('かぞくに きいて みよう', 192)}`,
+  };
 })();

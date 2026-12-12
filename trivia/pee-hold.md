@@ -16,6 +16,10 @@ tags: [からだ, おしっこ, ぼうこう, 脳, しくみ]
 
 {{fig:pud-fill}}
 
+- 大人では、ぼうこうに200〜350mLくらいたまると、神経が脳に知らせて、「行きたいな」という感じがはじまる（クリーブランド・クリニック）
+
+{{fig:pud-urge}}
+
 ### 出口をしめる、2種類の筋肉
 
 - ぼうこうの出口には、輪のようにしめる筋肉（**括約筋**、かつやくきん）がある。内側の括約筋は、自分で考えなくても**自動で**しまっていて、おしっこがもれないようにしている。外側の括約筋は、**自分の意思で**ぎゅっとしめられる（NIDDK）
@@ -82,3 +86,4 @@ tags: [からだ, おしっこ, ぼうこう, 脳, しくみ]
 
 - [NIDDK "Your Urinary Tract & How It Works"](https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works)：ぼうこうがふくらむと神経から脳へ知らせがいく、内側の括約筋は自動でしまり外側は意識してしめられる、排尿のときは脳が括約筋をゆるめぼうこうのかべをちぢめる
 - [MSDマニュアル家庭版「小児の尿失禁」](https://www.msdmanuals.com/ja-jp/home/23-%E5%B0%8F%E5%85%90%E3%81%AE%E5%81%A5%E5%BA%B7%E4%B8%8A%E3%81%AE%E5%95%8F%E9%A1%8C/%E5%B0%8F%E5%85%90%E3%81%AE%E5%B0%BF%E5%A4%B1%E7%A6%81/%E5%B0%8F%E5%85%90%E3%81%AE%E5%B0%BF%E5%A4%B1%E7%A6%81)：子どもの約90％は5歳までに昼間の排尿をコントロールできるようになる
+- [Cleveland Clinic "Bladder"](https://my.clevelandclinic.org/health/body/25010-bladder)：200〜350mLくらいたまると神経が脳に知らせて尿意がはじまる、1日の尿量は約950〜1900mL

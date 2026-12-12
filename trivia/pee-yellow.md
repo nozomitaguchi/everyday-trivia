@@ -32,6 +32,10 @@ tags: [からだ, おしっこ, 血, 腸内細菌, しくみ]
 
 {{fig:pe-baby}}
 
+- 研究チームが、元気な大人1801人の腸の細菌の遺伝子をしらべると、この酵素の遺伝子がない人は0.1%だけだった。生まれて1か月の赤ちゃんでは78%がもっていなかったが、1さいの終わりには、もっていないのは5%にへった（Hall ほか、2023年）
+
+{{fig:puy-baby}}
+
 ### 水を飲むと、うすくなる
 
 - MSDマニュアル家庭版によると、水分を多くとってうすいおしっこはほぼ無色になり、こいおしっこは濃い黄色になる。黄色のもとの量が同じでも、水が多いとうすまる
@@ -104,3 +108,4 @@ tags: [からだ, おしっこ, 血, 腸内細菌, しくみ]
 
 - [University of Maryland「Colorful Mystery Solved: Scientists Discover Enzyme That Makes Urine Yellow」（2024年1月3日）](https://today.umd.edu/colorful-mystery-solved-scientists-discover-enzyme-that-makes-urine-yellow)：赤血球がこわれるとオレンジ色のビリルビンができ、ふつう腸へ送られる、腸内細菌の酵素ビリルビン還元酵素が無色のウロビリノーゲンに変え、それが自然に分解して黄色いウロビリンになる、尿の色のなぞは1世紀以上解けていなかった、ブラントリー・ホール（UMD）とシャオファン・ジャン（NIH）、Nature Microbiology、酵素は健康な大人のほぼ全員にあるが新生児や炎症性腸疾患の人ではないことが多く、乳児の黄疸との関係が考えられる
 - [MSDマニュアル家庭版「尿の色や匂いの変化」](https://www.msdmanuals.com/ja-jp/home/05-腎臓と尿路の病気/腎臓および尿路疾患の症状/尿の色や匂いの変化)：水分を多くとった薄い尿はほぼ無色、濃縮された尿は濃い黄色、黄色以外の色は異常、ビーツなどの食品色素や着色料で赤くなることがある
+- [Hall B. ほか「Discovery of the gut microbial enzyme responsible for bilirubin reduction to urobilinogen」bioRxiv 2023（PMC）](https://pmc.ncbi.nlm.nih.gov/articles/PMC9934709)：健康な大人1801人のメタゲノムでbilRがないのは0.1%、生後1か月以内の赤ちゃんの78%でなく1年の終わりには5%、炎症性腸疾患の人ではないことが多い、ビリルビンを還元する細菌はおもにクロストリジウム綱
