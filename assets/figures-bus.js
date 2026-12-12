@@ -166,4 +166,8 @@
     alt: 'みてみよう。スクールバス、ろせんバス。「バス」の つく ことばを さがす',
     svg: `${kid(70, 50, 1.1)}${chip(190, 60, 'スクールバス', '#e6eef0', 46)}${chip(260, 140, 'ろせんバス', '#e6eef0', 42)}${sub('「バス」を さがそう', 192)}`,
   };
+  F['bsn-mirror'] = {
+    alt: 'くるまいすの ひとも つかえるように する みかたは、エレベーターの おくの かがみにも つかえる',
+    svg: `<rect x="30" y="30" width="130" height="140" rx="4" style="fill:#eef1f4;stroke:#999;stroke-width:2"/><rect x="45" y="40" width="100" height="44" style="fill:#cde2e8;stroke:#8aa"/><g transform="translate(95 125)"><circle cx="0" cy="20" r="16" style="fill:none;stroke:#2e6fa8;stroke-width:4"/><circle cx="-4" cy="-22" r="6" style="fill:#2e6fa8"/><path d="M-4 -14V6H16L22 22M-4 -6H12" style="fill:none;stroke:#2e6fa8;stroke-width:4;stroke-linecap:round"/></g>${T(95, 192, 'エレベーターの かがみ', 'tx-s')}<rect x="200" y="50" width="90" height="90" rx="6" style="fill:#e5b844"/><rect x="225" y="70" width="40" height="70" style="fill:#fff;stroke:#999"/><path d="M225 140L185 165" style="stroke:#777;stroke-width:5"/>${T(245, 192, 'バスの スロープ', 'tx-s')}`,
+  };
 })();
