@@ -2,7 +2,7 @@
 // 色の約束：ゴミ＝ちゃいろの つぶ、はなみず＝みずいろ、はなげ＝こげちゃ、ふくらむ ひだ＝ピンク、いき＝みずいろの やじるし。
 (() => {
   const F = (window.AHA_FIGURES = window.AHA_FIGURES || {});
-  const { C, T, A, L, cap, sub, box, face, kid, drop, dot, bug, ng, ok, clock, mirror } = window.AHA_KIT2;
+  const { C, T, A, L, cap, sub, box, face, kid, drop, dot, bug, ng, ok, clock, mirror, bar, chip, adult } = window.AHA_KIT2;
   // はなの だんめん（よこから、ひだりが そと）。はなの あなの いりぐちは x0
   const noseSec = (x, y, s = 1, o = {}) => `<g transform="translate(${x} ${y}) scale(${s})">
       <path d="M-10 -60Q40 -70 120 -50Q150 -40 160 0Q150 40 120 50Q40 60 0 40Q-30 30 -40 10Q-30 -10 -10 -60Z" style="fill:#f7dde0;stroke:#c9634e;stroke-width:1.5"/>
@@ -124,5 +124,30 @@
     svg: `${mirror(190, 20, 100, 130)}<ellipse cx="226" cy="90" rx="22" ry="12" style="fill:#ffffff;opacity:.8"/>
       ${face(100, 90, 2)}<rect x="104" y="92" width="8" height="18" rx="4" style="fill:${C.skin}"/>${A('M140 100H190')}
       ${cap('くもりを くらべる')}`,
+  };
+  // ---------- みがき（きほん・はなくそ・はなの サイクル・ことば） ----------
+  F['nsb-cells'] = {
+    alt: 'においを かんじる さいぼうは ひとで やく500まんこ、いぬでは 1おく〜2おくこ',
+    svg: `${bar(110, 60, 8, 24, '#e3aab2', 'ひと', '500まん')}${bar(110, 110, 160, 24, '#b0835a', 'いぬ', '1〜2おく')}${sub('においの さいぼうの かず', 192)}`,
+  };
+  F['nsb-nare'] = {
+    alt: 'おなじ においを かぎつづけると、すぐに かんじなく なる',
+    svg: `${face(80, 96, 1)}${[0, 1, 2].map(i => `<path d="M${130 + i * 20} ${80 - i * 4}q8 -10 0 -20q-8 -10 0 -20" style="fill:none;stroke:${C.purple};stroke-width:3;opacity:${1 - i * 0.35}"/>`).join('')}${T(250, 70, 'くさい！', 'tx-s')}${T(250, 120, '…あれ？', 'tx-s')}${A('M250 80V104')}${sub('においには すぐ なれる', 192)}`,
+  };
+  F['nb-beat'] = {
+    alt: 'せんもうは 1びょうに すうかいから すうじっかい うごいて ねんえきを はこぶ',
+    svg: `<rect x="30" y="120" width="260" height="40" style="fill:#f0c0c0"/>${Array.from({ length: 13 }, (_, i) => `<path d="M${42 + i * 20} 120q6 -14 ${i % 2 ? 10 : -2} -24" style="fill:none;stroke:#c97c86;stroke-width:2.5"/>`).join('')}<rect x="30" y="74" width="260" height="20" rx="8" style="fill:#d8ecc0;opacity:.85"/>${A('M60 64H260')}${T(160, 52, '1びょうに すうかい〜すうじっかい', 'tx-s')}${sub('ちいさな けが はこぶ', 192)}`,
+  };
+  F['nc-1895'] = {
+    alt: 'はなの サイクルは 1895ねんに はじめて かきのこされた。げんきな おとなの 70〜80パーセントに ある',
+    svg: `${nostrils(true, false, 100, 96, 1)}${T(100, 160, 'かたほうずつ', 'tx-s')}<rect x="200" y="50" width="80" height="100" rx="4" style="fill:#f3e6c8;stroke:#b89a64;stroke-width:2"/>${[74, 94, 114].map(y => `<path d="M214 ${y}H266" style="stroke:#b89a64;stroke-width:2"/>`).join('')}${T(240, 170, '1895ねん', 'tx-s')}${sub('100ねんいじょう まえから', 192)}`,
+  };
+  F['nc-72'] = {
+    alt: '50にんを しらべたら 72パーセントの ひとに はっきりした はなの サイクルが あった',
+    svg: `${Array.from({ length: 50 }, (_, i) => `<circle cx="${50 + (i % 10) * 22}" cy="${50 + Math.floor(i / 10) * 22}" r="8" style="fill:${i < 36 ? '#6a98bd' : '#d0d6da'}"/>`).join('')}${T(160, 172, '50にん中 36にん', 'tx-s')}${sub('72パーセント', 192)}`,
+  };
+  F['nsw-takai'] = {
+    alt: '「はなが たかい」は とくいで ほこらしい きもち',
+    svg: `${kid(110, 80, 1)}<path d="M120 62l18 4l-16 4" style="fill:${C.skin};stroke:${C.skinD}"/>${adult(240, 64, 0.8)}${T(240, 36, 'よく できたね', 'tx-s')}${sub('はなが たかい ＝ ほこらしい', 192)}`,
   };
 })();
