@@ -112,4 +112,52 @@
     alt: 'みてみよう。ちかくの じんじゃや こうえんで、いちばん ふとい きを さがして だきついて みる',
     svg: `${ground(170)}<rect x="110" y="30" width="80" height="140" style="fill:${BARK}"/>${kid(230, 100, 0.8)}${sub('ふとい きを さがそう', 192)}`,
   };
+  F['tkb-co2'] = {
+    alt: '36〜40ねんせいの スギは、1ぽんが 1ねんに やく 8.8キログラムの にさんかたんそを すう',
+    svg: `${ground(170)}${tree(110, 170, 1, LEAFD)}${A('M260 70H180', C.gray)}${chip(270, 60, 'にさんか たんそ', C.grayL, 40)}${T(240, 120, '1ねんに', 'tx-s')}${T(240, 140, 'やく 8.8キロ', 'tx-s')}`,
+  };
+  F['tkw-poplar'] = {
+    alt: 'たかさ 13メートルの ポプラが、1にちに さいだい 130リットルの みずを じょうさんした れいも ある',
+    svg: `${ground(170)}<path d="M100 170V40" style="stroke:${BARK};stroke-width:8"/><ellipse cx="100" cy="70" rx="26" ry="60" style="fill:${LEAF}"/>${[0, 1, 2].map(i => `<path d="M${140 + i * 18} ${80 - i * 10}q6 -10 0 -20" style="fill:none;stroke:${WATER};stroke-width:3"/>`).join('')}${T(240, 110, '1にちに', 'tx-s')}${T(240, 130, 'さいだい 130リットル', 'tx-s')}`,
+  };
+  F['tkw-limit'] = {
+    alt: 'きは 122〜130メートルくらいまでしか のびられないと みつもられた。いちばん たかい きは 112.7メートル',
+    svg: `${ground(180)}<path d="M40 30H300" style="stroke:#d9534f;stroke-width:2;stroke-dasharray:6 4"/>${T(250, 24, '122〜130メートル', 'tx-s')}<path d="M110 180V46" style="stroke:${BARK};stroke-width:8"/><ellipse cx="110" cy="80" rx="18" ry="40" style="fill:${LEAFD}"/>${T(190, 70, '112.7メートル', 'tx-s')}${kid(220, 168, 0.3)}`,
+  };
+  F['tkr-dating'] = {
+    alt: 'としが わかって いる きと ふるい きの ねんりんの ならびを くらべると、いつ きられたかが わかる',
+    svg: `${[0, 1].map(r => `<rect x="30" y="${50 + r * 60}" width="260" height="30" rx="4" style="fill:${WOOD}"/>${[6, 14, 18, 30, 34, 50, 58, 62, 80, 96, 100, 120, 128, 150, 170, 176, 200, 220, 226].map(x => `<path d="M${(r ? 80 : 30) + x} ${52 + r * 60}V${78 + r * 60}" style="stroke:${RING};stroke-width:2"/>`).join('')}`).join('')}${sub('ならびを くらべる', 186)}`,
+  };
+  F['tko-giant'] = {
+    alt: 'じめんから 1.3メートルの たかさで、みきの まわりが 3メートル いじょうの きを きょじゅと いう',
+    svg: `${ground(170)}<rect x="120" y="40" width="70" height="130" style="fill:${BARK}"/><path d="M110 120H200" style="stroke:#ffffff;stroke-width:3;stroke-dasharray:6 4"/>${T(250, 124, '1.3メートル', 'tx-s')}${T(250, 90, 'まわり 3メートル', 'tx-s')}${T(250, 106, 'いじょう', 'tx-s')}${kid(60, 160, 0.6)}`,
+  };
+  F['tree-words'] = {
+    alt: '「き」と いう じは、えだの ある きの かたちから できた',
+    svg: `${ground(170)}${tree(90, 170, 0.9)}${A('M150 100H190')}${T(250, 112, '木', 'tx-b')}${sub('きの かたちの じ', 194)}`,
+  };
+  F['tkw2-tsukue'] = {
+    alt: '「き」は ざいもくの いみでも つかう。きの つくえ',
+    svg: `<rect x="70" y="80" width="180" height="20" rx="4" style="fill:${WOOD};stroke:${RING};stroke-width:2"/><rect x="85" y="100" width="14" height="60" style="fill:${WOOD};stroke:${RING}"/><rect x="221" y="100" width="14" height="60" style="fill:${WOOD};stroke:${RING}"/>${sub('きの つくえ', 186)}`,
+  };
+  F['tkw2-old'] = {
+    alt: '712ねんの『こじき』の うたにも「き」が でて くる',
+    svg: `<rect x="70" y="40" width="180" height="110" rx="4" style="fill:#f1e3c4;stroke:#b0835a;stroke-width:2"/>${T(160, 85, 'き', 'tx-b')}<path d="M100 110H220M100 125H200" style="stroke:#c8bba0;stroke-width:2"/>${sub('712ねんの ほん', 186)}`,
+  };
+  F['tkw2-ko'] = {
+    alt: 'こかげ・こもれび・このはのように「こ」と よむ ことも ある',
+    svg: `${ground(170)}${tree(100, 170, 0.9)}<ellipse cx="120" cy="172" rx="50" ry="8" style="fill:#7a6a50;opacity:.5"/>${chip(240, 60, 'こかげ', '#dfeedd', 32)}${chip(240, 130, 'このは', '#dfeedd', 32)}`,
+  };
+  F['tkw2-kodama'] = {
+    alt: 'こだまは、もとは きに やどる せいれいの こと',
+    svg: `${ground(170)}${tree(110, 170, 1)}<circle cx="110" cy="80" r="14" style="fill:#ffffff;opacity:.85"/><circle cx="106" cy="78" r="2" style="fill:#333"/><circle cx="114" cy="78" r="2" style="fill:#333"/>${T(240, 90, 'こだま', 'tx')}${sub('きに やどる せいれい', 194)}`,
+  };
+  F['tkw2-tree'] = {
+    alt: 'えいごの ツリーは、「かたい・しっかりした」と いう いみの ことばに つながる',
+    svg: `${T(90, 96, 'ツリー', 'tx')}${A('M140 90H180')}${chip(250, 90, 'かたい', '#e8d5b5', 40, 'tx')}${sub('もとは「しっかりした」', 186)}`,
+  };
+  F['tkw2-look'] = {
+    alt: 'みてみよう。こかげ、こもれび、きのこ。「き」や「こ」の つく ことばを さがす',
+    svg: `${kid(60, 110, 1)}${chip(165, 52, 'こかげ', '#dfeedd', 36)}${chip(265, 92, 'こもれび', '#f6e7b5', 40)}${chip(170, 140, 'きのこ', '#e8d5b5', 36)}${sub('「き」「こ」を さがそう', 196)}`,
+  };
 })();
