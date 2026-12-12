@@ -38,6 +38,18 @@ tags: [いきもの, しょくぶつ, クローバー, 遺伝子, ひみつ]
 
 {{fig:cl-more}}
 
+### 葉が63まいのクローバー
+
+- 2024年、栃木県那須塩原市のわたなべよしはるさんが、葉が63まいのクローバーでギネス世界記録になった。2012年から、葉の多いクローバーどうしを手で受粉させて育ててきた。それまでの記録は、2009年に岩手県花巻市のおばらしげおさんが見つけた56まい（ギネス世界記録）。三つ葉のことは→[クローバーは、どんな植物か](clover-basics.md)
+
+{{fig:cvl-record}}
+
+### 遺伝子の地図
+
+- パロットさんたちの2010年の論文では、葉の数に関わる遺伝子が、遺伝子の地図の決まった場所にあることを見つけた。でも夏と冬で調べると、見つかる場所がずれた。季節など、まわりの様子の力が強いからだと考えられている（タシロ・パロットほか Crop Science）
+
+{{fig:cvl-map}}
+
 ### みてみよう
 
 - クローバーの原っぱで、四つ葉をさがしてみよう。葉が何枚あるか、指でそっとさわって数える。見つけたら、写真をとってもいいね。公園の決まりを守り、たくさんつまない
@@ -87,3 +99,5 @@ tags: [いきもの, しょくぶつ, クローバー, 遺伝子, ひみつ]
 ## 出典
 
 - [UGA Today「The science and secrets of four-leaf clovers」（ジョージア大学）](https://news.uga.edu/?p=79147)：四つ葉は三つ葉約5,076本に1本（ウェブサイト Share the Luck の見つもり）、ウェイン・パロットのチームがシロツメクサ（Trifolium repens）で四つ葉の性質に関わる遺伝子マーカーを特定、葉に赤い色をつける遺伝子も、遺伝子があっても日の長さや温度が合わないと四つ葉は見られない、遺伝子と環境の組み合わせがどうはたらくかはまだわからない（ペネッティ）、5枚・6枚・8枚のこともある
+- [ギネス世界記録「Record-breaking 63-leaf clover grown by Japanese man」（2024年）](https://guinnessworldrecords.com/news/2024/06/record-breaking-63-leaf-clover-grown-by-japanese-man-770312)：栃木県那須塩原市の渡辺よしはるさん（45歳）が63枚の葉のクローバー、2012年から交配、以前の記録は2009年に岩手県花巻市の小原繁男さんの56枚
+- [Tashiro ほか「Leaf Trait Coloration in White Clover and Molecular Mapping of the Red Midrib and Leaflet Number Traits」Crop Science 2010年（PDF）](https://parrottlab.uga.edu/files/2024/01/Tashiroetal2010.pdf)：葉の数の性質を連鎖群H1に位置づけ、葉の数の表れかたは環境の影響が強く、夏と冬のデータで地図上の位置が30cMずれた

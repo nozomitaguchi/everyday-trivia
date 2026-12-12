@@ -36,6 +36,12 @@ tags: [しょくぶつ, クローバー, 歴史, ことば, れきし]
 
 {{fig:cvh-dutch}}
 
+### ムラサキツメクサも
+
+- 赤むらさきの花のムラサキツメクサ（アカツメクサ）も、江戸時代に日本に来た植物。シロツメクサににているが、草たけや花がすこし大きい（中部大学「Trifolium」）
+
+{{fig:cvh-red}}
+
 ### みてみよう
 
 - シロツメクサの花をつんで、花かんむりをつくってみる。つくりながら、「つめくさ」の名前のわけを家族に話してみよう
@@ -79,3 +85,4 @@ tags: [しょくぶつ, クローバー, 歴史, ことば, れきし]
 - [さいたま市「シロツメクサ」（PDF）](https://www.city.saitama.lg.jp/001/009/017/009/p095790_d/fil/sirotumekusa.pdf)：江戸時代にオランダ人がガラス器具の箱詰めに利用したことからこの名がついた
 - [国立環境研究所 侵入生物データベース「シロツメクサ」](https://www.nies.go.jp/biodiversity/invasive/DB/detail/80160e.html)：1846年にオランダからの贈答品の詰め物として初めて導入、その後放牧用・緑肥用・植林用などとして何度も輸入され広がった可能性
 - [Missouri Department of Conservation "White Clover"](https://mdc.mo.gov/discover-nature/field-guide/white-clover)：別名ダッチ・クローバー
+- [中部大学「Trifolium」（PDF）](https://www.chubu.ac.jp/research/wp-content/uploads/sites/16/2026/09/26-Trifolium.pdf)：シロツメクサは弘化年間（1844〜48年）渡来、ガラス器の梱包充填材が「詰草」の名の由来、ムラサキツメクサ（アカツメクサ）も江戸時代に渡来し草丈や花がやや大きい

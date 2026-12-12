@@ -32,6 +32,12 @@ tags: [しょくぶつ, クローバー, 花, ハチ, かたち]
 
 {{fig:cvf-animals}}
 
+### 下を向いた花は、もうおわり
+
+- 若い花は白くて上を向いている。受粉がおわった花は色があせて茶色になり、下を向く。こうしてハチなどに、まだ受粉していない花を教えている（Backyard Nature）
+
+{{fig:cvf-droop}}
+
 ### みてみよう
 
 - シロツメクサの花を1つとって、小さな花がいくつ集まっているか数えてみる。ハチがいるときは、近づきすぎないように気をつけよう
@@ -74,3 +80,4 @@ tags: [しょくぶつ, クローバー, 花, ハチ, かたち]
 
 - [さいたま市「シロツメクサ」（PDF）](https://www.city.saitama.lg.jp/001/009/017/009/p095790_d/fil/sirotumekusa.pdf)：チョウに似た形の白色の花が球形にたくさん咲く、1つの花は約1cm
 - [Missouri Department of Conservation "White Clover"](https://mdc.mo.gov/discover-nature/field-guide/white-clover)：丸い花のかたまりは20〜50の小花でできている、マルハナバチやミツバチなどが訪れ、はちみつの重要なもと、葉や花はウサギやシカなどが、種は鳥が食べる
+- [Backyard Nature「Clover Flowers」](https://backyardnature.net/fl_clovr.htm)：クローバーの「花」は小さな花の集まり、若い花は明るく上向きで虫が見つけやすい、受粉した花は色があせ茶色になって下を向き、虫はまだの花へ移る

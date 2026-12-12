@@ -34,6 +34,16 @@ tags: [しょくぶつ, クローバー, 野原, きほん]
 
 {{fig:cvb-grass}}
 
+### 何年も生きて、2つのやりかたでふえる
+
+- シロツメクサは何年も生きる草（多年草）。種と、地面をはうくきの両方でふえる（マサチューセッツ大学）
+
+{{fig:cvb-mark}}
+
+- 学名は「トリフォリウム・レペンス」。レペンスは「地をはう」という意味で、くきが地面をはうすがたを名前にしている（中部大学「Trifolium」）。名前のことは→[クローバーということばは、どこから来たのか](clover-words.md)
+
+{{fig:cvb-repens}}
+
 ### みてみよう
 
 - 公園のクローバーを1本そっとたどって、くきが地面をはって、ふしから根を出しているところをさがしてみる
@@ -76,3 +86,5 @@ tags: [しょくぶつ, クローバー, 野原, きほん]
 
 - [さいたま市「シロツメクサ」（PDF）](https://www.city.saitama.lg.jp/001/009/017/009/p095790_d/fil/sirotumekusa.pdf)：高さ20〜30cm、根元から枝分かれして地面をはい節から根を下ろす、長い柄の先に3枚の小さな葉、別名クローバーで牧草に利用、花期5〜9月
 - [Missouri Department of Conservation "White Clover"](https://mdc.mo.gov/discover-nature/field-guide/white-clover)：茎は地面をはい節から根を出す、3枚の小葉にうすい三日月形のもよう、ヨーロッパとアジア原産で世界の温帯に広がる
+- [マサチューセッツ大学「White clover, Trifolium repens」（雑草図鑑）](https://www.umass.edu/agriculture-food-environment/landscape/publications-resources/weed-identification/white-clover--trifolium-repens)：外来の多年草で種と地面をはうくきでふえる、くきは根元から分かれふしから根を出す、3枚の小葉に白っぽいV字や半円のもよう、別名ダッチ・クローバー
+- [中部大学「Trifolium」（PDF）](https://www.chubu.ac.jp/research/wp-content/uploads/sites/16/2026/09/26-Trifolium.pdf)：repens は「地を這う」、シロツメクサはヨーロッパ原産で弘化年間（1844〜48年）に渡来
