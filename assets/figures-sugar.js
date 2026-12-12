@@ -2,7 +2,7 @@
 // 色の約束：さとうきび＝みどり、てんさい＝しろい ねっこ、さとう＝しろ、くろざとう＝ちゃいろ。1まいに ひとつの こと。
 (() => {
   const F = (window.AHA_FIGURES = window.AHA_FIGURES || {});
-  const { C, T, A, L, cap, sub, box, face, kid, adult, chip, drop, sun, bar, ok, ng, flow } = window.AHA_KIT2;
+  const { C, T, A, L, cap, sub, box, face, kid, adult, chip, drop, sun, bar, ok, ng, flow, say } = window.AHA_KIT2;
   const CANE = '#7fae5a', CANED = '#5d8a3e', BEET = '#f2ede2', SUG = '#ffffff', BROWN = '#8a5a34';
   const cane = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-6" y="-60" width="12" height="120" rx="5" style="fill:${CANE}"/>${[-30, 0, 30].map(t => `<path d="M-6 ${t}H6" style="stroke:${CANED};stroke-width:3"/>`).join('')}<path d="M0 -60Q-30 -80 -40 -60M0 -60Q30 -84 44 -66M0 -56Q-10 -90 4 -96" style="fill:none;stroke:${CANED};stroke-width:4;stroke-linecap:round"/></g>`;
   const beet = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-24 -10Q-28 30 0 60Q28 30 24 -10Z" style="fill:${BEET};stroke:#cfc6b0;stroke-width:2"/><path d="M0 -10Q-20 -50 -30 -40M0 -10Q10 -56 26 -44M0 -10Q0 -50 6 -60" style="fill:none;stroke:${CANED};stroke-width:6;stroke-linecap:round"/></g>`;
@@ -120,5 +120,74 @@
   F['sgh-look'] = {
     alt: 'みてみよう。わがしの ざいりょうに「わさんぼん」が あるか さがす',
     svg: `<circle cx="110" cy="100" r="40" style="fill:#f4c6cf"/><circle cx="110" cy="100" r="24" style="fill:#fbe3e8"/>${kid(230, 60, 1)}${sub('わさんぼんを さがそう', 190)}`,
+  };
+  // ---------- みがき ----------
+  const glass = (x, y, w = 70, h = 90) => `<path d="M${x - w / 2} ${y - h / 2}H${x + w / 2}L${x + w / 2 - 6} ${y + h / 2}H${x - w / 2 + 6}Z" style="fill:${C.waterL};stroke:${C.gray};stroke-width:2"/>`;
+  const konpeito = (x, y, r = 12, col = '#f2b8c6') => `<g transform="translate(${x} ${y})">${Array.from({ length: 12 }, (_, i) => { const a = i * Math.PI / 6; return `<circle cx="${Math.cos(a) * r}" cy="${Math.sin(a) * r}" r="${r * 0.35}" style="fill:${col}"/>`; }).join('')}<circle r="${r}" style="fill:${col}"/></g>`;
+
+  F['sd-limit'] = {
+    alt: 'みず 100グラムに とける いちばん おおい りょうを ようかいどと いう。おんどで かわる',
+    svg: `${glass(110, 100)}${T(110, 104, 'みず 100グラム', 'tx-s')}<path d="M180 120V60" class="arw"/>${T(240, 60, 'これいじょう', 'tx-s')}${T(240, 80, 'とけない', 'tx-s')}${[0, 1, 2, 3].map(i => `<rect x="${92 + i * 10}" y="136" width="6" height="6" style="fill:#ffffff;stroke:${C.gray}"/>`).join('')}${sub('とける りょうには げんどが ある', 192)}`,
+  };
+  F['sd-179'] = {
+    alt: 'さとうは みず 100グラムに 0どで 179グラム、100どで 487グラム とける',
+    svg: `${bar(110, 60, 179 * 0.35, 24, '#ffffff', '0ど', '179グラム')}<rect x="110" y="60" width="${179 * 0.35}" height="24" rx="4" style="fill:none;stroke:${C.gray}"/>${bar(110, 110, 487 * 0.35, 24, '#ffffff', '100ど', '487グラム')}<rect x="110" y="110" width="${487 * 0.35}" height="24" rx="4" style="fill:none;stroke:${C.gray}"/>${sub('おゆだと もっと とける', 192)}`,
+  };
+  F['sd-salt36'] = {
+    alt: 'しおは みず 100グラムに やく36グラム。おんどが あがっても ほとんど かわらない',
+    svg: `${bar(110, 60, 36 * 1.2, 24, '#cfe0ea', 'つめたい', 'やく36グラム')}${bar(110, 110, 37 * 1.2, 24, '#cfe0ea', 'あつい', 'やく37グラム')}${sub('しおは あまり かわらない', 192)}`,
+  };
+  F['sgm-1872'] = {
+    alt: 'てんさいは サトウダイコンとも いう。にほんには 1872ねんごろ つたわった',
+    svg: `${beet(110, 90, 1.2)}${chip(230, 70, 'サトウダイコン', '#f2ede2', 44)}${T(230, 140, '1872ねんごろ', 'tx-s')}${sub('てんさいの べつの なまえ', 192)}`,
+  };
+  F['sgk-togi'] = {
+    alt: 'わさんぼんは さとうを おして みつを ぬき、すこし みずを くわえて てで ねる。5〜6かい くりかえす',
+    svg: `<rect x="60" y="100" width="160" height="40" rx="6" style="fill:#c9a06a"/><ellipse cx="140" cy="96" rx="50" ry="12" style="fill:#f4ead6"/>${face(140, 56, 0.7)}<path d="M110 90q30 -14 60 0" style="fill:none;stroke:${C.skinD};stroke-width:8;stroke-linecap:round"/>${chip(270, 80, '5〜6かい', '#f3e0c8', 30)}${sub('てで ねって なんども', 192)}`,
+  };
+  F['sgk-wa'] = {
+    alt: 'わさんぼんの わは にほんで つくった と いう いみ。がいこくから きた とうさんぼんと くらべた なまえ',
+    svg: `${chip(100, 90, 'わ', '#f4ead6', 40)}${T(100, 150, 'にほんで つくった', 'tx-s')}${chip(230, 90, 'とう', '#eeeeee', 40)}${T(230, 150, 'がいこくから', 'tx-s')}${sub('わさんぼんと とうさんぼん', 192)}`,
+  };
+  F['sgk-konpeito'] = {
+    alt: 'こんぺいとうは なべを まわしながら みつを かけて 2ちゅうや ほど ねっする。つのは 24ほど',
+    svg: `<ellipse cx="110" cy="110" rx="70" ry="30" style="fill:#9aa5a9"/><ellipse cx="110" cy="100" rx="60" ry="22" style="fill:#c8d2d8"/>${konpeito(90, 98, 8)}${konpeito(120, 102, 8, '#ffffff')}${konpeito(140, 94, 8, '#f6e08a')}${A('M40 60Q110 20 180 60')}${konpeito(250, 90, 22, '#f2b8c6')}${T(250, 140, 'つの 24ほど', 'tx-s')}${sub('2ちゅうや まわして つくる', 192)}`,
+  };
+  F['sgh-bee'] = {
+    alt: 'きげんぜん 327ねん、インドで ハチの いらない くさから とれる みつが ある と つたえられた',
+    svg: `${cane(90, 96, 1)}${cane(120, 100, 0.9)}<g transform="translate(230 80)"><ellipse rx="20" ry="13" style="fill:#e5b844"/><path d="M-6 -12V12M6 -12V12" style="stroke:#3a2a1a;stroke-width:4"/><ellipse cx="-6" cy="-18" rx="10" ry="7" style="fill:#e8f0f6"/></g>${ng(230, 80, 28)}${sub('ハチの いらない みつ', 192)}`,
+  };
+  F['sgh-1747'] = {
+    alt: '1747ねん、てんさいに さとうが ある ことが わかった。ナポレオンの ころ ヨーロッパに ひろまった',
+    svg: `${beet(110, 90, 1.2)}${chip(240, 70, '1747', '#e5b844', 26)}${T(240, 130, 'ヨーロッパで', 'tx-s')}${sub('てんさいから さとう', 192)}`,
+  };
+  F['sgh-1569'] = {
+    alt: '1569ねん、ポルトガルの せんきょうしが おだのぶながに こんぺいとうを おくった',
+    svg: `${adult(80, 50, 1)}${adult(240, 50, 1)}${konpeito(160, 100, 14)}${chip(160, 40, '1569', '#e5b844', 22)}${sub('こんぺいとうの おくりもの', 192)}`,
+  };
+  // ---------- ことば ----------
+  F['sugar-words'] = {
+    alt: '「さとう」の じには 「すな」が はいって いる。むかしは 「さとう」の さを ちがう じで かいた',
+    svg: `<path d="M60 140Q110 90 160 140Z" style="fill:#e8d9b0"/>${T(110, 160, 'すな', 'tx-s')}<path d="M190 140Q240 90 290 140Z" style="fill:#ffffff;stroke:${C.gray}"/>${T(240, 160, 'さとう', 'tx-s')}${T(175, 120, '？', 'tx')}${sub('すなみたいな つぶ', 192)}`,
+  };
+  F['sgw-chain'] = {
+    alt: 'シャルカラ（こいし）から アラビアごの スッカルなどを へて シュガーに なった',
+    svg: `${flow(['シャルカラ', 'スッカル', 'シュガー'], 90, 60, 100, 38, ['#eeeeee', '#eeeeee', '#ffffff'])}${T(60, 146, 'こいし', 'tx-s')}${T(160, 146, 'アラビアご', 'tx-s')}${T(260, 146, 'えいご', 'tx-s')}${sub('もとは 「こいし」', 192)}`,
+  };
+  F['sgw-sand'] = {
+    alt: 'かんじにも えいごの もとにも、すなや こいしの いみが ある',
+    svg: `${[0, 1, 2, 3, 4, 5, 6, 7].map(i => `<rect x="${70 + (i % 4) * 16}" y="${80 + Math.floor(i / 4) * 16}" width="10" height="10" style="fill:#ffffff;stroke:${C.gray}"/>`).join('')}${T(100, 140, 'さとう', 'tx-s')}${[0, 1, 2, 3, 4, 5, 6, 7].map(i => `<circle cx="${210 + (i % 4) * 16}" cy="${86 + Math.floor(i / 4) * 16}" r="6" style="fill:#c9b48a"/>`).join('')}${T(234, 140, 'すな', 'tx-s')}${sub('にて いるかな？', 192)}`,
+  };
+  F['sgw-konpeito'] = {
+    alt: 'こんぺいとうは ポルトガルごの コンフェイト（さとうがし）から',
+    svg: `${konpeito(90, 96, 22)}${T(160, 104, '←', 'tx')}${chip(240, 96, 'コンフェイト', '#f2b8c6', 44)}${sub('ポルトガルの ことばから', 192)}`,
+  };
+  F['sgw-wa'] = {
+    alt: 'わさんぼんの わは にほんで つくった と いう いみ',
+    svg: `<rect x="60" y="70" width="80" height="60" rx="6" style="fill:#f4ead6;stroke:#c9a06a;stroke-width:2"/>${T(100, 106, 'わさんぼん', 'tx-s')}${chip(230, 100, 'わ＝にほん', '#f3e0c8', 40)}${sub('にほんで つくった さとう', 192)}`,
+  };
+  F['sgw-look'] = {
+    alt: 'みてみよう。おかしの ふくろの ざいりょうで さとうの なかまの ことばを さがす',
+    svg: `<rect x="60" y="40" width="110" height="130" rx="8" style="fill:#f2b8c6"/><rect x="74" y="100" width="82" height="56" style="fill:#ffffff"/>${[114, 126, 138].map(y => `<path d="M80 ${y}H150" style="stroke:${C.gray};stroke-width:2"/>`).join('')}${kid(240, 90, 0.85)}${sub('ざいりょうを みて みよう', 192)}`,
   };
 })();
