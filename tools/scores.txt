@@ -12,7 +12,6 @@ air-conditioner D4 O4 2026-11-18
 yawn D4 O3 2026-12-02
 ice D4 O4 2026-11-29
 cicada D4 O3 2026-12-02
-tree D3 O3 2026-11-22
 goosebumps D4 O3 2026-12-01
 fingers D4 O4 2026-11-29
 dog D4 O3 2026-12-02
@@ -104,7 +103,6 @@ bruise D4 O3 2026-12-03
 sunburn D4 O3 2026-12-07
 motion-sickness D4 O3 2026-12-07
 rainbow D4 O3 2026-12-07
-tree D3 O3 2026-12-12
 post D4 O4 2026-12-12
 soap-bubble D4 O4 2026-12-12
 rain-snow D4 O4 2026-12-12
@@ -141,3 +139,4 @@ washing-machine D4 O4 2026-12-12
 sweat D4 O4 2026-12-12
 sakura D4 O4 2026-12-12
 sunflower D4 O4 2026-12-12
+tree D4 O4 2026-12-12
