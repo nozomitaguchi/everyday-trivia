@@ -176,7 +176,7 @@ const U = {
   angles: () => `${B}a/`,
   angle: a => `${B}a/${angleId(a)}/`,
   item: id => `${B}i/${id}/`,
-  trivia: slug => { const e = idx.bySlug.get(slug); return e ? `${B}i/${e.item.id}/#t-${slug}` : `${B}t/${slug}/`; },
+  trivia: slug => `${B}t/${slug}/`,
   search: () => `${B}s/`,
   about: () => `${B}about/`,
 };
@@ -189,12 +189,12 @@ function band(catId, parts) {
   return `<nav class="band cat-${catId || 'none'}" aria-label="いまいる ところ"><ol>${parts.map(p =>
     `<li>${p.href ? `<a href="${p.href}">${p.text}</a>` : `<span aria-current="page">${p.text}</span>`}</li>`).join('')}</ol></nav>`;
 }
-function itemCard(it, { tags = true } = {}) {
+function itemCard(it, { tags = true, cat = true } = {}) {
   const angles = [...new Set(it.entries.map(e => e.angle))];
   return `<li><a class="card cat-${it.cat.id}" href="${U.item(it.id)}">
       <span class="card-pic">${coverHtml(itemCover(it), it.cat.id)}</span>
       <span class="card-body">
-        <span class="card-cat">${it.cat.name}</span>
+        ${cat ? `<span class="card-cat">${it.cat.name}</span>` : ''}
         <span class="card-title">${it.name}</span>
         <span class="card-sub">${countSay(it)}${videoBadge(it.entries.some(e => VIDEO_IDS.has(e.slug)))}</span>
         ${tags ? `<span class="card-tags" data-lv="adult">${angles.map(a => `<span class="tag">${esc(angleLabels(a).adult)}</span>`).join('')}</span>` : ''}
@@ -222,7 +222,7 @@ const catCount = c => {
 };
 // a few covers of one category: one large and two small ("chapter opener")
 function catCovers(c, n = 3) {
-  const cs = c.items.map(itemCover).filter(Boolean).slice(0, n);
+  const cs = [...c.items].sort((x, y) => y.entries.length - x.entries.length).map(itemCover).filter(Boolean).slice(0, n);
   if (!cs.length) return `<span class="cc-empty">${picto(c.id)}</span>`;
   return cs.map((cv, k) => `<span class="cc cc-${k}">${coverHtml(cv, c.id)}</span>`).join('');
 }
@@ -248,8 +248,8 @@ function shelf(c) {
   const id = `shelf-${c.id}`;
   return `<section class="shelf-sec cat-${c.id}${c.items.length <= 4 ? ' shelf-short' : ''}" aria-labelledby="${id}-h">
         <div class="shelf-head">
-          <h3 class="shelf-title" id="${id}-h"><span class="shelf-no" aria-hidden="true">${catNo(c)}</span>${c.name}</h3>
-          <span class="shelf-count">${catCount(c)}</span>
+          <h3 class="shelf-title" id="${id}-h"><span class="shelf-no" aria-hidden="true">${catNo(idx.cats.find(x => x.id === c.id))}</span>${c.name}</h3>
+          <span class="shelf-count">${say(`${c.items.length}こ`, `${c.items.length}こ`, `${c.items.length}種`)}</span>
           <a class="shelf-all" href="${U.cat(c.id)}">${say('ぜんぶ みる', 'ぜんぶ 見る', 'すべて見る')}<span class="vh">（${c.name}）</span> →</a>
         </div>
         <div class="shelf-wrap">
@@ -298,7 +298,7 @@ ${og === 'site' ? `<meta property="og:image" content="${esc(abs(`${B}images/bran
 <link rel="apple-touch-icon" href="${B}images/brand/apple-touch-icon.png" sizes="180x180">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${asset('assets/style.css')}">
 <script>
   // before the first paint: old #/ links go to their new address, and the stored reader level applies (key shared with the old version)
@@ -315,6 +315,9 @@ ${og === 'site' ? `<meta property="og:image" content="${esc(abs(`${B}images/bran
     }
     go();
     window.addEventListener('hashchange', go);
+    // before 2026-12 every trivia lived on its item page as #t-<slug>; it has its own page now
+    var t = location.hash.slice(0, 3) === '#t-' ? location.hash.slice(3) : '';
+    if (t && location.pathname.indexOf(B + 'i/') === 0) location.replace(B + 't/' + t + '/');
     try { var a = parseInt(localStorage.getItem('aha-age'), 10); if (a) document.documentElement.dataset.level = a <= 5 ? 'small' : a <= 9 ? 'kid' : 'adult'; } catch (e) {}
   })();
 </script>
@@ -349,10 +352,21 @@ ${head}</head>
         <button type="button" role="radio" data-level="kid"><b>こども</b><small>6〜9さい</small></button>
         <button type="button" role="radio" data-level="adult" aria-checked="true"><b>おとな</b><small>10さい〜</small></button>
       </div>
+      <button type="button" class="who-btn" aria-haspopup="dialog" aria-controls="reader-dlg"><span class="vh">読む人：</span><span data-lv="small">ちいさい子</span><span data-lv="kid">こども</span><span data-lv="adult">おとな</span></button>
       <a class="about-mini" href="${U.about()}" aria-label="この サイトに ついて"${nav === 'about' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6"/><circle class="dot" cx="12" cy="7.5" r="1.3"/></svg></a>
     </div>
   </div>
 </header>
+<dialog class="reader-dlg" id="reader-dlg" aria-labelledby="reader-dlg-h">
+  <h2 id="reader-dlg-h">だれが 読みますか？</h2>
+  <p>読む人に あわせて、せつめいの ことばが かわります。あとから いつでも かえられます。</p>
+  <div class="reader-choices">
+    <button type="button" data-pick="0"><b>ちいさい子と いっしょに</b><small>3〜5さい・おとなが 読んで あげる えほん</small></button>
+    <button type="button" data-pick="1"><b>こどもが ひとりで</b><small>6〜9さい・ひらがなで 読める</small></button>
+    <button type="button" data-pick="2"><b>おとな</b><small>10さい〜・出典つきの くわしい 説明</small></button>
+  </div>
+  <form method="dialog"><button class="reader-close" value="close">とじる</button></form>
+</dialog>
 <main id="main" tabindex="-1">
 ${body}
 </main>
@@ -397,25 +411,6 @@ function write(file, content) {
 const sitemap = [];
 
 // ---------- home ----------
-function todayCard(e, key, shown) {
-  const m = md.get(e.slug);
-  const { meta, sections } = parseEntry(m);
-  const kidSec = sections.find(s => s.heading === '6〜9歳むけ');
-  const adultSec = sections.find(s => s.heading === '見るとわかること') || sections[0];
-  const part = (sec, t) => {
-    const firstFig = sec && (sec.text.match(/\{\{fig:([a-z0-9-]+)\}\}/) || [])[1];
-    const fig = figureHtml(e.slug) || (firstFig ? figureHtml(firstFig) : '');
-    const text = sec ? inline(CORE.fixPaths(firstParagraph(sec.text), mdOpts)) : '';
-    return `<h2 class="today-title">${esc(t)}</h2>${fig ? `<div class="today-pic">${fig}</div>` : ''}${text ? `<p class="today-text">${text}</p>` : ''}`;
-  };
-  const adult = part(adultSec, displayTitle(meta.title || e.title, e.angle));
-  const kid = kidSec ? part(kidSec, meta.kidtitle || meta.title || e.title) : adult;
-  return `<article class="today cat-${e.item.cat.id}" data-day="${key}"${shown ? '' : ' hidden'} aria-label="きょうの ひとつ">
-          <p class="labels"><span class="label">きょうの ひとつ</span><span class="label label-cat">${e.item.cat.name}</span><span class="label-plain">${e.item.name}・${angleSay(e.angle)}</span></p>
-          ${lvx({ small: kid, kid, adult }, 'div', 'today-body')}
-          <a class="more" href="${U.trivia(e.slug)}">つづきを 読む →</a>
-        </article>`;
-}
 // the hero's specimen cabinet: covers taken in turn from each category, the logo mark in the middle
 function heroPicks(n = 8) {
   const lists = idx.cats.map(c => c.items.filter(itemCover));
@@ -428,33 +423,88 @@ function cabinet(picks, cls = '') {
   cells.splice(Math.min(4, cells.length), 0, `<li class="cab-cell cab-mark" aria-hidden="true"><img class="logo-mark hero-mark" src="${B}images/brand/logo_mark_192.png" alt=""></li>`);
   return `<ul class="cabinet${cls}" aria-label="ずかんの なかみ（れい）">${cells.join('')}</ul>`;
 }
+// questions that make good doors: a story with its own picture whose title asks "why / how"
+const QUESTION_RE = /なぜ|どうして|どうやって|何のため|なに|なんで|？/;
+const doorEntries = () => allEntries.filter(e => hasFig(e.slug) && QUESTION_RE.test(e.title) && e.angle !== 'きほん' || (e.angle === 'きほん' && VIDEO_IDS.has(e.slug) && hasFig(e.slug)));
+function todayCard(e, key, shown) {
+  const pic = figureHtml(e.slug);
+  return `<article class="today cat-${e.item.cat.id}" data-day="${key}"${shown ? '' : ' hidden'} aria-label="きょうの とい">
+          <div class="today-text">
+            <p class="today-label">${say('きょうの なぜ', 'きょうの なぜ', '今日の問い')}<span>・${e.item.name}</span></p>
+            <h1 class="today-q">${titleSay(e, true)}</h1>
+            <details class="today-answer"><summary>${say('こたえを みる', 'こたえを みる', 'こたえを見る')}</summary><p>${answerSay(e)}</p></details>
+            <a class="today-more" href="${U.trivia(e.slug)}">${say('つづきを よむ', 'くわしく よむ', 'くわしく読む')} →</a>
+          </div>
+          ${pic ? `<div class="today-pic">${pic}</div>` : ''}
+        </article>`;
+}
+function questionCard(e) {
+  return `<li class="qcard cat-${e.item.cat.id}">
+        <a class="qcard-pic" href="${U.trivia(e.slug)}" tabindex="-1" aria-hidden="true">${coverHtml(entryCover(e), e.item.cat.id)}</a>
+        <div class="qcard-body">
+          <p class="qcard-meta">${e.item.name}<span class="angle-chip">${angleSay(e.angle)}</span></p>
+          <h3 class="qcard-q"><a href="${U.trivia(e.slug)}">${titleSay(e, true)}</a></h3>
+          <details class="qcard-answer"><summary>${say('こたえ', 'こたえ', 'こたえ')}</summary><p>${answerSay(e)}</p></details>
+        </div>
+      </li>`;
+}
 function buildHome() {
-  // one card per day from yesterday to a week ahead; the browser shows the one for its own date.
-  // Without JavaScript the card for today in Japan is shown.
+  // one question per day from yesterday to a week ahead; the browser shows the one for its own date.
+  // Without JavaScript the one for today in Japan is shown.
   const jst = new Date(Date.now() + 9 * 3600e3);
   const keys = [];
   for (let d = -1; d <= 7; d++) {
     const x = new Date(Date.UTC(jst.getUTCFullYear(), jst.getUTCMonth(), jst.getUTCDate() + d));
     keys.push(`${x.getUTCFullYear()}-${x.getUTCMonth() + 1}-${x.getUTCDate()}`);
   }
-  const todayKey = keys[1];
-  const recent = recentItems().slice(0, 4);
-  const picks = heroPicks(8);
+  const doors = doorEntries();
+  const todays = keys.map(k => CORE.dayPick(doors, k));
+  // the question cards change every week, one from each category in turn, never the same item twice
+  const week = Math.floor(Date.UTC(jst.getUTCFullYear(), jst.getUTCMonth(), jst.getUTCDate()) / (7 * 864e5));
+  const byCat = idx.cats.map(c => doors.filter(e => e.item.cat === c && !todays.includes(e)));
+  const cards = [];
+  const usedItems = new Set(todays.slice(1, 2).map(e => e.item));
+  for (let r = 0; cards.length < 8 && r < 40; r++) {
+    for (const list of byCat) {
+      if (cards.length >= 8 || !list.length) continue;
+      const e = list[(week * 7 + r * 3) % list.length];
+      if (usedItems.has(e.item)) continue;
+      usedItems.add(e.item);
+      cards.push(e);
+    }
+  }
+  // newest videos first (the table above, then the ones read from minomawari-videos)
+  const videos = [...VIDEO_IDS].reverse().slice(0, 14).map(([slug, id]) => ({ e: idx.bySlug.get(slug), id })).filter(v => v.e);
   const filled = idx.cats.filter(c => c.items.length);
+  const growing = allItems.filter(it => it.entries.length <= 1);
+  const shelfOf = c => ({ ...c, items: c.items.filter(it => it.entries.length > 1).sort((a, b) => b.entries.length - a.entries.length) });
   const body = `<div data-lv="kid adult">
-      <section class="hero">
-        <div class="wrap hero-inner">
-          <div class="hero-text">
-            <h1 class="hero-title hero-one">そこにある、知らない話。</h1>
-          </div>
-        </div>
+      <section class="today-band">
+        <div class="wrap">${todays.map((e, i) => todayCard(e, keys[i], i === 1)).join('')}</div>
       </section>
       <div class="wrap">
-      <section class="section shelves" aria-labelledby="h-shelves">
-        <h2 class="vh" id="h-shelves">カテゴリ</h2>
-        <div class="shelves-grid">${filled.map(shelf).join('')}</div>
+      <section class="section" aria-labelledby="h-questions">
+        <div class="sec-head"><h2 id="h-questions">${say('1ぷんで わかる なぜ', '1ぷんで わかる「なぜ」', '1分でわかる「なぜ」')}</h2>
+          ${lvx({ kid: 'よそう してから こたえを ひらいてね。', adult: '問いを読んで、予想してから開いてみてください。毎週かわります。' }, 'p')}</div>
+        <ul class="qgrid">${cards.map(questionCard).join('')}</ul>
       </section>
-
+      ${videos.length ? `<section class="section" aria-labelledby="h-videos">
+        <div class="sec-head"><h2 id="h-videos">${say('どうがで みる', 'どうがで みる', '動画で見る')}</h2>
+          ${lvx({ kid: 'YouTube の みのまわり図鑑。', adult: `YouTube のみのまわり図鑑。サイトの${VIDEO_IDS.size}話に動画があります。` }, 'p')}
+          <a class="sec-more" href="https://www.youtube.com/@minomawari-zukan" target="_blank" rel="noopener">${say('ぜんぶ みる', 'ぜんぶ 見る', 'チャンネルを見る')} →</a></div>
+        <div class="shelf-wrap reel-wrap">
+          <ul class="reel" id="reel" tabindex="0" aria-label="どうが">${videos.map(v => `<li><a class="reel-card" href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">
+            <img src="${ytThumb(v.id)}" alt="" width="320" height="180" loading="lazy"><span class="reel-t">${titleSay(v.e, true)}</span><span class="reel-item">${v.e.item.name}</span></a></li>`).join('')}</ul>
+          <button type="button" class="shelf-btn prev" aria-controls="reel" aria-label="どうがを まえへ" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5 7 12l7 7"/></svg></button>
+          <button type="button" class="shelf-btn next" aria-controls="reel" aria-label="どうがを つぎへ" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5l7 7-7 7"/></svg></button>
+        </div>
+      </section>` : ''}
+      <section class="section shelves" aria-labelledby="h-shelves">
+        <div class="sec-head"><h2 id="h-shelves">${say('ものから さがす', 'ものから さがす', 'ものから探す')}</h2>
+          ${lvx({ kid: 'おはなしが おおい じゅんに ならんで いるよ。', adult: `${allItems.length}種のもの・${allEntries.length}話。話の多い順に並んでいます。` }, 'p')}</div>
+        <div class="shelves-grid">${filled.map(c => shelf(shelfOf(c))).join('')}</div>
+        ${growing.length ? `<div class="growing"><p>${say('いま そだてて いる もの', 'いま そだてて いる もの（おはなしが 1つ）', 'いま育てているもの（話が1つ）')}</p><ul>${growing.map(it => `<li><a href="${U.item(it.id)}">${it.name}</a></li>`).join('')}</ul></div>` : ''}
+      </section>
     </div></div>
     <div data-lv="small"><div class="wrap">
       <div class="small-top">
@@ -495,7 +545,7 @@ function buildCategories() {
           <div class="chapter-pics cat-head-pics n${Math.min(3, c.items.filter(itemCover).length)}" aria-hidden="true">${catCovers(c)}</div>
         </header>
         ${!c.items.length ? `<p class="empty">${say('いま つくって いるよ。まってね。', 'いま つくって いるよ。もうすこし まってね。', 'この分類はまだ準備中です。')}</p>`
-          : `<ul class="grid reveal" data-lv="kid adult">${c.items.map(i => itemCard(i)).join('')}</ul><div data-lv="small">${tilesHtml(c.items)}</div>`}
+          : `<ul class="grid reveal" data-lv="kid adult">${[...c.items].sort((a, b) => b.entries.length - a.entries.length).map(i => itemCard(i, { tags: false, cat: false })).join('')}</ul><div data-lv="small">${tilesHtml(c.items)}</div>`}
       </div>
     </div>`;
     sitemap.push({ loc: page({ file: `c/${c.id}/index.html`, title: c.name, view: 'category', body,
@@ -507,11 +557,11 @@ function buildCategories() {
 function buildAngles() {
   const body = `<div class="wrap">
       <header class="page-head"><h1 class="page-title">きりくち</h1>
-        ${lvx({ small: 'どれを みる？', kid: 'おなじ きりくちで、いろいろな ものを くらべて 読めます。', adult: 'どのものにも、同じ切り口（そもそも・素材・作り方・仕組み・形・しるし・歴史・ことば・小ネタ）の話があります。切り口を選ぶと、ものをまたいで横にくらべて読めます。' }, 'p', 'page-lead')}</header>
+        ${lvx({ small: 'どれを みる？', kid: 'おなじ きりくちで、いろいろな ものを くらべて 読めます。', adult: 'どのものにも、同じ切り口（そもそも・しくみ・なにでできてる・つくりかた・かたち・しるし・れきし・なまえ・こぼれ話）の話があります。切り口を選ぶと、ものをまたいで横にくらべて読めます。' }, 'p', 'page-lead')}</header>
       <div class="angles-box">${angleChips()}</div>
     </div>`;
   sitemap.push({ loc: page({ file: 'a/index.html', title: 'きりくち', view: 'angles', nav: 'a', body,
-    description: '素材・作り方・仕組み・形・しるし・歴史・ことばなどの切り口で、身の回りのものを横にくらべて読めます。' }) });
+    description: 'しくみ・なにでできてる・つくりかた・かたち・しるし・れきし・なまえなどの切り口で、身の回りのものを横にくらべて読めます。' }) });
   for (const a of angleKeys) {
     const list = allEntries.filter(e => e.angle === a);
     const L = angleLabels(a);
@@ -668,24 +718,6 @@ await (async () => {
 // 動画のあるお話は、タイトルのすぐ下に「動画で見る」を出す（長い記事の下までスクロールしなくても見つかるように）
 const videoLink = slug => VIDEO_IDS.has(slug) ? `<p class="video-link"><a href="https://www.youtube.com/watch?v=${VIDEO_IDS.get(slug)}" target="_blank" rel="noopener"><span class="play" aria-hidden="true"></span>${say('どうがで みる', 'どうがで みる', 'このお話を動画で見る')}</a></p>` : '';
 const videoBadge = has => has ? `<span class="video-badge"><span class="play" aria-hidden="true"></span>${say('どうが', 'どうが', '動画あり')}</span>` : '';
-function entryArticle(e, n, total, skipFig) {
-  const m = md.get(e.slug);
-  const views = Object.fromEntries(LV.map(l => [l, entryView(e, m, l)]));
-  const headings = Object.fromEntries(LV.map(l => [l, views[l].heading ? shownTitle(views[l].heading, e) : '']));
-  const bodies = Object.fromEntries(LV.map(l => [l,
-    `${views[l].note ? `<p class="level-note">${views[l].note}</p>` : ''}<div class="body level-${views[l].textLevel}">${toHtml(views[l].bodyMd, { ...mdOpts, shift: 1 })}</div>`]));
-  const src = views.adult.sources;
-  return `
-      <article class="trivia" id="t-${e.slug}" aria-label="${esc(views.adult.title)}">
-        <div class="trivia-meta">${total > 1 ? `<span class="trivia-n">${n + 1}<span>／${total}</span></span>` : ''}<p class="angle${e.angle === 'きほん' ? ' basic' : ''}">${angleSay(e.angle)}</p></div>
-        ${lvx(headings, 'h2', 'trivia-title')}
-        ${videoLink(e.slug)}
-        ${skipFig ? '' : figureHtml(e.slug)}
-        ${lvx(bodies, 'div', 'trivia-text')}
-        ${WIDGET_SLUGS.has(e.slug) ? `<div class="widget-mount" data-slug="${e.slug}"></div>` : ''}
-        ${src ? `<details class="sources" open><summary>出典</summary>${html(src)}</details>` : ''}
-      </article>`;
-}
 function bookHtml(it, pages, next) {
   const chapters = [...new Set(pages.map(p => p.chapter))];
   const arrowL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5 7 12l7 7"/></svg>';
@@ -739,6 +771,132 @@ function introHtml(text, lv) {
   const open = lv === 'adult' && plain(rest).length <= 120;
   return `${leadHtml}<details class="intro-more"${open ? ' open' : ''}><summary><span class="intro-more-label">つづきを 読む</span></summary><div class="intro-rest">${html(rest)}</div></details>`;
 }
+// ---------- one trivia, as read on its own page ----------
+// The adult text is long. On its page it opens with the answer (見るとわかること); every small heading
+// below it is a <details>, so the headings alone read as the outline of the story and a reader opens
+// only what they want. Nothing is cut: open, each part is the full text with its pictures.
+const stripTags = h => h.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+function firstSentence(t, max = 46) {
+  let depth = 0;
+  for (let k = 0; k < t.length; k++) {
+    const ch = t[k];
+    if ('（(「『['.includes(ch)) depth++;
+    else if ('）)」』]'.includes(ch)) depth = Math.max(0, depth - 1);
+    else if ((ch === '。' || ch === '：' || ch === ':') && depth === 0) { t = t.slice(0, k); break; }
+  }
+  t = t.replace(/（[^（）]*→[^（）]*）/g, '').trim();
+  return t.length > max ? `${t.slice(0, max - 1)}…` : t;
+}
+const FIG_RUN = '(?:\\s*<figure class="fig">[\\s\\S]*?</figure>)*';
+const BLOCK_RE = new RegExp(`(?:<ul>[\\s\\S]*?</ul>|<ol>[\\s\\S]*?</ol>|<p>[\\s\\S]*?</p>|<table[\\s\\S]*?</table>|<div class="table-wrap">[\\s\\S]*?</table></div>)${FIG_RUN}`, 'g');
+// one part per point (a list, a paragraph or a table, with the pictures under it), headed by its first sentence
+function pointParts(chunk, min) {
+  const units = chunk.match(BLOCK_RE) || [];
+  if (units.length < min || units.join('').length < chunk.trim().length * 0.9) return null;
+  return units.map(u => ({ h: firstSentence(stripTags(u.replace(/<figure[\s\S]*?<\/figure>/g, ''))), html: u }));
+}
+function storyParts(chunk) {
+  const subs = chunk.split(/<h4>([\s\S]*?)<\/h4>/);
+  if (subs.length === 1) return pointParts(chunk, 3) || (chunk.trim() ? [{ h: '', html: chunk }] : []);
+  const parts = [];
+  // text before the first small heading: split into points when it holds several, else it stays open
+  if (subs[0].trim()) parts.push(...(pointParts(subs[0], 2) || [{ h: '', html: subs[0] }]));
+  for (let j = 1; j < subs.length; j += 2) parts.push({ h: stripTags(subs[j]), html: subs[j + 1] });
+  return parts;
+}
+function storyAdult(bodyHtml) {
+  let look = '';
+  const lk = bodyHtml.match(/<div class="look">([\s\S]*?)<\/div>\s*$/);
+  if (lk) { look = lk[1].replace(/^\s*<h4>みてみよう<\/h4>/, ''); bodyHtml = bodyHtml.slice(0, lk.index); }
+  const segs = bodyHtml.split(/<h3>([\s\S]*?)<\/h3>/);
+  if (segs.length < 3) return null;
+  let answer = '';
+  const groups = [];
+  for (let i = 1; i < segs.length; i += 2) {
+    const h3 = stripTags(segs[i]);
+    if (h3 === '見るとわかること' && !answer) { answer = segs[i + 1]; continue; }
+    groups.push({ h3, parts: storyParts(segs[i + 1]) });
+  }
+  if (!answer) return null;
+  let n = 0;
+  const pt = p => p.h
+    ? `<details class="pt"><summary><span class="pt-n" aria-hidden="true">${++n}</span><span class="pt-h">${p.h}</span></summary><div class="pt-body">${p.html}</div></details>`
+    : `<div class="pt-open">${p.html}</div>`;
+  const total = groups.reduce((k, g) => k + g.parts.filter(p => p.h).length, 0);
+  const detail = groups.map((g, gi) => `${g.h3 !== 'なぜそうなっているか' || gi ? `<h3 class="pt-group">${esc(g.h3)}</h3>` : ''}${g.parts.map(pt).join('')}`).join('');
+  return `<section class="answer"><h3 class="answer-label">こたえ</h3>${answer}</section>
+          ${detail.trim() ? `<div class="detail">
+            <div class="detail-head"><h3>くわしく</h3>${total > 1 ? '<p>見出しだけ読んでも、話がつながります。</p><button type="button" class="open-all" hidden>すべて開く</button>' : ''}</div>
+            ${detail}
+          </div>` : ''}
+          ${look ? `<section class="look"><h3>みてみよう</h3>${look}</section>` : ''}`;
+}
+// the one-line answer used on cards: the first paragraph of 見るとわかること (adult) or of the kid text
+function answerLine(e, lv) {
+  const { sections } = parseEntry(md.get(e.slug));
+  const heading = lv === 'adult' ? '見るとわかること' : lv === 'kid' ? '6〜9歳むけ' : '3〜5歳むけ';
+  const sec = sections.find(s => s.heading === heading) || (lv === 'small' && sections.find(s => s.heading === '6〜9歳むけ'));
+  if (!sec) return '';
+  const t = plain(firstParagraph(sec.text));
+  return t.length > 90 ? `${t.slice(0, 89)}…` : t;
+}
+const answerSay = e => { const a = answerLine(e, 'adult'), k = answerLine(e, 'kid'); return lvx({ small: esc(k || a), kid: esc(k || a), adult: esc(a) }); };
+const titleSay = (e, short = false) => {
+  const adult = displayTitle(e.title, e.angle);
+  const kt = kidTitle(e);
+  return lvx({ small: esc(kt), kid: esc(kt), adult: esc(short ? cardTitle(adult) : adult) });
+};
+const cardTitle = t => { t = shortTitle(t); const k = t.indexOf('（'); return t.length > 44 && k >= 12 ? t.slice(0, k) : t; };
+const ytThumb = id => `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
+
+function buildStories() {
+  for (const it of allItems) {
+    const total = it.entries.length;
+    const nextItem = allItems[allItems.indexOf(it) + 1] || null;
+    it.entries.forEach((e, n) => {
+      const m = md.get(e.slug);
+      const views = Object.fromEntries(LV.map(l => [l, entryView(e, m, l)]));
+      const headings = Object.fromEntries(LV.map(l => [l, views[l].heading ? shownTitle(views[l].heading, e) : esc(angleLabels(e.angle)[l])]));
+      const bodies = Object.fromEntries(LV.map(l => {
+        const raw = toHtml(views[l].bodyMd, { ...mdOpts, shift: 1 });
+        const shaped = views[l].textLevel === 'adult' ? storyAdult(raw) : null;
+        return [l, `${views[l].note ? `<p class="level-note">${views[l].note}</p>` : ''}<div class="body level-${views[l].textLevel}${shaped ? ' shaped' : ''}">${shaped || raw}</div>`];
+      }));
+      const src = views.adult.sources;
+      const vid = VIDEO_IDS.get(e.slug);
+      const prev = it.entries[n - 1], next = it.entries[n + 1];
+      const dots = total > 1 ? `<ol class="story-dots" aria-label="${esc(it.name)}の おはなし">${it.entries.map((x, k) => `<li><a href="${U.trivia(x.slug)}" data-slug="${x.slug}"${k === n ? ' aria-current="page"' : ''}><span class="vh">${k + 1}話め</span></a></li>`).join('')}</ol>` : '';
+      const pager = `<nav class="story-pager" aria-label="まえと つぎの おはなし">
+          ${prev ? `<a class="sp-prev" href="${U.trivia(prev.slug)}"><small>${say('← まえ', '← まえの おはなし', '← まえの話')}</small><b>${titleSay(prev, true)}</b></a>`
+            : `<a class="sp-prev" href="${U.item(it.id)}"><small>${say('← もくじ', '← もくじ', '← もくじ')}</small><b>${it.name}</b></a>`}
+          ${next ? `<a class="sp-next" href="${U.trivia(next.slug)}"><small>${say('つぎ →', 'つぎの おはなし →', 'つぎの話 →')}</small><b>${titleSay(next, true)}</b></a>`
+            : nextItem ? `<a class="sp-next" href="${U.item(nextItem.id)}"><small>${say('つぎの もの →', 'つぎの もの →', '次の「もの」へ →')}</small><b>${nextItem.name}</b></a>`
+            : `<a class="sp-next" href="${U.home()}"><small>おしまい →</small><b>${say('さいしょに もどる', 'ホームへ', 'ホームへ')}</b></a>`}
+        </nav>`;
+      const body = `<div class="page story-page cat-${it.cat.id}">
+      ${band(it.cat.id, [homeCrumb(), { href: U.cat(it.cat.id), text: it.cat.name }, { href: U.item(it.id), text: it.name }])}
+      <article class="story wrap" data-slug="${e.slug}" data-item="${it.id}">
+        <div class="story-meta"><a class="story-item" href="${U.item(it.id)}">${it.name}</a>${total > 1 ? `<span class="story-n">${n + 1}／${total}</span>` : ''}${dots}</div>
+        <p class="angle-chip${e.angle === 'きほん' ? ' basic' : ''}">${angleSay(e.angle)}</p>
+        ${lvx(headings, 'h1', 'story-title')}
+        ${vid ? `<a class="story-video" href="https://www.youtube.com/watch?v=${vid}" target="_blank" rel="noopener"><img src="${ytThumb(vid)}" alt="" width="320" height="180" loading="lazy"><span><b><span class="play" aria-hidden="true"></span>${say('どうがで みる', 'どうがで みる', 'このお話を動画で見る')}</b><small>YouTube みのまわり図鑑</small></span></a>` : ''}
+        ${figureHtml(e.slug).replace('<figure class="fig">', '<figure class="fig story-fig">')}
+        ${lvx(bodies, 'div', 'story-text')}
+        ${WIDGET_SLUGS.has(e.slug) ? `<div class="widget-mount" data-slug="${e.slug}"></div>` : ''}
+        ${src ? `<details class="sources"><summary>${say('しらべた ところ', 'しらべた ところ（しゅってん）', '出典')}</summary>${html(src)}</details>` : ''}
+        ${pager}
+      </article>
+    </div>`;
+      const sec = parseEntry(m).sections.find(s => s.heading === '見るとわかること');
+      const d0 = sec ? plain(firstParagraph(sec.text)) : e.title;
+      const loc = page({ file: `t/${e.slug}/index.html`, title: `${displayTitle(views.adult.title, e.angle)}（${it.name}）`, view: 'story', body,
+        ogType: 'article', og: `i/${it.id}`, description: d0, widgets: WIDGET_SLUGS.has(e.slug) });
+      sitemap.push({ loc, lastmod: fileDates ? fileDates.get(`trivia/${e.slug}.md`) : null });
+    });
+  }
+}
+
+// ---------- one item: a cover and a table of contents (each story has its own page) ----------
 function buildItems() {
   allItems.forEach((it, k) => {
     const prev = allItems[k - 1] || null;
@@ -753,24 +911,16 @@ function buildItems() {
       return [l, sec ? introHtml(sec.text, l) : ''];
     }));
     const pages = CORE.bookPages(it, mds, ov, hasFig, itemFig(it));
+    const fig = itemFig(it);
+    const heroFig = fig ? figureHtml(fig) : '';
     const first = it.entries[0];
-    const heroFig = first && hasFig(first.slug) ? figureHtml(first.slug) : '';
-    const hasToc = it.entries.length > 1;
-    const learn = hasToc ? `<nav class="learn" aria-labelledby="learn-h">
-            <h2 class="learn-title" id="learn-h">${say('この ページで わかる こと', 'この ページで わかる こと', 'このページでわかること')}</h2>
-            <ol class="learn-list">${it.entries.map((e, i) => {
-      const meta = parseEntry(mds[i]).meta;
-      const adult = esc(shortTitle(displayTitle(meta.title || e.title, e.angle)));
-      const kid = esc(meta.kidtitle || shortTitle(displayTitle(meta.title || e.title, e.angle)));
-      return `<li><a href="#t-${e.slug}"><span class="learn-angle${e.angle === 'きほん' ? ' basic' : ''}">${angleSay(e.angle)}</span>${lvx({ small: kid, kid, adult }, 'span', 'learn-name')}</a></li>`;
-    }).join('')}</ol>
-          </nav>` : '';
-    const toc = hasToc ? `<nav class="toc" aria-label="この ページの もくじ"><p class="toc-label">${say('この ページの おはなし', 'もくじ', 'もくじ')}</p><ol>${it.entries.map((e, i) => {
-      const meta = parseEntry(mds[i]).meta;
-      const adult = esc(meta.title || e.title);
-      const kid = esc(meta.kidtitle || meta.title || e.title);
-      return `<li><a href="#t-${e.slug}" data-toc="${e.slug}"><span class="toc-n" aria-hidden="true">${i + 1}</span><span class="toc-angle">${angleSay(e.angle)}</span>${lvx({ small: kid, kid, adult: esc(displayTitle(meta.title || e.title, e.angle)) }, 'span', 'toc-name')}</a></li>`;
-    }).join('')}</ol></nav>` : '';
+    const chapters = `<ol class="chapters">${it.entries.map((e, i) => `<li><a class="chapter-card" href="${U.trivia(e.slug)}" data-slug="${e.slug}">
+          <span class="ch-pic">${coverHtml(entryCover(e), it.cat.id)}</span>
+          <span class="ch-body">
+            <span class="ch-meta">${it.entries.length > 1 ? `<span class="ch-n">${i + 1}／${it.entries.length}</span>` : ''}<span class="angle-chip">${angleSay(e.angle)}</span>${videoBadge(VIDEO_IDS.has(e.slug))}<span class="ch-read" hidden>${say('よんだ', 'よんだ', '読んだ')}</span></span>
+            <span class="ch-title">${titleSay(e, true)}</span>
+            <span class="ch-answer">${answerSay(e)}</span>
+          </span></a></li>`).join('')}</ol>`;
     const pn = prev || next ? `<nav class="pn" aria-label="まえと つぎの もの">
               ${prev ? `<a class="pn-prev" href="${U.item(prev.id)}"><span>← まえ</span>${prev.name}</a>` : ''}
               ${next ? `<a class="pn-next" href="${U.item(next.id)}"><span>つぎ →</span>${next.name}</a>` : ''}
@@ -778,73 +928,27 @@ function buildItems() {
     const body = `<div class="page item-page cat-${it.cat.id}">
       ${band(it.cat.id, [homeCrumb(), { href: U.cat(it.cat.id), text: it.cat.name }, { text: it.name }]).replace('<nav class="band', pages.length ? '<nav data-lv="kid adult" class="band' : '<nav class="band')}
       <div class="wrap"${pages.length ? ' data-lv="kid adult"' : ''}>
-        <header class="item-hero${heroFig ? ' has-fig' : ''}">
-          <div class="item-intro">
-            <p class="item-kicker"><a href="${U.cat(it.cat.id)}">${it.cat.name}</a><span>${countSay(it)}</span></p>
+        <header class="cover-hero${heroFig ? ' has-fig' : ''}">
+          <div class="cover-text">
+            <p class="item-kicker"><a href="${U.cat(it.cat.id)}">${it.cat.name}</a></p>
             <h1 class="item-title">${it.name}</h1>
             ${lvx(Object.fromEntries(LV.map(l => [l, lead[l] ? `<div class="item-lead level-${l}">${lead[l]}</div>` : ''])), 'div')}
-            ${say('<span class="read-aloud">おとなの ひとが よんで あげてね。</span>', '<span class="hint">うえの「読む人」を かえると、せつめいが かわるよ。</span>', '<span class="hint">上の「読む人」を切りかえると、説明が子ども向けに変わります。</span>')}
+            <p class="cover-stats"><span><b>${it.entries.length}</b>${say('わ', 'わ', '話')}</span><span class="cover-read" hidden><b>0</b>${say('わ よんだ', 'わ よんだ', '話 読んだ')}</span></p>
+            ${first ? `<a class="btn btn-go" href="${U.trivia(first.slug)}" data-first="${U.trivia(first.slug)}"><span class="go-start">${say('はじめから よむ', 'はじめから よむ', '1話めから読む')}</span><span class="go-cont" hidden>${say('つづきから よむ', 'つづきから よむ', 'つづきから読む')}</span> →</a>` : ''}
           </div>
-          ${heroFig ? `<div class="hero-fig">${heroFig}</div>` : ''}
+          ${heroFig ? `<div class="cover-fig">${heroFig}</div>` : ''}
         </header>
-        ${learn}
-        <div class="item-layout${hasToc ? ' has-toc' : ''}">
-          ${toc}
-          <div class="item-main">
-            ${it.entries.map((e, i) => entryArticle(e, i, it.entries.length, i === 0 && !!heroFig)).join('')}
-            ${pn}
-          </div>
-        </div>
+        <h2 class="chapters-title">${say('おはなし', 'おはなし', 'このページの話')}</h2>
+        ${chapters}
+        ${pn}
       </div>
       ${pages.length ? bookHtml(it, pages, next) : ''}
     </div>`;
     const ovSec = ov && parseEntry(ov).sections.find(s => s.heading === 'ひとことで');
     const desc = ovSec ? plain(firstParagraph(ovSec.text)) : `${it.name}について：${it.entries.map(e => e.title).slice(0, 3).join('／')}`;
-    const loc = page({ file: `i/${it.id}/index.html`, title: it.name, view: 'item', body, ogType: 'article', og: `i/${it.id}`,
-      description: desc, widgets: it.entries.some(e => WIDGET_SLUGS.has(e.slug)) });
+    const loc = page({ file: `i/${it.id}/index.html`, title: it.name, view: 'item', body, ogType: 'article', og: `i/${it.id}`, description: desc });
     sitemap.push({ loc, lastmod: itemDate(it) });
   });
-}
-
-// ---------- one address per trivia: a short page with its own title/OGP that forwards to its place on the item page ----------
-function buildTriviaRedirects() {
-  for (const e of allEntries) {
-    const { meta, sections } = parseEntry(md.get(e.slug));
-    const to = U.trivia(e.slug);
-    const sec = sections.find(s => s.heading === '見るとわかること');
-    const d0 = sec ? plain(firstParagraph(sec.text)) : e.title;
-    const desc = d0.length > 120 ? `${d0.slice(0, 119)}…` : d0;
-    const title = `${meta.title || e.title}（${e.item.name}）`;
-    const fullTitle = `${title}｜みのまわり図鑑`;
-    const out = `<!doctype html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(fullTitle)}</title>
-<meta name="description" content="${esc(desc)}">
-<meta name="robots" content="noindex, follow">
-<link rel="canonical" href="${esc(abs(U.item(e.item.id)))}">
-<meta property="og:type" content="article">
-<meta property="og:site_name" content="みのまわり図鑑">
-<meta property="og:title" content="${esc(fullTitle)}">
-<meta property="og:description" content="${esc(desc)}">
-<meta property="og:url" content="${esc(abs(`${B}t/${e.slug}/`))}">
-<meta property="og:locale" content="ja_JP">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="${esc(fullTitle)}">
-<meta name="twitter:description" content="${esc(desc)}">
-<!--og-image:i/${e.item.id}-->
-<meta http-equiv="refresh" content="0; url=${esc(to)}">
-<script>location.replace(${JSON.stringify(to)});</script>
-</head>
-<body>
-<p><a href="${esc(to)}">${esc(title)}</a></p>
-</body>
-</html>
-`;
-    write(`t/${e.slug}/index.html`, out);
-  }
 }
 
 // ---------- about (この サイトに ついて) ----------
@@ -856,7 +960,7 @@ function buildAbout() {
   const modes = (rows) => `<dl class="about-modes">${rows.map(([n, a, d]) => `<div><dt><b>${n}</b><small>${a}</small></dt><dd>${d}</dd></div>`).join('')}</dl>`;
   const adult = `
       ${sec('どんな図鑑か', `<p>見てるけど、知らない。さわってるけど、知らない。身の回りのものの「なにでできてる？」「どうやってつくる？」「どんなしくみ？」「なぜこのかたち？」を集めた図鑑です。いま ${allItems.length}種のもの・${allEntries.length}話があります。</p>
-        <p>ひとつの「もの」について、そもそも何か（きほん）から始めて、仕組み・素材・作り方・歴史・ことば・形・しるしといった切り口で話を積み上げます。読んだあとに実物のどこを見ると面白いかを、どの話も最後に「みてみよう」として書いています。</p>`)}
+        <p>ひとつの「もの」について、そもそも何か（きほん）から始めて、しくみ・なにでできてる・つくりかた・れきし・なまえ・かたち・しるしといった切り口で話を積み上げます。1つの話は1つのページで、答えを先に、くわしい説明はそのあとに見出しごとに開いて読めます。読んだあとに実物のどこを見ると面白いかを、どの話も最後に「みてみよう」として書いています。</p>`)}
       ${sec('読む人に合わせた3つの読み方', `<p>画面の上の「読む人」で切りかえます。選んだ読み方は、このブラウザに記憶されます。</p>
         ${modes([['ちいさい子', '3〜5さい', '大人が読み聞かせる前提の、ひらがなとカタカナの短い文。絵本のように、1つの画面に1つの文と1枚の絵が出ます。'],
           ['こども', '6〜9さい', '6歳が自分で読める前提の、ひらがな中心で区切りにスペースを入れた文。「なぜ」を1つは入れています。'],
@@ -980,7 +1084,7 @@ buildCategories();
 buildAngles();
 buildSearch();
 buildItems();
-buildTriviaRedirects();
+buildStories();
 buildAbout();
 buildMeta();
 buildOgTemplates();

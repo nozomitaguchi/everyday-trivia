@@ -26,8 +26,6 @@
     root.dataset.level = lv.id;
     if (seg) seg.style.setProperty('--i', i);
     segButtons.forEach((b, k) => { b.setAttribute('aria-checked', String(k === i)); b.tabIndex = k === i ? 0 : -1; });
-    // sources are open for adults and folded for children
-    document.querySelectorAll('details.sources').forEach(d => { d.open = lv.id === 'adult'; });
     renderWidgets();
     fitSoon();
   }
@@ -83,7 +81,7 @@
   const itemName = (d, id) => (d.items.find(i => i.id === id) || { name: id }).name;
   const entryTitle = e => CORE.displayTitle(level().id === 'adult' ? e.title : e.kid, e.angle);
   const itemUrl = id => `${B}i/${id}/`;
-  const entryUrl = e => `${B}i/${e.item}/#t-${e.slug}`;
+  const entryUrl = e => `${B}t/${e.slug}/`;
 
   const searchForm = document.getElementById('search');
   const searchInput = document.getElementById('q');
@@ -263,7 +261,7 @@
   // ---------- shelves: buttons for pointer users (the rows also scroll by touch, trackpad and keyboard) ----------
   function initShelves() {
     document.querySelectorAll('.shelf-wrap').forEach(w => {
-      const row = w.querySelector('.shelf');
+      const row = w.querySelector('.shelf, .reel');
       const prev = w.querySelector('.shelf-btn.prev');
       const next = w.querySelector('.shelf-btn.next');
       if (!row || !prev || !next) return;
@@ -286,8 +284,58 @@
     });
   }
 
+  // ---------- first visit: ask who reads; the small button in the header asks again ----------
+  function initReader() {
+    const dlg = document.getElementById('reader-dlg');
+    if (!dlg || typeof dlg.showModal !== 'function') return;
+    dlg.querySelectorAll('[data-pick]').forEach(b => b.addEventListener('click', () => {
+      setLevel(Number(b.dataset.pick), { instant: true });
+      store.set('aha-asked', '1');
+      dlg.close();
+    }));
+    dlg.addEventListener('close', () => store.set('aha-asked', '1'));
+    document.querySelectorAll('.who-btn').forEach(b => b.addEventListener('click', () => dlg.showModal()));
+    if (!store.get('aha-age') && !store.get('aha-asked')) dlg.showModal();
+  }
+
+  // ---------- stories read (this browser only) ----------
+  function initRead() {
+    let read = [];
+    try { read = JSON.parse(store.get('aha-read') || '[]'); } catch (e) { read = []; }
+    if (!Array.isArray(read)) read = [];
+    const story = document.querySelector('.story[data-slug]');
+    if (story && !read.includes(story.dataset.slug)) { read.push(story.dataset.slug); store.set('aha-read', JSON.stringify(read.slice(-3000))); }
+    const has = new Set(read);
+    document.querySelectorAll('.story-dots a[data-slug]').forEach(a => a.classList.toggle('read', has.has(a.dataset.slug)));
+    const cards = [...document.querySelectorAll('.chapter-card[data-slug]')];
+    if (!cards.length) return;
+    let n = 0;
+    cards.forEach(c => { const r = has.has(c.dataset.slug); if (r) n++; const m = c.querySelector('.ch-read'); if (m) m.hidden = !r; c.classList.toggle('is-read', r); });
+    const stat = document.querySelector('.cover-read');
+    if (stat && n) { stat.hidden = false; stat.querySelector('b').textContent = n; }
+    const go = document.querySelector('.btn-go');
+    const unread = cards.find(c => !has.has(c.dataset.slug));
+    if (go && n && unread) { go.href = unread.getAttribute('href'); go.querySelector('.go-start').hidden = true; go.querySelector('.go-cont').hidden = false; }
+  }
+
+  // ---------- a story: open or close every part at once ----------
+  function initParts() {
+    document.querySelectorAll('.story-text').forEach(t => {
+      const btn = t.querySelector('.open-all');
+      if (!btn) return;
+      const parts = [...t.querySelectorAll('details.pt')];
+      const label = () => { btn.textContent = parts.every(d => d.open) ? 'すべて閉じる' : 'すべて開く'; };
+      btn.hidden = false;
+      btn.addEventListener('click', () => { const open = !parts.every(d => d.open); parts.forEach(d => { d.open = open; }); label(); fitSoon(); });
+      parts.forEach(d => d.addEventListener('toggle', () => { label(); fitSoon(); }));
+    });
+  }
+
   pickToday();
   applyLevel();
+  initReader();
+  initRead();
+  initParts();
   initShelves();
   fitSoon();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { document.querySelectorAll('svg[data-fit]').forEach(s => { delete s.dataset.fit; }); fitSoon(); });

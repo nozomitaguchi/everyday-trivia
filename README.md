@@ -29,8 +29,8 @@
 | 大きな分類 | `/everyday-trivia/c/<分類の名前>/`（例 `c/home/`） |
 | 切り口一覧 | `/everyday-trivia/a/` |
 | 切り口 | `/everyday-trivia/a/<切り口の名前>/`：きほん=`basics` なにでできてる=`materials` つくりかた=`making` しくみ=`how` かたち=`shape` しるし=`marks` ひみつ=`secrets` れきし=`history` ことば=`words` |
-| もの | `/everyday-trivia/i/<ものの名前>/`（例 `i/pencil/`） |
-| 1つのトリビア | `/everyday-trivia/i/<ものの名前>/#t-<ファイル名>`。`/everyday-trivia/t/<ファイル名>/` はそこへ転送する（共有用のタイトルつき） |
+| もの | `/everyday-trivia/i/<ものの名前>/`（例 `i/pencil/`）。表紙と、話のもくじ |
+| 1つのトリビア | `/everyday-trivia/t/<ファイル名>/`（1話1ページ。答えを先に出し、大人向けの小見出しは開いて読む形）。前の `/everyday-trivia/i/<ものの名前>/#t-<ファイル名>` は開くとここへ移る |
 | さがす | `/everyday-trivia/s/?q=<ことば>` |
 
 - 前のアドレス（`#/i/pencil`、`#/t/…`、`#/<ファイル名>` など）は、開くと新しいアドレスへ移る

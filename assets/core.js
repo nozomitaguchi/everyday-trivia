@@ -13,17 +13,18 @@
   const KID_HEADINGS = LEVELS.filter(l => l.heading).map(l => l.heading);
   const levelOfAge = a => LEVELS.find(l => a <= l.max);
 
-  // angle keys used in README, how each reader level sees them, and the ASCII id used in URLs
+  // angle keys used in README, how each reader level sees them, and the ASCII id used in URLs.
+  // The adult label is the README word itself (one vocabulary for every reader); old: the label used before 2026-12
   const ANGLES = {
     'きほん': { small: 'これは なあに？', kid: 'どんな もの？', adult: 'そもそも', id: 'basics' },
-    'なにでできてる': { small: 'なにで できてる？', kid: 'なにで できてる？', adult: '素材', id: 'materials' },
-    'つくりかた': { small: 'どうやって つくる？', kid: 'どうやって つくる？', adult: '作り方', id: 'making' },
-    'しくみ': { small: 'どうなってるの？', kid: 'どんな しくみ？', adult: '仕組み', id: 'how' },
-    'かたち': { small: 'どうして この かたち？', kid: 'なぜ この かたち？', adult: '形のわけ', id: 'shape' },
-    'しるし': { small: 'これは なんの しるし？', kid: 'この しるしは なに？', adult: '記号の意味', id: 'marks' },
-    'ひみつ': { small: 'ひみつ', kid: 'ひみつ', adult: '小ネタ', id: 'secrets' },
-    'れきし': { small: 'むかしは どうだった？', kid: 'だれが かんがえたの？', adult: '歴史', id: 'history' },
-    'ことば': { small: 'なんで この なまえ？', kid: 'なまえの ひみつ', adult: '名前の由来', id: 'words' },
+    'なにでできてる': { small: 'なにで できてる？', kid: 'なにで できてる？', adult: 'なにでできてる', old: '素材', id: 'materials' },
+    'つくりかた': { small: 'どうやって つくる？', kid: 'どうやって つくる？', adult: 'つくりかた', old: '作り方', id: 'making' },
+    'しくみ': { small: 'どうなってるの？', kid: 'どんな しくみ？', adult: 'しくみ', old: '仕組み', id: 'how' },
+    'かたち': { small: 'どうして この かたち？', kid: 'なぜ この かたち？', adult: 'かたち', old: '形のわけ', id: 'shape' },
+    'しるし': { small: 'これは なんの しるし？', kid: 'この しるしは なに？', adult: 'しるし', old: '記号の意味', id: 'marks' },
+    'ひみつ': { small: 'ひみつ', kid: 'ひみつ', adult: 'こぼれ話', old: '小ネタ', id: 'secrets' },
+    'れきし': { small: 'むかしは どうだった？', kid: 'だれが かんがえたの？', adult: 'れきし', old: '歴史', id: 'history' },
+    'ことば': { small: 'なんで この なまえ？', kid: 'なまえの ひみつ', adult: 'なまえ', old: '名前の由来', id: 'words' },
   };
   const angleLabels = a => ANGLES[a] || { small: a, kid: a, adult: a };
   const angleLabel = (a, lv) => angleLabels(a)[lv];
@@ -329,7 +330,7 @@
     const m = t.match(/^(.*\S)\s*[（(]([^（）()]+)[）)]\s*$/);
     if (!m) return t;
     const L = angleLabels(angle);
-    const names = [angle, L.small, L.kid, L.adult].filter(Boolean);
+    const names = [angle, L.small, L.kid, L.adult, L.old].filter(Boolean);
     const x = m[2].trim();
     return names.some(n => x === n || x.endsWith(`の${n}`)) ? m[1] : t;
   }
