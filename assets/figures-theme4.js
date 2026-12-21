@@ -421,4 +421,59 @@
       ${kid(80, 76, 0.8)}${[220, 260, 290].map((x, i) => drop(x, 40 + i * 20, 1)).join('')}${smells([[200, 90], [190, 70]], 3)}
       ${cap('まどの そばで クンクン')}`,
   };
+  // ---------- つめたい コップの みず（cgd-） ----------
+  const cup = (x, y, s = 1, o = {}) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-30 -50L-24 40H24L30 -50Z" style="fill:${C.waterL};opacity:.55;stroke:${C.gray};stroke-width:2"/>
+    ${o.juice ? `<path d="M-28 -30L-24 40H24L28 -30Z" style="fill:${o.juice};opacity:.85"/>` : ''}
+    ${o.ice ? '<rect x="-14" y="-26" width="14" height="14" rx="3" style="fill:#fff;opacity:.8"/><rect x="2" y="-18" width="14" height="14" rx="3" style="fill:#fff;opacity:.8"/>' : ''}
+    ${o.wet ? [[-30, -20], [-27, 0], [-26, 22], [28, -30], [27, -6], [25, 18], [-29, -40], [29, 30]].slice(0, o.wet).map(([a, b]) => `<ellipse cx="${a}" cy="${b}" rx="3" ry="4.5" style="fill:${C.water}"/>`).join('') : ''}</g>`;
+  const vapor = pts => pts.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3" style="fill:none;stroke:${C.water};stroke-width:1.5"/>`).join('');
+
+  F['steam-cold-glass'] = {
+    alt: 'つめたい ジュースの コップの そとがわに、みずてきが びっしょり つく',
+    svg: `${cup(160, 100, 1.3, { juice: C.orange, ice: true, wet: 8 })}<rect x="80" y="154" width="160" height="8" rx="3" style="fill:${C.brown}"/>
+      ${cap('そとの みずは どこから？')}`,
+  };
+  F['cgd-notleak'] = {
+    alt: 'そとの みずは、なかから しみだしたのでは なく、まわりの くうきの なかの すいじょうきが みずに もどった もの',
+    svg: `${cup(100, 100, 1.1, { juice: C.orange, wet: 6 })}${A('M70 100H40')}${T(60, 40, 'しみだす？', 'tx-s')}${ng(46, 60, 10)}
+      ${vapor([[200, 60], [230, 90], [260, 70], [210, 120], [250, 130]])}${A('M200 100L140 100')}${T(240, 40, 'くうきの すいじょうき', 'tx-s')}
+      ${cap('くうきの みずが もどった')}`,
+  };
+  F['cgd-table'] = {
+    alt: 'くうき 1りっぽうメートルが ふくめる すいじょうきは、0どで 4.84グラム、10どで 9.40、20どで 17.2、30どで 30.4グラム',
+    svg: `${[['0ど', 4.84], ['10ど', 9.4], ['20ど', 17.2], ['30ど', 30.4]].map(([t, v], i) => `${bar(90, 34 + i * 34, v * 6, 24, C.water, t, v + 'g')}`).join('')}
+      ${cap('あたたかい くうきほど たくさん もてる')}`,
+  };
+  F['cgd-cool'] = {
+    alt: 'つめたい コップの そばで ひやされた くうきは、すいじょうきを もちきれず、あまった ぶんが みずの つぶに なる',
+    svg: `${cup(110, 100, 1.1, { juice: C.orange, ice: true, wet: 6 })}
+      ${vapor([[210, 60], [250, 80], [230, 120], [270, 110]])}${A('M200 100L150 100')}${T(250, 40, 'あたたかい くうき', 'tx-s')}
+      ${T(110, 170, 'ひえて みずに', 'tx-s')}
+      ${cap('ひえると もちきれない')}`,
+  };
+  F['cgd-dewpoint'] = {
+    alt: 'くうきを ひやして いくと、ある おんどで すいじょうきを もちきれなく なる。その おんどを ろてんと いう',
+    svg: `<rect x="60" y="30" width="16" height="130" rx="8" style="fill:#fff;stroke:${C.gray};stroke-width:2"/><circle cx="68" cy="160" r="14" style="fill:${C.red}"/><rect x="64" y="96" width="8" height="64" style="fill:${C.red}"/>
+      ${L('M80 96H130', 's-red')}${T(180, 100, 'ろてん', 'tx-b')}
+      ${vapor([[220, 50], [250, 60]])}${A('M236 70V100')}${drop(236, 124, 1.4)}
+      ${cap('ここまで ひえると みずに なる')}`,
+  };
+  F['cgd-humid'] = {
+    alt: 'くうきが しめって いるほど、すこし ひえる だけで みずてきが つく。むしあつい ひは すぐ びっしょり',
+    svg: `${cup(90, 100, 0.9, { juice: C.orange, wet: 2 })}${T(90, 160, 'かわいた ひ', 'tx-s')}${vapor([[50, 50], [130, 60]])}
+      ${cup(230, 100, 0.9, { juice: C.orange, wet: 8 })}${T(230, 160, 'むしあつい ひ', 'tx-s')}${vapor([[180, 40], [200, 60], [270, 50], [290, 70], [180, 110], [280, 120]])}
+      ${cap('むしあつい ひほど たくさん')}`,
+  };
+  F['cgd-glasses'] = {
+    alt: 'れいぼうの へやから むしあつい そとへ でると、めがねが くもる。おなじ しくみ',
+    svg: `${face(160, 96, 2.6)}<g style="fill:#eef1f2;opacity:.9;stroke:#333;stroke-width:2.5"><rect x="118" y="80" width="36" height="26" rx="8"/><rect x="166" y="80" width="36" height="26" rx="8"/></g><path d="M154 92h12" style="stroke:#333;stroke-width:2.5"/>
+      ${T(250, 50, 'もわっ', 'tx-b')}
+      ${cap('めがねが くもるのも おなじ')}`,
+  };
+  F['cgd-look'] = {
+    alt: 'いろつきの ジュースの コップと からっぽの コップを ならべ、そとの みずを しろい ティッシュで ふいて いろを みる',
+    svg: `${cup(90, 96, 1, { juice: C.purple, ice: true, wet: 6 })}${cup(190, 96, 1, { wet: 4 })}
+      <rect x="240" y="110" width="60" height="44" rx="4" style="fill:#fff;stroke:${C.gray};stroke-width:1.5"/>${T(270, 100, 'いろは？', 'tx-s')}
+      ${cap('そとの みずの いろを くらべよう')}`,
+  };
 })();
