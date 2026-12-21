@@ -220,4 +220,65 @@
       <rect x="220" y="150" width="70" height="20" rx="4" style="fill:${C.gray}"/>
       ${cap('とおくから ながめよう')}`,
   };
+  // ---------- ミミズと あめ（ewr-） ----------
+  const WORM = '#c98a86';
+  const worm = (x, y, s = 1, o = {}) => `<g transform="translate(${x} ${y}) scale(${o.flip ? -s : s} ${s})"><path d="M-40 0q10 -12 20 0t20 0t20 0t20 0" style="fill:none;stroke:${WORM};stroke-width:9;stroke-linecap:round"/><path d="M-6 -4v8M0 -4v8" style="stroke:#a5615c;stroke-width:2"/></g>`;
+  const soil = (y = 120) => `<rect x="0" y="${y}" width="320" height="${172 - y}" style="fill:#a07850"/>${[30, 90, 150, 210, 270].map((x, i) => dot(x, y + 14 + (i % 2) * 12, 3, '#7a5c3e')).join('')}`;
+  const rain = (xs, y0 = 20) => xs.map((x, i) => drop(x, y0 + (i % 3) * 16, 0.9)).join('');
+  const roadY = 130;
+  const road = `<rect x="0" y="${roadY}" width="320" height="42" style="fill:#b9bfc2"/>`;
+
+  F['earthworm-rain'] = {
+    alt: 'あめあがりの みちに、ミミズが でて きて いる',
+    svg: `${road}${rain([40, 90, 140, 200, 260, 300])}${worm(110, 146, 1)}${worm(220, 156, 0.9, { flip: true })}
+      ${cap('どうして みちに でて くるの？')}`,
+  };
+  F['ewr-skin'] = {
+    alt: 'ミミズには はいが なく、しめった からだの かわから さんそを とりこむ',
+    svg: `${worm(160, 100, 2.4)}${[100, 150, 200].map(x => A(`M${x} 50V82`)).join('')}${T(160, 40, 'さんそ', 'tx')}
+      ${cap('からだの かわで いきを する')}`,
+  };
+  F['ewr-water'] = {
+    alt: 'ミミズを みずに いれた ままでも なんにちも いきて いた。みずびたしの つちで 31〜50しゅうかん いきた しゅるいも ある',
+    svg: `<rect x="70" y="50" width="180" height="110" rx="8" style="fill:${C.waterL};stroke:${C.water};stroke-width:3"/>${worm(160, 110, 1.2)}
+      ${T(160, 40, 'みずの なかでも なんにちも', 'tx-s')}
+      ${cap('おぼれるから では ない')}`,
+  };
+  F['ewr-move'] = {
+    alt: 'つちの なかを ほるより、ぬれた じめんの うえを はう ほうが はやく とおくへ いける',
+    svg: `${soil(110)}${worm(60, 140, 0.7)}${A('M90 140H110')}${T(70, 100, 'ゆっくり', 'tx-s')}
+      ${rain([140, 200, 260], 20)}${worm(170, 100, 0.8)}${A('M210 100H290')}${T(240, 86, 'すいすい', 'tx-s')}
+      ${cap('ぬれた じめんは はやい')}`,
+  };
+  F['ewr-mole'] = {
+    alt: 'あまつぶの ゆれを、ミミズを たべる モグラの ゆれと まちがえる？ じっけんでは たしかめられて いない',
+    svg: `${soil(90)}${rain([60, 110, 160], 20)}<g transform="translate(240 146)"><ellipse rx="34" ry="18" style="fill:#4a4a52"/><path d="M30 -2l14 4l-14 4z" style="fill:${C.pink}"/></g>
+      ${worm(130, 122, 0.8)}${T(240, 124, 'モグラ？', 'tx-s')}${T(110, 76, '？', 'tx-b')}
+      ${cap('あめを モグラと まちがえる？')}`,
+  };
+  F['ewr-grunt'] = {
+    alt: 'くいを うって こすり、じめんを ゆらすと ミミズが でて くる。モグラの ゆれでは でて きたが、つよい あめでは ほとんど でなかった',
+    svg: `${soil(110)}<rect x="66" y="60" width="12" height="80" style="fill:${C.brown}"/><rect x="30" y="64" width="90" height="8" rx="3" style="fill:${C.gray}" transform="rotate(-12 75 68)"/>
+      ${worm(150, 104, 0.6)}${worm(110, 104, 0.6, { flip: true })}
+      <g transform="translate(240 0)">${rain([-20, 10, 40], 30)}${ng(10, 140, 14)}</g>
+      ${T(90, 40, 'ゆらす', 'tx-s')}${T(250, 96, 'つよい あめ', 'tx-s')}
+      ${cap('モグラの ゆれでは でて くる')}`,
+  };
+  F['ewr-oxygen'] = {
+    alt: 'よるに さんそを たくさん つかう しゅるいの ミミズほど、あめの ひに でて きた',
+    svg: `${soil(120)}${worm(90, 100, 1)}${T(90, 40, 'さんそ たくさん', 'tx-s')}${T(90, 60, '→ でて くる', 'tx-s')}
+      ${worm(230, 146, 1)}${T(230, 92, 'さんそ すこし', 'tx-s')}${T(230, 112, '→ でて こない', 'tx-s')}
+      ${cap('さんそを たくさん つかう ほうが でる')}`,
+  };
+  F['ewr-after'] = {
+    alt: 'でて きた ミミズは、とりに たべられたり みちで うごけなく なったり するが、おおくは また つちに もどる',
+    svg: `${road}<rect x="220" y="${roadY}" width="100" height="42" style="fill:#a07850"/>${worm(130, 150, 0.9)}${A('M180 150H230')}
+      <g transform="translate(70 100)"><ellipse rx="20" ry="13" style="fill:#8a7a6a"/><circle cx="18" cy="-10" r="9" style="fill:#8a7a6a"/><path d="M26 -10l10 3l-10 3z" style="fill:${C.orange}"/></g>
+      ${cap('おおくは つちに もどる')}`,
+  };
+  F['ewr-look'] = {
+    alt: 'あめあがりの あさ、みちの ミミズが どっちへ むかって いるか みる。さわったら てを あらう',
+    svg: `${road}${kid(60, 50, 1.1)}${worm(170, 150, 0.9)}${A('M210 150H250')}${T(250, 120, 'どっちへ？', 'tx')}
+      ${cap('どっちへ むかって いるかな')}`,
+  };
 })();
