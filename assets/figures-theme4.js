@@ -150,4 +150,74 @@
       ${T(205, 80, 'クマ', 'tx')}${T(205, 104, 'ふゆは どこに いる？', 'tx-s')}<path d="M205 140V176" style="stroke:${C.brown};stroke-width:6"/>
       ${cap('あんないの いたで たしかめる')}`,
   };
+  // ---------- カラスと かお（crf-） ----------
+  const crow = (x, y, s = 1, o = {}) => `<g transform="translate(${x} ${y}) scale(${o.flip ? -s : s} ${s})">
+    <ellipse cx="0" cy="0" rx="26" ry="16" style="fill:#2b2b33"/><circle cx="22" cy="-14" r="12" style="fill:#2b2b33"/>
+    <path d="M32 -16l16 4l-16 4z" style="fill:#3a3a42"/><circle cx="25" cy="-17" r="2.4" style="fill:#fff"/>
+    <path d="M-24 -2l-20 8l20 4z" style="fill:#2b2b33"/><path d="M-4 14v14M6 14v14" style="stroke:#3a3a42;stroke-width:3"/>
+    ${o.open ? '<path d="M32 -12l14 8l-14 -2z" style="fill:#c9634e"/>' : ''}</g>`;
+  // げんしじんの おめん（こわい）と べつの おめん
+  const mask = (x, y, s = 1, o = {}) => `<g transform="translate(${x} ${y}) scale(${s}) rotate(${o.rot || 0})">
+    <ellipse rx="22" ry="27" style="fill:${o.kind === 'calm' ? '#e8d6c2' : '#c79a6b'};stroke:#5b4636;stroke-width:2"/>
+    ${o.kind === 'calm' ? '<circle cx="-8" cy="-4" r="3" style="fill:#333"/><circle cx="8" cy="-4" r="3" style="fill:#333"/><path d="M-7 12h14" style="stroke:#333;stroke-width:2"/>'
+      : '<path d="M-14 -12l10 4M14 -12l-10 4" style="stroke:#333;stroke-width:3"/><circle cx="-8" cy="-2" r="3" style="fill:#333"/><circle cx="8" cy="-2" r="3" style="fill:#333"/><path d="M-10 14q10 -8 20 0" style="stroke:#333;stroke-width:2.5;fill:none"/><path d="M-22 -14q22 -26 44 0" style="fill:#5b4636"/>'}</g>`;
+  const masked = (x, y, s = 1, o = {}) => `${adult(x, y, s, { mouth: 'flat' })}${mask(x, y + 2 * s, s * 0.9, o)}`;
+  const angry = (x, y) => T(x, y, 'ガアガア', 'tx-b');
+
+  F['bird-crow-faces'] = {
+    alt: 'カラスが ひとの かおを じっと みて いる。ひとの かおを おぼえて いるの？',
+    svg: `${crow(90, 110, 1.6)}${face(240, 90, 2.4)}${A('M150 84Q190 70 206 84')}
+      ${cap('カラスは かおを おぼえて いる？')}`,
+  };
+  F['crf-trap'] = {
+    alt: 'こわい おめんを かぶった ひとが、カラスを つかまえて あしに めじるしの わを つけた',
+    svg: `${masked(100, 50, 1.2)}${crow(220, 120, 1.3)}<rect x="206" y="138" width="10" height="5" rx="2" style="fill:${C.yellow}"/>
+      ${T(250, 60, '7わ', 'tx-b')}
+      ${cap('おめんを かぶって つかまえた')}`,
+  };
+  F['crf-scold'] = {
+    alt: 'こわい おめんの ひとには カラスが ガアガア おこり、べつの おめんの ひとには ほとんど おこらない',
+    svg: `${masked(80, 60, 1)}${crow(150, 40, 0.8, { open: true, flip: true })}${angry(150, 20 + 0)}
+      ${masked(240, 60, 1, { kind: 'calm' })}${T(240, 30, '…', 'tx-b')}
+      ${cap('こわい おめんの ひとだけ おこる')}`,
+  };
+  F['crf-upside'] = {
+    alt: 'おめんを ぼうしで かくしても、さかさまに かぶっても、カラスは みぬいて おこった',
+    svg: `${adult(100, 60, 1, { mouth: 'flat' })}${mask(100, 62, 0.9, { rot: 180 })}${crow(220, 70, 1.2, { open: true, flip: true })}${T(220, 30, 'ガアガア', 'tx')}
+      ${T(160, 130, 'さかさま', 'tx-s')}
+      ${cap('さかさに しても みぬく')}`,
+  };
+  F['crf-learn'] = {
+    alt: 'おやが おめんに おこるのを みた ひなも、おなじ おめんに おこるように なった',
+    svg: `${crow(80, 90, 1.2, { open: true })}${crow(130, 120, 0.7)}${A('M150 110Q180 90 200 100')}
+      ${crow(250, 110, 0.9, { open: true })}${mask(290, 60, 0.8)}
+      ${T(80, 50, 'おや', 'tx-s')}${T(130, 160, 'ひな', 'tx-s')}${T(250, 160, 'おおきく なって', 'tx-s')}
+      ${cap('おやを みて おぼえる')}`,
+  };
+  F['crf-years'] = {
+    alt: 'おめんへの さわぎは 2006ねんに はじまり、2013ねんごろに いちばん おおく、2023ねんには いなく なった',
+    svg: `<path d="M40 150Q120 140 160 60Q200 40 240 110Q260 150 290 150" style="fill:none;stroke:${C.red};stroke-width:4"/>
+      ${L('M30 150H300')}${T(40, 170, '2006', 'tx-s')}${T(160, 170, '2013', 'tx-s')}${T(290, 170, '2023', 'tx-s')}
+      ${T(160, 48, 'いちばん おおい', 'tx-s')}
+      ${cap('やく 17ねん つづいた')}`,
+  };
+  F['crf-brain'] = {
+    alt: 'こわい おめんを みた カラスの のうでは、「こわい」を おぼえる ばしょに にた ところが はたらいた',
+    svg: `${mask(70, 90, 1.4)}${A('M110 90H150')}
+      <ellipse cx="230" cy="96" rx="64" ry="46" style="fill:${C.pink}"/><circle cx="246" cy="110" r="14" style="fill:${C.red}"/>
+      ${T(230, 70, 'カラスの のう', 'tx-s')}${T(220, 160, '「こわい」の ばしょ', 'tx-s')}
+      ${cap('のうで「こわい」が はたらく')}`,
+  };
+  F['crf-friend'] = {
+    alt: 'えさを くれた やさしい おめんの ひとは、だいじな なかまの ように みて いたらしい',
+    svg: `${masked(100, 50, 1.1, { kind: 'calm' })}<circle cx="150" cy="120" r="8" style="fill:${C.orange}"/>${crow(230, 120, 1.2)}
+      <path d="M232 70c-6 -8 -18 -2 -12 6l12 10l12 -10c6 -8 -6 -14 -12 -6z" style="fill:${C.pink}"/>
+      ${cap('えさを くれた ひとは なかま')}`,
+  };
+  F['crf-look'] = {
+    alt: 'カラスを とおくから ながめる。えさを あげたり、ちかづいたり しない',
+    svg: `${kid(70, 70, 1.1)}${L('M110 100H200', 'thin')}${T(155, 90, 'とおくから', 'tx-s')}${crow(250, 130, 1.1)}
+      <rect x="220" y="150" width="70" height="20" rx="4" style="fill:${C.gray}"/>
+      ${cap('とおくから ながめよう')}`,
+  };
 })();
