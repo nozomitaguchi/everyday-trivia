@@ -81,4 +81,73 @@
       ${T(197, 80, '1', 'tx-b')}${T(247, 80, '2', 'tx-b')}
       ${cap('つまんで のんで、はなして たしかめる')}`,
   };
+  // ---------- クマの とうみん（bhb-） ----------
+  const BEAR = '#5b4636';
+  // まるまって ねる クマ（よこむき）
+  const bearSleep = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})">
+    <ellipse cx="0" cy="0" rx="58" ry="34" style="fill:${BEAR}"/><circle cx="-48" cy="6" r="22" style="fill:${BEAR}"/>
+    <circle cx="-58" cy="-12" r="7" style="fill:${BEAR}"/><circle cx="-40" cy="-16" r="7" style="fill:${BEAR}"/>
+    <ellipse cx="-64" cy="12" rx="9" ry="7" style="fill:#c8a27a"/><circle cx="-70" cy="10" r="2.5" style="fill:#222"/>
+    <path d="M-54 2q4 3 8 0" style="stroke:#f0e2b0;stroke-width:2;fill:none"/>
+    <path d="M-40 18q6 8 14 6" style="stroke:#f0e2b0;stroke-width:4;fill:none"/></g>`;
+  const den = `<path d="M10 180Q40 40 160 40Q280 40 310 180Z" style="fill:#c8b08a"/><path d="M60 180Q80 90 160 90Q240 90 260 180Z" style="fill:#7a5c3e"/>`;
+  const zz = (x, y) => T(x, y, 'Z z z', 'tx');
+
+  F['bear-hibernation'] = {
+    alt: 'あなの なかで まるまって ねむる クマ。ふゆの あいだ トイレに いかない',
+    svg: `${den}${bearSleep(170, 150, 0.9)}${zz(250, 70)}
+      ${cap('とうみんちゅうは トイレに いかない？')}`,
+  };
+  F['bhb-den'] = {
+    alt: 'なんかげつも、たべない・のまない・おしっこも うんちも しない',
+    svg: `${bearSleep(100, 110, 0.9)}
+      <g transform="translate(200 50)">${T(40, 0, 'ごはん', 'tx-s')}${ng(90, -4, 10)}${T(40, 34, 'おみず', 'tx-s')}${ng(90, 30, 10)}${T(40, 68, 'おしっこ', 'tx-s')}${ng(90, 64, 10)}${T(40, 102, 'うんち', 'tx-s')}${ng(90, 98, 10)}</g>
+      ${cap('なんかげつも ぜんぶ なし')}`,
+  };
+  F['bhb-recycle'] = {
+    alt: 'おしっこの もとの にょうそを、からだの なかで たんぱくしつに つくりかえて つかいなおす',
+    svg: `<circle cx="160" cy="96" r="62" style="fill:none;stroke:${C.green};stroke-width:5;stroke-dasharray:14 8"/>
+      ${chip(110, 70, 'にょうそ', C.pale, 32)}${chip(214, 124, 'たんぱくしつ', '#d6ecd9', 38)}
+      ${A('M140 52Q200 40 222 84')}${A('M182 140Q120 152 100 104')}
+      ${T(160, 100, 'つかいなおす', 'tx-s')}
+      ${cap('おしっこの もとを つくりかえる')}`,
+  };
+  F['bhb-water'] = {
+    alt: 'みずを のまないのに、からだの みずの でいりは ほぼ つりあって いた。じんぞうへ はいる おしっこは 95パーセント へった',
+    svg: `${bearSleep(90, 110, 0.75)}
+      ${bar(226, 60, 80, 22, C.water, 'ふだん', '')}${bar(226, 100, 4, 22, C.water, 'とうみん', 'のこり 5%')}
+      ${T(250, 46, 'じんぞうへ はいる おしっこ', 'tx-s')}
+      ${cap('やく 100にち、みずの でいりが つりあう')}`,
+  };
+  F['bhb-heart'] = {
+    alt: 'たいおんは 30〜36ど くらいで あったかい まま。しんぞうは 1ぷんに 55かいから 9かい ほどまで ゆっくりに なる',
+    svg: `<path d="M80 70c-20 -28 -60 -8 -40 22l40 36l40 -36c20 -30 -20 -50 -40 -22z" style="fill:${C.red}"/>
+      ${T(150, 44, 'ふだん 55かい', 'tx-s', 'start')}${bar(150, 52, 150, 20, C.red, '', '')}${T(150, 96, 'とうみん 9かい', 'tx-s', 'start')}${bar(150, 104, 25, 20, C.red, '', '')}
+      ${T(80, 160, 'たいおん 30〜36ど', 'tx-s')}
+      ${cap('しんぞうは ゆっくり、からだは あったか')}`,
+  };
+  F['bhb-fat'] = {
+    alt: 'いきは 1ぷんに 1かい ほど。からだの あぶらを つかって、はるまでに たいじゅうの 3ぶんの1 ほどが へる',
+    svg: `${bearSleep(100, 100, 1)}${A('M180 100H220')}${bearSleep(260, 106, 0.7)}
+      ${T(100, 40, 'あき', 'tx')}${T(260, 40, 'はる', 'tx')}${T(260, 150, '3ぶんの1 へる', 'tx-s')}
+      ${cap('あぶらを つかって やせる')}`,
+  };
+  F['bhb-muscle'] = {
+    alt: 'ひとは なんかげつも ねたきりだと きんにくが やせるが、とうみんする クマは きんにくや ほねを たもつ',
+    svg: `<g transform="translate(20 0)"><rect x="20" y="70" width="110" height="40" rx="10" style="fill:${C.grayL}"/>${face(46, 80, 0.9, { eyes: 'closed' })}${T(75, 140, 'ひと：やせる', 'tx-s')}</g>
+      ${bearSleep(240, 96, 0.75)}${T(240, 140, 'クマ：たもつ', 'tx-s')}
+      ${cap('ねて いても きんにくが へらない')}`,
+  };
+  F['bhb-cub'] = {
+    alt: 'ツキノワグマの おかあさんは、とうみんちゅうの あなの なかで あかちゃんを うむ',
+    svg: `${den}${bearSleep(170, 150, 0.9)}<g transform="translate(238 150) scale(.42)"><ellipse rx="40" ry="26" style="fill:#a07850"/><circle cx="34" cy="-4" r="20" style="fill:#a07850"/><circle cx="30" cy="-24" r="7" style="fill:#a07850"/></g>
+      ${T(280, 100, 'あかちゃん', 'tx-s')}${A('M276 108L250 152')}
+      ${cap('あなの なかで あかちゃんを うむ')}`,
+  };
+  F['bhb-look'] = {
+    alt: 'どうぶつえんの クマの あんないの いたを みる。やせいの クマには ちかづかない',
+    svg: `${kid(70, 70, 1.1)}<rect x="130" y="50" width="150" height="90" rx="8" style="fill:#fff;stroke:${C.brown};stroke-width:3"/>
+      ${T(205, 80, 'クマ', 'tx')}${T(205, 104, 'ふゆは どこに いる？', 'tx-s')}<path d="M205 140V176" style="stroke:${C.brown};stroke-width:6"/>
+      ${cap('あんないの いたで たしかめる')}`,
+  };
 })();
