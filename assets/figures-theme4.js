@@ -281,4 +281,75 @@
     svg: `${road}${kid(60, 50, 1.1)}${worm(170, 150, 0.9)}${A('M210 150H250')}${T(250, 120, 'どっちへ？', 'tx')}
       ${cap('どっちへ むかって いるかな')}`,
   };
+  // ---------- トンボの め（dfe-） ----------
+  const EYE = '#4f8f9c', DBODY = '#6a98bd';
+  // うえから みた トンボ
+  const dfly = (x, y, s = 1, o = {}) => `<g transform="translate(${x} ${y}) scale(${s}) rotate(${o.rot || 0})">
+    ${['M0 -4L-70 -20L-72 -8Z', 'M0 -4L70 -20L72 -8Z', 'M0 6L-64 8L-62 18Z', 'M0 6L64 8L62 18Z'].map(d => `<path d="${d}" style="fill:#e8f2f5;stroke:#9aa5a9;stroke-width:1"/>`).join('')}
+    <rect x="-4" y="-2" width="8" height="70" rx="4" style="fill:${DBODY}"/><ellipse cx="0" cy="0" rx="8" ry="12" style="fill:${DBODY}"/>
+    <circle cx="-9" cy="-16" r="10" style="fill:${EYE}"/><circle cx="9" cy="-16" r="10" style="fill:${EYE}"/></g>`;
+  // よこから みた あたま（おおきな め）
+  const dhead = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="0" rx="40" ry="36" style="fill:${EYE}"/><ellipse cx="30" cy="22" rx="14" ry="10" style="fill:${C.pale}"/>
+    ${[[-14, -12], [0, -16], [14, -10], [-18, 4], [-2, 2], [14, 6], [-10, 18], [6, 18]].map(([a, b]) => `<circle cx="${a}" cy="${b}" r="5" style="fill:none;stroke:#3d6f79;stroke-width:1"/>`).join('')}</g>`;
+
+  F['dragonfly-eyes'] = {
+    alt: 'トンボの あたまは、ほとんどが おおきな 2つの めで できて いる',
+    svg: `${dfly(160, 80, 1.3)}${A('M240 40L190 54')}${T(260, 34, 'おおきな め', 'tx')}
+      ${cap('どうして めが おおきいの？')}`,
+  };
+  F['dfe-compound'] = {
+    alt: 'おおきな めは、ちいさな レンズの めが たくさん あつまった ふくがん。やく 2まん8せんこの しゅるいも ある',
+    svg: `${dhead(90, 96, 1.5)}${A('M150 96H180')}
+      <g transform="translate(250 96)">${[0, 1, 2, 3, 4, 5, 6].map(i => { const a = i * Math.PI / 3; const r = i ? 22 : 0; return `<path transform="translate(${r * Math.cos(a)} ${r * Math.sin(a)})" d="M0 -12L10.4 -6V6L0 12L-10.4 6V-6Z" style="fill:${C.waterL};stroke:#3d6f79;stroke-width:1.5"/>`; }).join('')}</g>
+      ${T(250, 150, 'やく 2まん8せんこ', 'tx-s')}
+      ${cap('ちいさな めの あつまり')}`,
+  };
+  F['dfe-view'] = {
+    alt: 'まうしろ いがい、ほぼ ぐるりと みえる',
+    svg: `<path d="M160 90L140 167A80 80 0 1 1 180 167Z" style="fill:${C.yellow};opacity:.35"/>${dfly(160, 84, 0.6)}
+      ${A('M240 160L176 160')}${T(270, 150, 'ここだけ', 'tx-s')}${T(270, 166, 'みえない', 'tx-s')}
+      ${cap('まうしろ いがい ぐるりと みえる')}`,
+  };
+  F['dfe-five'] = {
+    alt: 'トンボの めは 5つ。おおきな ふくがんが 2つと、ちいさな たんがんが 3つ',
+    svg: `<circle cx="110" cy="90" r="46" style="fill:${EYE}"/><circle cx="210" cy="90" r="46" style="fill:${EYE}"/>
+      ${[[150, 70], [170, 70], [160, 54]].map(([a, b]) => `<circle cx="${a}" cy="${b}" r="6" style="fill:${C.pale};stroke:#5b4636;stroke-width:1.5"/>`).join('')}
+      ${A('M240 30L172 50')}${T(270, 24, 'たんがん 3つ', 'tx-s')}${T(110, 160, 'ふくがん', 'tx-s')}${T(210, 160, 'ふくがん', 'tx-s')}
+      ${cap('めは ぜんぶで 5つ')}`,
+  };
+  F['dfe-opsin'] = {
+    alt: 'いろを かんじる もとの いでんしは、ひとは 3つ、トンボは 11〜30',
+    svg: `${face(70, 70, 1.6)}${[0, 1, 2].map(i => `<rect x="${50 + i * 16}" y="110" width="12" height="30" rx="3" style="fill:${[C.red, C.green, C.blue][i]}"/>`).join('')}${T(70, 160, 'ひと 3つ', 'tx-s')}
+      ${dhead(230, 60, 0.7)}${Array.from({ length: 20 }, (_, i) => `<rect x="${172 + (i % 10) * 12}" y="${104 + Math.floor(i / 10) * 22}" width="9" height="18" rx="2" style="fill:${[C.purple, C.blue, C.green, C.yellow, C.orange, C.red][i % 6]}"/>`).join('')}
+      ${T(230, 160, 'トンボ 11〜30', 'tx-s')}
+      ${cap('いろの センサーの いでんしが おおい')}`,
+  };
+  F['dfe-updown'] = {
+    alt: 'めの うえはんぶんは そらを みる いろ、したはんぶんは じめんの ものを みる いろの センサーが おおい',
+    svg: `${sun(60, 40, 14)}<rect x="0" y="150" width="320" height="22" style="fill:#7fae7a"/>
+      <path d="M200 100A50 50 0 0 1 300 100Z" style="fill:${C.purple}"/><path d="M200 100A50 50 0 0 0 300 100Z" style="fill:${C.green}"/>
+      ${T(130, 74, 'そらを みる', 'tx-s')}${T(130, 136, 'じめんを みる', 'tx-s')}${A('M170 72L214 82')}${A('M176 132L216 118')}
+      ${cap('うえと したで みる いろが ちがう')}`,
+  };
+  F['dfe-catch'] = {
+    alt: 'とびながら むしを つかまえる。なんと やく 95パーセント せいこう',
+    svg: `${dfly(110, 110, 0.9, { rot: 50 })}${A('M150 80Q190 50 220 60')}<circle cx="240" cy="60" r="6" style="fill:#333"/><path d="M236 54l-6 -6M244 54l6 -6" style="stroke:#333;stroke-width:1.5"/>
+      ${T(240, 110, '100かいで やく 95かい', 'tx-s')}
+      ${cap('とびながら ほとんど つかまえる')}`,
+  };
+  F['dfe-predict'] = {
+    alt: 'からだの むきが かわっても、あたまを まわして えものを めの まんなかに おき、えものの うごきを さきよみ する',
+    svg: `<path d="M40 160Q140 150 200 90" style="fill:none;stroke:${C.gray};stroke-width:2;stroke-dasharray:4 5"/>${dfly(90, 150, 0.6, { rot: 60 })}
+      <path d="M60 30Q160 40 260 60" style="fill:none;stroke:#333;stroke-width:1.5;stroke-dasharray:3 4"/><circle cx="260" cy="60" r="6" style="fill:#333"/>
+      <circle cx="210" cy="56" r="8" style="fill:none;stroke:${C.red};stroke-width:2"/>${T(210, 30 + 10, 'ここで あう', 'tx-s')}
+      ${T(90, 106, 'したから', 'tx-s')}
+      ${cap('さきよみ して したから ちかづく')}`,
+  };
+  F['dfe-look'] = {
+    alt: 'とまって いる トンボの あたまを、よこから そっと みる。さわらない',
+    svg: `${kid(70, 60, 1.1)}<path d="M150 120H300" style="stroke:${C.brown};stroke-width:5"/>
+      <g transform="translate(220 104)"><rect x="-70" y="-3" width="70" height="7" rx="3" style="fill:${DBODY}"/><circle cx="8" cy="-2" r="12" style="fill:${EYE}"/><path d="M-10 -4L-40 -26L-30 -4Z" style="fill:#e8f2f5;stroke:#9aa5a9"/></g>
+      ${T(240, 70, 'めは どれくらい？', 'tx-s')}
+      ${cap('よこから そっと みよう')}`,
+  };
 })();
