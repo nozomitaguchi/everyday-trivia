@@ -846,6 +846,8 @@ const titleSay = (e, short = false) => {
   const kt = kidTitle(e);
   return lvx({ small: esc(kt), kid: esc(kt), adult: esc(short ? cardTitle(adult) : adult) });
 };
+// "title（a long summary）" -> [title, summary]; short parentheses stay in the title
+const splitSub = t => { const m = String(t).match(/^(.*\S)\s*[（(]([^（）()]*)[）)]\s*$/); return m && m[1].length >= 6 && m[2].length >= 16 ? [m[1], m[2]] : [String(t), '']; };
 const cardTitle = t => { t = shortTitle(t); const k = t.indexOf('（'); return t.length > 44 && k >= 12 ? t.slice(0, k) : t; };
 const ytThumb = id => `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
 
@@ -856,7 +858,10 @@ function buildStories() {
     it.entries.forEach((e, n) => {
       const m = md.get(e.slug);
       const views = Object.fromEntries(LV.map(l => [l, entryView(e, m, l)]));
-      const headings = Object.fromEntries(LV.map(l => [l, views[l].heading ? shownTitle(views[l].heading, e) : esc(angleLabels(e.angle)[l])]));
+      // a long trailing parenthesis (the summary in the title) goes under the heading in small type
+      const heads = Object.fromEntries(LV.map(l => [l, views[l].heading ? splitSub(displayTitle(views[l].heading, e.angle)) : [angleLabels(e.angle)[l], '']]));
+      const headings = Object.fromEntries(LV.map(l => [l, esc(heads[l][0])]));
+      const subs = Object.fromEntries(LV.map(l => [l, heads[l][1] ? esc(heads[l][1]) : '']));
       const bodies = Object.fromEntries(LV.map(l => {
         const raw = toHtml(views[l].bodyMd, { ...mdOpts, shift: 1 });
         const shaped = views[l].textLevel === 'adult' ? storyAdult(raw) : null;
@@ -879,6 +884,7 @@ function buildStories() {
         <div class="story-meta"><a class="story-item" href="${U.item(it.id)}">${it.name}</a>${total > 1 ? `<span class="story-n">${n + 1}／${total}</span>` : ''}${dots}</div>
         <p class="angle-chip${e.angle === 'きほん' ? ' basic' : ''}">${angleSay(e.angle)}</p>
         ${lvx(headings, 'h1', 'story-title')}
+        ${lvx(subs, 'p', 'story-sub')}
         ${vid ? `<a class="story-video" href="https://www.youtube.com/watch?v=${vid}" target="_blank" rel="noopener"><img src="${ytThumb(vid)}" alt="" width="320" height="180" loading="lazy"><span><b><span class="play" aria-hidden="true"></span>${say('どうがで みる', 'どうがで みる', 'このお話を動画で見る')}</b><small>YouTube みのまわり図鑑</small></span></a>` : ''}
         ${figureHtml(e.slug).replace('<figure class="fig">', '<figure class="fig story-fig">')}
         ${lvx(bodies, 'div', 'story-text')}
@@ -889,7 +895,7 @@ function buildStories() {
     </div>`;
       const sec = parseEntry(m).sections.find(s => s.heading === '見るとわかること');
       const d0 = sec ? plain(firstParagraph(sec.text)) : e.title;
-      const loc = page({ file: `t/${e.slug}/index.html`, title: `${displayTitle(views.adult.title, e.angle)}（${it.name}）`, view: 'story', body,
+      const loc = page({ file: `t/${e.slug}/index.html`, title: `${splitSub(displayTitle(views.adult.title, e.angle))[0]}（${it.name}）`, view: 'story', body,
         ogType: 'article', og: `i/${it.id}`, description: d0, widgets: WIDGET_SLUGS.has(e.slug) });
       sitemap.push({ loc, lastmod: fileDates ? fileDates.get(`trivia/${e.slug}.md`) : null });
     });

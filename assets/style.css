@@ -1178,6 +1178,8 @@ html[data-level="kid"] .site .search, html[data-level="small"] .site .search, ht
 .story-dots a.read { background: color-mix(in srgb, var(--cat) 45%, transparent); }
 .story-dots a[aria-current="page"] { background: var(--cat); box-shadow: 0 0 0 3px color-mix(in srgb, var(--cat) 25%, transparent); }
 .story-title { margin: var(--space-2) 0 var(--space-5); font-size: clamp(1.625rem, 1.2rem + 1.6vw, 2.25rem); line-height: 1.45; text-wrap: pretty; }
+.story-title:has(+ .story-sub) { margin-bottom: var(--space-3); }
+.story-sub { margin: 0 0 var(--space-5); color: var(--muted); font-size: var(--fs-sm); line-height: 1.8; text-wrap: pretty; }
 .story-video { display: grid; grid-template-columns: 168px minmax(0, 1fr); gap: var(--space-3); align-items: center; padding: var(--space-2); margin-bottom: var(--space-5); background: var(--paper); border-radius: 14px; box-shadow: var(--shadow-sm); color: var(--ink); text-decoration: none; }
 .story-video img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 9px; }
 .story-video b { display: flex; align-items: center; gap: var(--space-2); font: 700 1rem var(--round); }
