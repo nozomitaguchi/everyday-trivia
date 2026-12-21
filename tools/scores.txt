@@ -161,3 +161,4 @@ frog D4 O4 2026-12-21
 mixer-truck D4 O4 2026-12-21
 magnet D4 O4 2026-12-21
 tears D4 O4 2026-12-21
+vending-machine D4 O4 2026-12-21
