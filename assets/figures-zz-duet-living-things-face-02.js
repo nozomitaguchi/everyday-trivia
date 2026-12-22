@@ -1,124 +1,126 @@
-// ものの顔：いきもの その2（duet）
+// ものの顔：いきもの その2（ザリガニ・あさがお・か・きのこ・ちょうちょ・バッタ・さかな・ペンギン・うさぎ・ゾウ）
 (() => {
   const { INK, WHITE, bg, shadow, add } = window.AHA_SCENE;
   const face = (id, alt, svg) => add(`cover-${id}`, '320 240', alt, svg);
-  const eye = (x, y, r = 4) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${INK}"/><circle cx="${x + r * 0.35}" cy="${y - r * 0.35}" r="${(r * 0.35).toFixed(1)}" fill="${WHITE}"/>`;
+  const f1 = n => +n.toFixed(1);
+  const eye = (x, y, r, c = INK) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/><circle cx="${f1(x - r * 0.32)}" cy="${f1(y - r * 0.36)}" r="${f1(r * 0.34)}" fill="${WHITE}"/>`;
+  const both = s => `${s}<g transform="scale(-1 1)">${s}</g>`;
 
-  // ザリガニ（うえから）
-  const claw = (x, y, r) => `<g transform="translate(${x} ${y}) rotate(${r})"><path d="M-12 -22C-14 -40 -10 -52 -4 -56C-2 -46 -2 -34 -2 -24Z" fill="#b5432f"/><path d="M2 -24C4 -36 8 -48 14 -50C16 -40 12 -28 10 -20Z" fill="#b5432f"/><path d="M-14 10C-16 -10 -10 -26 0 -28C10 -26 16 -10 14 10Q0 18 -14 10Z" fill="#c24a36"/><ellipse cx="-5" cy="-10" rx="5" ry="10" fill="#d8664e"/><circle cx="4" cy="-4" r="1.600" fill="#e88a72"/><circle cx="6" cy="-14" r="1.600" fill="#e88a72"/></g>`;
-  face('crayfish', 'はさみを ふりあげた ザリガニ', `${bg(240, '#a8cdd8')}<path d="M0 168Q100 156 200 166T320 162V240H0Z" fill="#d6c39a"/><ellipse cx="44" cy="196" rx="24" ry="12" fill="#a9a196"/><ellipse cx="282" cy="210" rx="20" ry="10" fill="#a9a196"/><ellipse cx="40" cy="192" rx="12" ry="5" fill="#c3bcb1"/>
-    <path d="M286 168Q280 120 290 80M298 168Q300 130 312 100" stroke="#5f9f7f" stroke-width="4" fill="none" stroke-linecap="round"/>
-    ${shadow(164, 196, 70, 8)}
-    <path d="M150 76Q118 42 64 36M170 76Q202 42 256 36" stroke="#a83c2c" stroke-width="2.400" fill="none" stroke-linecap="round"/><path d="M154 76Q148 60 136 56M166 76Q172 60 184 56" stroke="#a83c2c" stroke-width="2" fill="none" stroke-linecap="round"/>
-    ${[0, 1, 2, 3].map(i => `<path d="M134 ${112 + i * 12}L112 ${124 + i * 13}L104 ${140 + i * 13}M186 ${112 + i * 12}L208 ${124 + i * 13}L216 ${140 + i * 13}" stroke="#a83c2c" stroke-width="3.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}
-    <path d="M144 102Q122 100 104 92M176 102Q198 100 216 92" stroke="#b5432f" stroke-width="10" fill="none" stroke-linecap="round"/>
-    ${claw(98, 88, -28)}${claw(222, 88, 28)}
-    <path d="M140 198L160 194L180 198L188 212Q160 220 132 212Z" fill="#c24a36"/><path d="M152 196L148 214M168 196L172 214" stroke="#a83c2c" stroke-width="2"/>
-    <ellipse cx="160" cy="188" rx="19" ry="8" fill="#b5432f"/><ellipse cx="160" cy="176" rx="22" ry="8" fill="#c24a36"/><ellipse cx="160" cy="164" rx="24" ry="8" fill="#b5432f"/><ellipse cx="154" cy="162" rx="10" ry="3" fill="#d8664e"/><ellipse cx="154" cy="174" rx="9" ry="3" fill="#d8664e"/>
-    <path d="M152 80L160 62L168 80Z" fill="#c24a36"/>
-    <path d="M160 76C182 76 192 100 190 128C188 150 176 160 160 160S132 150 130 128C128 100 138 76 160 76Z" fill="#c24a36"/><path d="M160 76C142 78 132 100 134 126C136 146 146 156 156 158C146 140 144 104 160 76Z" fill="#d8664e"/><path d="M176 84C188 100 190 130 182 150C186 128 184 104 176 84Z" fill="#a83c2c"/>
-    <path d="M138 110Q160 118 182 110" stroke="#a83c2c" stroke-width="2" fill="none"/>
-    <path d="M150 82L146 72M170 82L174 72" stroke="#a83c2c" stroke-width="3"/>${eye(145, 70, 4)}${eye(175, 70, 4)}`);
+  // ---------- ザリガニ ----------
+  const claw = `<path d="M22 -30L46 -36L56 -56" stroke="#a83d31" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 -54C36 -72 38 -96 54 -114C60 -104 60 -94 58 -84C62 -88 66 -96 72 -104C80 -88 78 -66 68 -54C62 -48 52 -48 46 -54Z" fill="#d5604c"/><path d="M68 -54C62 -48 52 -48 46 -54C44 -58 42 -62 41 -67C52 -58 66 -70 72 -104C80 -88 78 -66 68 -54Z" fill="#b04335"/><path d="M45 -74Q45 -88 52 -98" stroke="#f0a898" stroke-width="4" fill="none" stroke-linecap="round"/>`;
+  const walk = [[-14, 52, -22, 72, -6], [-2, 56, -2, 76, 14], [10, 54, 18, 70, 38], [20, 46, 36, 58, 58]].map(([y, x1, y1, x2, y2]) => `<path d="M18 ${y}L${x1} ${y1}L${x2} ${y2}" stroke="#a83d31" stroke-width="5.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`).join('');
+  face('crayfish', 'はさみを ひろげた ザリガニ', `${bg(240, '#a9c9bd')}<path d="M0 40Q90 20 180 36T320 24V240H0Z" fill="#cdbb8e"/><path d="M0 70Q90 52 180 66T320 56V240H0Z" fill="#dccb9f"/>
+    ${[[36, 96, 20, 13], [286, 196, 24, 15], [44, 206, 26, 16], [282, 92, 16, 10]].map(([x, y, a, b]) => `<ellipse cx="${x}" cy="${y + 4}" rx="${a}" ry="${b}" fill="#8d9a94"/><ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="#a9b5af"/>`).join('')}
+    <g transform="translate(152 128) rotate(24) scale(.87)"><path d="M-20 -20C-26 30 -14 96 10 100C34 96 38 30 30 -20Z" fill="#2a2924" opacity=".14"/>
+    <path d="M-7 -44C-14 -74 -20 -96 -6 -116M7 -44C14 -74 14 -96 24 -118" stroke="#a83d31" stroke-width="2.800" fill="none" stroke-linecap="round"/><path d="M-5 -46L-9 -64M5 -46L9 -64" stroke="#a83d31" stroke-width="2.500" stroke-linecap="round"/>
+    ${both(walk)}${both(claw)}
+    <path d="M0 78L-34 88C-38 102 -28 110 -18 108L-4 86ZM0 78L34 88C38 102 28 110 18 108L4 86Z" fill="#b04335"/><path d="M-11 80C-16 98 -10 112 0 112S16 98 11 80Z" fill="#d5604c"/><path d="M-26 92l-3 12M26 92l3 12M0 90V106" stroke="#8e3026" stroke-width="2" stroke-linecap="round"/>
+    ${[0, 1, 2, 3, 4, 5].map(i => { const y = 74 - i * 9.5, w = 14 + i * 1.7; return `<path d="M${-w} ${y - 6}Q0 ${y - 12} ${w} ${y - 6}L${w + 3} ${y + 5}Q0 ${y + 13} ${-w - 3} ${y + 5}Z" fill="${i % 2 ? '#d5604c' : '#c4523f'}"/><path d="M${f1(w * 0.35)} ${y - 9}L${w} ${y - 6}L${w + 3} ${y + 5}Q${w * 0.7} ${y + 9} ${f1(w * 0.35)} ${y + 9}Z" fill="#a83d31"/>`; }).join('')}
+    <path d="M-26 20C-30 -8 -22 -36 0 -52C22 -36 30 -8 26 20Q0 32 -26 20Z" fill="#d5604c"/><path d="M6 -47C24 -34 30 -8 26 20Q14 26 2 26C18 6 18 -24 6 -47Z" fill="#b04335"/><path d="M-22 -4Q0 12 22 -4" stroke="#8e3026" stroke-width="2.600" fill="none" stroke-linecap="round"/><path d="M-17 -16Q-14 -28 -6 -36" stroke="#f0a898" stroke-width="5" fill="none" stroke-linecap="round"/>
+    ${eye(-14, -38, 5)}${eye(14, -38, 5)}</g>`);
 
-  // あさがお
-  const leaf = (x, y, r, s = 1, c = '#5f9f7f') => `<path transform="translate(${x} ${y}) rotate(${r}) scale(${s})" d="M0 0C-16 -6 -22 -24 -11 -30C-5 -32 0 -28 0 -24C0 -28 5 -32 11 -30C22 -24 16 -6 0 0Z" fill="${c}"/>`;
-  const flower = (x, y, r, c, l) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/><circle cx="${x - r * 0.12}" cy="${y - r * 0.12}" r="${r * 0.78}" fill="${l}"/>${[0, 72, 144, 216, 288].map(a => `<path d="M${x} ${y}L${(x + r * 0.95 * Math.sin(a * Math.PI / 180)).toFixed(1)} ${(y - r * 0.95 * Math.cos(a * Math.PI / 180)).toFixed(1)}" stroke="${WHITE}" stroke-width="2.200" opacity=".55"/>`).join('')}<circle cx="${x}" cy="${y}" r="${r * 0.3}" fill="${WHITE}"/><circle cx="${x}" cy="${y}" r="${r * 0.12}" fill="#f2e7a8"/>`;
-  face('morning-glory', 'ぼうに まきついた あさがお', `${bg(240, '#f4e3c4')}
-    <path d="M160 198H244L234 240H170Z" fill="#c9734e"/><path d="M154 192H250V204H154Z" fill="#d98a5f"/><path d="M160 198H190L186 240H170Z" fill="#d98a5f" opacity=".6"/>
-    <rect x="196" y="28" width="8" height="168" rx="2" fill="#b0835a"/><rect x="196" y="28" width="3" height="168" fill="#c99a6e"/>
-    <path d="M200 192C180 182 220 170 200 158C180 146 220 134 200 122C180 110 220 98 200 86C182 76 218 62 200 50C192 44 196 36 204 34" stroke="#5f9f7f" stroke-width="3" fill="none" stroke-linecap="round"/>
-    ${leaf(214, 176, 70, 1.1, '#4c8467')}${leaf(184, 150, -80, 1.15)}${leaf(220, 118, 60, 1.05, '#4c8467')}${leaf(178, 96, -60)}${leaf(216, 66, 40, 0.9)}${leaf(186, 180, -100, 0.9)}
-    <path d="M154 118L184 108" stroke="#5f9f7f" stroke-width="3"/><path d="M220 146L240 140" stroke="#5f9f7f" stroke-width="3"/>
-    ${flower(124, 100, 38, '#4f68ac', '#6a82c6')}${flower(254, 138, 28, '#a55a96', '#bf76b0')}
-    <path d="M196 76Q182 66 166 62L152 48Q146 64 156 74Q170 78 196 80Z" fill="#9e5c94"/><path d="M152 48Q146 64 156 74Q150 60 160 52Z" fill="#c785b8"/>
-    <path d="M210 36Q216 28 214 18Q222 26 218 38Z" fill="#6a82c6"/>`);
+  // ---------- あさがお ----------
+  const glory = (x, y, s, a, b, c) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 -48C14 -52 24 -46 30 -36C44 -36 50 -22 46 -12C54 -2 50 14 40 20C40 34 26 44 14 40C6 50 -10 50 -16 40C-28 44 -42 34 -41 20C-51 13 -54 -2 -46 -12C-50 -24 -42 -36 -30 -36C-24 -46 -14 -52 0 -48Z" fill="${a}"/><path d="M30 -36C44 -36 50 -22 46 -12C54 -2 50 14 40 20C40 34 26 44 14 40C6 50 -10 50 -16 40C18 32 40 4 30 -36Z" fill="${b}"/>${[0, 72, 144, 216, 288].map(r => `<path transform="rotate(${r})" d="M-7 -8L-1.500 -46H1.500L7 -8Z" fill="${WHITE}" opacity=".8"/>`).join('')}<circle r="15" fill="${WHITE}"/><circle r="9" fill="#f3e6b0"/><circle cy="-1" r="3" fill="#e5b844"/><path d="M-34 -18Q-30 -28 -20 -30" stroke="${c}" stroke-width="5" fill="none" stroke-linecap="round"/></g>`;
+  const gleaf = (x, y, r, s, c = '#5fa06e', d = '#468557') => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})"><path d="M0 0C-14 -8 -34 -4 -44 10C-32 12 -26 16 -20 22C-18 40 -8 54 0 64C8 54 18 40 20 22C26 16 32 12 44 10C34 -4 14 -8 0 0Z" fill="${c}"/><path d="M0 0C14 -8 34 -4 44 10C32 12 26 16 20 22C18 40 8 54 0 64Z" fill="${d}"/><path d="M0 2V52M0 6L-28 8M0 6L28 8" stroke="#a5cf9a" stroke-width="2.600" stroke-linecap="round"/></g>`;
+  face('morning-glory', 'つるに さいた あおい あさがお', `${bg(240, '#f3e3bd')}<path d="M0 0H320V240H0Z" fill="#f3e3bd"/><path d="M160 -4V244" stroke="#c99a5b" stroke-width="11"/><path d="M164 -4V244" stroke="#a87c44" stroke-width="4"/>
+    <path d="M150 240C176 226 178 206 156 196C134 186 140 164 162 156C184 148 180 122 158 116C136 108 142 84 162 76C184 68 178 42 158 36C144 30 146 12 168 4" stroke="#6a9f5e" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M156 196L162 156M158 116L162 76M158 36" stroke="#c99a5b" stroke-width="0"/>
+    ${gleaf(216, 30, -28, 1.05)}${gleaf(88, 136, 30, 1.05)}${gleaf(252, 134, -34, 0.9, '#73b07c', '#559764')}${gleaf(70, 26, 24, 0.7, '#73b07c', '#559764')}
+    <path d="M160 96Q180 104 196 116M158 60Q136 68 124 74M162 176Q150 186 134 188" stroke="#6a9f5e" stroke-width="5" fill="none" stroke-linecap="round"/>
+    ${glory(112, 82, 1.12, '#5b86c4', '#4469a6', '#a9c4e8')}${glory(206, 150, 1.12, '#8a74bd', '#6b56a0', '#c9bce6')}
+    <path d="M136 190C120 184 108 190 98 204C112 212 128 208 138 196Z" fill="#7d9fd0"/><path d="M98 204C112 212 128 208 138 196C126 198 112 200 98 204Z" fill="#5b7fb8"/><path d="M146 186C136 182 128 186 126 192L134 202C142 200 146 194 146 186Z" fill="#5fa06e"/>`);
 
-  face('mosquito', 'あしの ながい しまもようの か', `${bg(240, '#d7e6e9')}<path d="M0 206Q80 198 160 206T320 202V240H0Z" fill="#bcd3b0"/><path d="M30 240Q34 214 26 196M290 240Q292 220 300 204" stroke="#9fc48a" stroke-width="4" fill="none" stroke-linecap="round"/>
-    ${shadow(170, 216, 70, 5, 0.1)}
-    <ellipse cx="200" cy="94" rx="54" ry="12" transform="rotate(10 200 94)" fill="#eef5f6" opacity=".8"/><ellipse cx="196" cy="104" rx="50" ry="11" transform="rotate(18 196 104)" fill="#e2ecee" opacity=".8"/><path d="M152 100L248 108M150 104L240 124" stroke="#c4d2d6" stroke-width="1.200"/>
-    ${[['M132 124L100 160L74 204', 0], ['M142 126L146 168L140 208', 0], ['M152 124L206 146L262 202', 0], ['M154 120L214 92L268 150', 0]].map(([d]) => `<path d="${d}" stroke="#2f2d2b" stroke-width="2.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" stroke="${WHITE}" stroke-width="2.400" fill="none" stroke-dasharray="3 9" opacity=".85"/>`).join('')}
-    <g transform="rotate(20 196 134)"><ellipse cx="196" cy="134" rx="46" ry="10" fill="#2f2d2b"/>${[166, 180, 194, 208, 222].map(x => `<path d="M${x} 125V143" stroke="${WHITE}" stroke-width="3"/>`).join('')}<ellipse cx="190" cy="129" rx="30" ry="3" fill="#5a5754" opacity=".6"/></g>
-    <ellipse cx="140" cy="112" rx="20" ry="16" fill="#3a3833"/><path d="M128 100Q142 96 154 104" stroke="${WHITE}" stroke-width="2.600" fill="none" stroke-linecap="round"/><ellipse cx="134" cy="106" rx="8" ry="5" fill="#57534e"/>
-    <path d="M102 116L50 142" stroke="#2f2d2b" stroke-width="2.600" stroke-linecap="round"/>
-    <path d="M104 106Q92 96 80 92M104 108Q94 104 84 104" stroke="#2f2d2b" stroke-width="1.600" fill="none"/><path d="M86 90l-3 -4M90 96l-4 -3M94 98l-1 -5M88 104l-2 -4M92 105l-1 -5" stroke="#2f2d2b" stroke-width="1.200"/>
-    <circle cx="112" cy="112" r="11" fill="#2f2d2b"/><circle cx="108" cy="110" r="6" fill="#57534e"/><circle cx="106" cy="108" r="1.800" fill="${WHITE}"/>`);
+  // ---------- か ----------
+  const mleg = d => `<path d="${d}" stroke="#3f3b3c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" stroke="${WHITE}" stroke-width="4" fill="none" stroke-dasharray="6 14" stroke-dashoffset="-10" stroke-linejoin="round"/>`;
+  face('mosquito', 'しろい しまの ある か', `${bg(240, '#c7bfdc')}<circle cx="164" cy="118" r="104" fill="#d9d3e8"/>
+    ${mleg('M156 124L196 84L246 116L274 92')}${mleg('M132 136L112 168L118 204')}${mleg('M150 138L166 176L160 208')}
+    <g transform="translate(152 96) rotate(-20)"><path d="M0 0C26 -30 82 -44 116 -28C118 -10 60 12 0 0Z" fill="${WHITE}" opacity=".85"/><path d="M8 -2C40 -18 80 -28 110 -26M10 0C40 -6 76 -10 100 -14M50 -17L58 -5M78 -25L84 -12" stroke="#a9a3c2" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+    <path d="M150 104C178 104 214 134 238 172C240 180 230 184 222 178C190 164 160 148 144 134Z" fill="#4d484a"/><path d="M222 178C190 164 164 150 150 138C176 146 208 158 239 174C239 181 230 184 222 178Z" fill="#333031"/>
+    ${[[168, 110, 158, 140], [186, 121, 178, 153], [203, 135, 196, 164], [219, 150, 212, 172]].map(([a, b, c, d]) => `<path d="M${a} ${b}Q${(a + c) / 2 + 6} ${(b + d) / 2} ${c} ${d}" stroke="${WHITE}" stroke-width="5" fill="none" stroke-linecap="round"/>`).join('')}
+    <g transform="translate(142 100) rotate(8)"><path d="M0 0C-8 -34 -4 -72 26 -92C44 -78 34 -26 0 0Z" fill="${WHITE}" opacity=".9"/><path d="M2 -8C4 -40 12 -68 26 -86M6 -14C18 -38 26 -54 32 -72M9 -44L26 -48M14 -64L32 -66" stroke="#a9a3c2" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+    <path d="M112 112C112 92 130 82 146 88C164 94 166 118 154 134C140 144 118 136 112 112Z" fill="#5b5557"/><path d="M154 134C140 144 118 136 113 118C130 130 150 122 158 100C164 112 162 124 154 134Z" fill="#383435"/><path d="M120 98Q134 92 150 96" stroke="${WHITE}" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M62 138L30 176" stroke="#383435" stroke-width="5" stroke-linecap="round"/><path d="M66 114L40 92M72 108L58 80M64 120L36 114" stroke="#5b5557" stroke-width="3.500" stroke-linecap="round"/><path d="M48 99l-10 4M54 104l-2 -12M64 92l-9 0" stroke="#5b5557" stroke-width="2.200" stroke-linecap="round"/>
+    <circle cx="86" cy="126" r="30" fill="#5b5557"/><path d="M110 108A30 30 0 0 1 60 141C80 148 106 134 110 108Z" fill="#383435"/>
+    <circle cx="78" cy="121" r="14" fill="${WHITE}"/>${eye(75, 122, 8.5)}<circle cx="96" cy="142" r="6" fill="#d98f98" opacity=".9"/><path d="M72 143Q79 149 86 145" stroke="${WHITE}" stroke-width="2.600" fill="none" stroke-linecap="round"/>
+    ${mleg('M122 132L88 168L84 206')}${mleg('M142 138L140 172L136 210')}${mleg('M154 132L196 182L206 210')}`);
 
-  const cap = (x, y, w, h, c, l) => `<path d="M${x - w} ${y}C${x - w} ${y - h * 0.8} ${x - w * 0.5} ${y - h} ${x} ${y - h}S${x + w} ${y - h * 0.8} ${x + w} ${y}Q${x} ${y + h * 0.18} ${x - w} ${y}Z" fill="${c}"/><path d="M${x - w + 6} ${y - 4}C${x - w + 6} ${y - h * 0.7} ${x - w * 0.4} ${y - h * 0.92} ${x} ${y - h * 0.94}C${x - w * 0.5} ${y - h * 0.7} ${x - w * 0.62} ${y - h * 0.4} ${x - w * 0.6} ${y - 4}Z" fill="${l}"/>`;
-  face('mushroom', 'もりの じめんに はえた きのこ', `${bg(240, '#d9e3c6')}<circle cx="290" cy="40" r="50" fill="#c6d6ae"/><circle cx="20" cy="70" r="40" fill="#c6d6ae"/><path d="M0 180Q100 170 200 180T320 176V240H0Z" fill="#9c7a55"/>
-    <path d="M40 214Q54 198 76 204Q66 220 40 214ZM250 226Q264 210 286 216Q276 232 250 226Z" fill="#c9934e"/><path d="M196 214Q210 202 228 208Q216 220 196 214Z" fill="#d9a35a"/><path d="M60 182q2 -14 -6 -22M66 182q4 -14 12 -18M276 180q-2 -12 6 -20" stroke="#5f9f7f" stroke-width="3" fill="none" stroke-linecap="round"/>
-    ${shadow(136, 192, 54, 6, 0.18)}${shadow(228, 194, 32, 5, 0.18)}
-    <path d="M122 120L116 188Q138 196 160 188L154 120Z" fill="#efe4cf"/><path d="M144 120L148 190Q156 190 160 188L154 120Z" fill="#d8c9ac"/>
-    <path d="M78 122Q138 138 198 122Q196 132 138 136Q80 132 78 122Z" fill="#e9dcc3"/>${cap(138, 124, 64, 70, '#a8683e', '#c4844f')}<path d="M110 86Q118 80 126 84M150 70Q160 66 168 72M166 98Q174 94 180 100" stroke="#d9a678" stroke-width="2.600" fill="none" stroke-linecap="round"/>
-    <path d="M220 150L216 192Q228 198 240 192L236 150Z" fill="#efe4cf"/><path d="M230 150L232 194L240 192L236 150Z" fill="#d8c9ac"/>${cap(228, 154, 36, 40, '#9a5f3e', '#b5764f')}
-    <path d="M86 192L86 178Q92 168 98 178L98 192Q92 196 86 192Z" fill="#efe4cf"/>${cap(92, 178, 12, 14, '#a8683e', '#c4844f')}`);
+  // ---------- きのこ ----------
+  const cap = (x, y, s, r = 0) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})"><path d="M-15 -6C-13 24 -18 44 -20 60Q0 70 20 60C18 44 13 24 15 -6Z" fill="#f6ead3"/><path d="M4 -6H15C13 24 18 44 20 60Q10 65 0 65C8 40 8 16 4 -6Z" fill="#dcc8a6"/>
+    <path d="M-56 -8C-40 14 40 14 56 -8C36 -20 -36 -20 -56 -8Z" fill="#ecd9b8"/>${[-44, -33, -22, -11, 0, 11, 22, 33, 44].map(a => `<path d="M${a * 0.35} -10L${a} ${f1(7 - Math.abs(a) * 0.2)}" stroke="#c4a67e" stroke-width="2.200" stroke-linecap="round"/>`).join('')}
+    <path d="M-60 -10C-60 -46 -32 -66 0 -66S60 -46 60 -10C60 -2 52 -2 48 -6C30 -18 -30 -18 -48 -6C-52 -2 -60 -2 -60 -10Z" fill="#b06f45"/><path d="M14 -65C42 -60 60 -40 60 -10C60 -2 52 -2 48 -6C40 -11 28 -14 16 -15C36 -28 34 -52 14 -65Z" fill="#8a5232"/><path d="M-46 -26C-42 -42 -30 -52 -16 -55" stroke="#dba57b" stroke-width="7" fill="none" stroke-linecap="round"/><g fill="#efd3ae"><ellipse cx="-12" cy="-38" rx="8" ry="5"/><ellipse cx="16" cy="-46" rx="7" ry="4.500"/><ellipse cx="6" cy="-26" rx="6" ry="3.600"/><ellipse cx="38" cy="-28" rx="6" ry="5"/><ellipse cx="-34" cy="-21" rx="5" ry="3.500"/></g></g>`;
+  face('mushroom', 'まるたに はえた きのこ', `${bg(240, '#8fb39a')}<path d="M0 120Q80 96 160 112T320 100V240H0Z" fill="#7aa187"/>
+    ${cap(238, 122, 0.8, 9)}${cap(78, 130, 0.7, -10)}${cap(152, 112, 1.08)}
+    <path d="M0 168H282Q306 176 306 202T282 238H0Z" fill="#8a6246"/><path d="M0 208H304Q300 230 282 238H0Z" fill="#6d4b34"/><path d="M10 184H96M130 192H210M40 200H150" stroke="#a87c5c" stroke-width="4" stroke-linecap="round"/><ellipse cx="284" cy="203" rx="24" ry="35" fill="#e0bf92"/><ellipse cx="284" cy="203" rx="15" ry="23" fill="none" stroke="#c49a68" stroke-width="3"/><ellipse cx="284" cy="203" rx="6" ry="10" fill="none" stroke="#c49a68" stroke-width="3"/>
+    <path d="M22 168q8 -12 20 -6q10 -10 22 0q12 -6 16 6zM196 168q8 -10 18 -4q12 -8 20 4z" fill="#a9cb8d"/>`);
 
-  // アゲハ
-  const wings = `<path d="M156 104C140 70 100 44 58 46C52 62 62 98 82 116C108 122 138 118 156 112Z" fill="#f2d27a"/>
-    <g clip-path="url(#cover-butterfly-f)"><path d="M156 104C140 70 100 44 58 46C52 62 62 98 82 116C108 122 138 118 156 112Z" fill="none" stroke="#3a3833" stroke-width="13"/><path d="M150 100L80 52M140 108L64 80M156 96L120 46" stroke="#3a3833" stroke-width="5"/><path d="M76 58Q90 60 104 70" stroke="#f2d27a" stroke-width="3" stroke-dasharray="4 6"/></g>
-    <path d="M156 114C130 118 100 124 92 146C90 168 110 182 126 176L118 206L134 182C148 172 156 146 158 118Z" fill="#f2d27a"/>
-    <g clip-path="url(#cover-butterfly-h)"><path d="M156 114C130 118 100 124 92 146C90 168 110 182 126 176L118 206L134 182C148 172 156 146 158 118Z" fill="none" stroke="#3a3833" stroke-width="16"/><path d="M154 118L112 140" stroke="#3a3833" stroke-width="7"/></g>
-    <circle cx="104" cy="160" r="3.400" fill="#6a98bd"/><circle cx="114" cy="170" r="3.400" fill="#6a98bd"/><circle cx="126" cy="172" r="3" fill="#6a98bd"/><circle cx="128" cy="164" r="5" fill="#e08a4e"/><circle cx="128" cy="164" r="2.200" fill="#3a3833"/>`;
-  face('butterfly', 'はねを ひろげた アゲハチョウ', `${bg(240, '#cfe4d0')}<defs><clipPath id="cover-butterfly-f"><path d="M156 104C140 70 100 44 58 46C52 62 62 98 82 116C108 122 138 118 156 112Z"/></clipPath><clipPath id="cover-butterfly-h"><path d="M156 114C130 118 100 124 92 146C90 168 110 182 126 176L118 206L134 182C148 172 156 146 158 118Z"/></clipPath></defs>
-    <circle cx="30" cy="210" r="9" fill="#e3aab2"/><circle cx="40" cy="220" r="8" fill="#eebcc2"/><circle cx="290" cy="216" r="9" fill="#f2cf6b"/><circle cx="300" cy="206" r="7" fill="#f6dc8c"/><circle cx="286" cy="40" r="7" fill="#e3aab2"/>
-    ${shadow(160, 214, 80, 5, 0.1)}
-    ${wings}<g transform="translate(320 0) scale(-1 1)">${wings}</g>
-    <ellipse cx="160" cy="122" rx="6" ry="34" fill="#3a3833"/><circle cx="160" cy="84" r="7.500" fill="#3a3833"/><ellipse cx="158" cy="110" rx="2" ry="16" fill="#6b6862"/>
-    <path d="M157 78Q150 62 144 52M163 78Q170 62 176 52" stroke="#3a3833" stroke-width="2" fill="none"/><circle cx="144" cy="52" r="3" fill="#3a3833"/><circle cx="176" cy="52" r="3" fill="#3a3833"/>`);
+  // ---------- ちょうちょ（アゲハ） ----------
+  const wingR = `<path d="M8 10C30 6 74 20 78 44C80 58 68 66 64 74C66 84 60 92 54 88C50 82 52 76 46 72C28 70 10 44 6 20Z" fill="#3a3530"/><path d="M12 14C30 14 50 24 56 38C48 48 34 48 24 40Z" fill="#f3dc8a"/><path d="M28 16L36 44M44 22L46 44" stroke="#3a3530" stroke-width="3"/><g fill="#6a98bd"><circle cx="66" cy="46" r="4.500"/><circle cx="59" cy="56" r="4.500"/><circle cx="48" cy="60" r="4"/></g><circle cx="37" cy="60" r="4.500" fill="#d5604c"/><g fill="#f3dc8a"><circle cx="73" cy="38" r="2.600"/><circle cx="71" cy="55" r="2.600"/><circle cx="62" cy="67" r="2.600"/></g>
+    <path d="M6 4C16 -30 60 -76 104 -78C116 -70 100 -20 78 14C56 26 24 24 6 12Z" fill="#3a3530"/><path d="M12 2C24 -24 50 -48 80 -62L52 14C36 18 20 14 12 8Z" fill="#f3dc8a"/><path d="M86 -64L98 -68L94 -50L84 -48ZM80 -42L92 -44L87 -28L76 -26ZM73 -20L85 -22L79 -8L69 -5ZM66 1L76 -2L70 9L62 11Z" fill="#f3dc8a"/><path d="M84 -52L54 6L72 6Z" fill="#3a3530" opacity=".0"/><path d="M22 -14L38 12M36 -30L52 6M54 -45L62 -18M10 4L60 -6" stroke="#3a3530" stroke-width="3.500" stroke-linecap="round"/>`;
+  face('butterfly', 'はねを ひろげた アゲハチョウ', `${bg(240, '#eec0bb')}<path d="M0 206Q90 190 180 200T320 192V240H0Z" fill="#8fb874"/>
+    ${[[42, 196, 0.9], [284, 190, 1], [70, 216, 0.7], [254, 214, 0.7]].map(([x, y, s]) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0V44" stroke="#5f8f4f" stroke-width="5"/>${[0, 60, 120, 180, 240, 300].map(r => `<ellipse transform="rotate(${r})" cy="-13" rx="8" ry="11" fill="${WHITE}"/>`).join('')}<circle r="8" fill="#e5b844"/></g>`).join('')}
+    <g transform="translate(160 112) rotate(12) scale(1.02)">${both(wingR)}
+    <path d="M-7 8C-8 34 -5 56 0 62C5 56 8 34 7 8Z" fill="#4a433c"/><path d="M-3 14V50M3 14V50" stroke="#f3dc8a" stroke-width="2.600" stroke-linecap="round"/><ellipse cy="-6" rx="9" ry="16" fill="#4a433c"/><path d="M-3 -16Q-5 -6 -2 4" stroke="#8d8277" stroke-width="3.500" fill="none" stroke-linecap="round"/><circle cy="-26" r="9" fill="#4a433c"/><circle cx="-5.500" cy="-28" r="3.600" fill="#2a2622"/><circle cx="5.500" cy="-28" r="3.600" fill="#2a2622"/><circle cx="-6.500" cy="-29.500" r="1.200" fill="${WHITE}"/><circle cx="4.500" cy="-29.500" r="1.200" fill="${WHITE}"/>
+    <path d="M-4 -33C-10 -50 -18 -60 -28 -66M4 -33C10 -50 18 -60 28 -66" stroke="#4a433c" stroke-width="2.800" fill="none" stroke-linecap="round"/><circle cx="-29" cy="-67" r="4" fill="#4a433c"/><circle cx="29" cy="-67" r="4" fill="#4a433c"/></g>`);
 
-  face('grasshopper', 'くさの うえの トノサマバッタ', `${bg(240, '#ece6c2')}<path d="M0 174Q100 166 200 174T320 170V240H0Z" fill="#b9cc8c"/><path d="M20 240Q24 210 14 186M40 240Q44 206 58 188M270 240Q268 212 282 192M300 240Q300 214 292 194" stroke="#8fae66" stroke-width="5" fill="none" stroke-linecap="round"/>
-    ${shadow(164, 180, 100, 6)}
-    <path d="M126 132L112 160L104 172M148 134L150 164L146 174" stroke="#6f9a45" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M150 120L250 122Q258 130 248 136L150 142Z" fill="#a7b86a"/>
-    <path d="M140 96L264 110Q272 118 262 124L150 130Z" fill="#9a9a5e"/><path d="M140 96L264 110Q268 113 268 116L146 110Z" fill="#b5b478"/><circle cx="200" cy="114" r="3" fill="#6f6f42"/><circle cx="226" cy="116" r="2.600" fill="#6f6f42"/><circle cx="182" cy="120" r="2.600" fill="#6f6f42"/>
-    <path d="M196 168L234 102" stroke="#6f9a45" stroke-width="5" stroke-linecap="round"/><path d="M200 162l-6 -3M206 152l-6 -3M212 142l-6 -3M218 132l-6 -3" stroke="#5f8a3a" stroke-width="2"/><path d="M184 170H204" stroke="#6f9a45" stroke-width="4" stroke-linecap="round"/>
-    <path d="M160 132C172 104 204 92 236 98Q242 104 234 110C210 112 188 126 176 142Z" fill="#7fa84f"/><path d="M168 122C184 104 206 98 230 100C208 104 190 114 178 128Z" fill="#9cc068"/><path d="M182 132L226 108" stroke="#5f8a3a" stroke-width="2"/>
-    <path d="M104 84H148L160 134H114Z" fill="#6f9a45"/><path d="M104 84H148L150 92H106Z" fill="#88b45a"/>
-    <path d="M70 112C70 88 88 80 106 84L120 98L116 132C100 138 80 130 70 112Z" fill="#7fa84f"/><path d="M76 104C78 90 90 84 104 86C92 90 84 96 80 108Z" fill="#9cc068"/>
-    <ellipse cx="90" cy="100" rx="9" ry="11" fill="#7a6a44"/><circle cx="87" cy="96" r="3" fill="${WHITE}" opacity=".8"/>
-    <path d="M86 86Q76 66 60 54M92 84Q88 64 78 50" stroke="#6f9a45" stroke-width="2.400" fill="none" stroke-linecap="round"/>
-    <path d="M72 120Q76 128 84 126" stroke="#5f8a3a" stroke-width="2.400" fill="none" stroke-linecap="round"/><circle cx="96" cy="118" r="4" fill="#e3aab2" opacity=".6"/>`);
+  // ---------- バッタ ----------
+  face('grasshopper', 'くさに とまった バッタ', `${bg(240, '#f1dc9c')}<path d="M270 240C268 160 280 90 312 30C318 100 304 180 288 240ZM22 240C24 190 14 140 -6 96L-6 150C4 180 8 210 8 240Z" fill="#a9c077"/>
+    <path d="M-4 206C80 186 210 184 326 210V228C210 204 90 206 -4 224Z" fill="#7fa565"/><path d="M-4 216C90 196 210 196 326 220V228C210 204 90 206 -4 224Z" fill="#668c50"/>
+    <path d="M116 160L112 180L96 198M144 164L152 184L146 195" stroke="#5c8a3f" stroke-width="6.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M120 116C166 104 236 122 282 156C284 162 280 166 274 166C228 176 160 178 118 166Z" fill="#9cc06a"/><path d="M118 166L118 150C168 162 228 164 283 158C283 164 280 166 274 166C228 176 160 178 118 166Z" fill="#7da14d"/><path d="M138 158V170M158 161V173M178 162V174M198 162V173M218 162V172" stroke="#5c8a3f" stroke-width="2.200"/>
+    <path d="M118 112C170 92 246 114 296 146C296 154 288 154 280 152C230 150 170 152 122 142Z" fill="#7fae52"/><path d="M122 142C170 152 230 150 280 152C288 154 296 154 296 148C240 142 180 136 120 130Z" fill="#5f8f3f"/><path d="M134 116C180 108 236 124 276 142" stroke="#b9d98c" stroke-width="3.500" fill="none" stroke-linecap="round"/>
+    <path d="M94 108C106 98 128 98 146 108C150 124 148 144 138 160C122 166 104 162 94 154Z" fill="#8fbf5f"/><path d="M138 160C122 166 104 162 94 154V140C112 150 134 142 147 116C149 132 146 148 138 160Z" fill="#6d9c45"/>
+    <path d="M58 128C54 106 66 90 86 90C104 92 112 108 110 128C108 148 98 162 82 162C68 160 60 146 58 128Z" fill="#9ccb6b"/><path d="M110 128C108 148 98 162 82 162C74 161 68 156 64 149C84 152 102 134 102 100C108 108 111 118 110 128Z" fill="#74a54b"/>
+    <path d="M70 94L52 66M80 91L72 58" stroke="#6d9c45" stroke-width="4.500" stroke-linecap="round"/>
+    <ellipse cx="82" cy="112" rx="11" ry="14" fill="#6b4a35"/><ellipse cx="80" cy="110" rx="7" ry="10" fill="#4a332a"/><circle cx="78" cy="106" r="3" fill="${WHITE}"/><path d="M64 142Q72 148 82 146" stroke="#4d7a33" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="92" cy="136" r="5" fill="#e3aab2" opacity=".8"/>
+    <path d="M108 156L90 176L70 200M132 162L122 184L112 197" stroke="#7fae52" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M156 160C152 144 168 134 182 124C204 104 222 78 238 58C246 54 252 60 248 70C238 104 212 144 184 164C172 172 160 170 156 160Z" fill="#a5d072"/><path d="M184 164C172 172 160 170 156 160C186 150 224 106 244 57C250 58 251 63 248 70C238 104 212 144 184 164Z" fill="#7fae52"/><path d="M176 148L188 146M190 136L202 133M204 120L216 116M218 102L230 97" stroke="#5c8a3f" stroke-width="2.600" stroke-linecap="round"/>
+    <path d="M243 64L254 150L262 200" stroke="#7fae52" stroke-width="7.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M262 200L244 206" stroke="#7fae52" stroke-width="6" stroke-linecap="round"/><path d="M250 100l6 -3M252 116l7 -3M254 132l7 -3M256 148l7 -3" stroke="#5c8a3f" stroke-width="2.600" stroke-linecap="round"/>`);
 
-  face('fish', 'みずの なかを およぐ さかな', `${bg(240, '#8fc1d6')}<path d="M40 0L90 240H130L80 0ZM200 0L250 240H270L220 0Z" fill="${WHITE}" opacity=".1"/>
-    <path d="M30 240Q22 200 36 176Q46 200 40 240ZM52 240Q60 206 50 186M290 240Q298 196 284 170Q276 200 280 240Z" fill="#5f9f7f"/><path d="M52 240Q60 206 50 186" stroke="#6aa987" stroke-width="6" fill="none" stroke-linecap="round"/>
-    <circle cx="68" cy="66" r="7" fill="${WHITE}" opacity=".55"/><circle cx="58" cy="46" r="5" fill="${WHITE}" opacity=".55"/><circle cx="64" cy="30" r="3.500" fill="${WHITE}" opacity=".55"/>
-    <path d="M120 92Q148 56 196 86Z" fill="#3f698d"/><path d="M150 152Q170 172 196 150Z" fill="#3f698d"/>
-    <path d="M204 104L254 76Q264 74 262 86L248 120L262 154Q264 166 254 164L204 136Z" fill="#3f698d"/><path d="M204 104L254 76Q264 74 262 86L252 110Z" fill="#4f7fa8"/>
-    <path d="M60 120C90 80 160 76 214 108L214 132C160 164 90 160 60 120Z" fill="#4f7fa8"/><path d="M60 120C90 80 160 76 214 108L214 116C160 98 100 100 64 124Z" fill="#6a98bd"/><path d="M70 128C100 150 160 156 214 130V132C160 164 90 160 64 124Z" fill="#e8eef0"/>
-    <path d="M110 92Q100 120 112 148" stroke="#3f698d" stroke-width="3" fill="none" stroke-linecap="round"/>
-    ${[[136, 104], [158, 108], [180, 112], [146, 122], [168, 126], [190, 124]].map(([x, y]) => `<path d="M${x} ${y}q6 6 0 12" stroke="#8fb5d2" stroke-width="2" fill="none"/>`).join('')}
-    <path d="M118 128Q132 138 146 132Q134 150 118 140Z" fill="#6a98bd"/>
-    <circle cx="86" cy="112" r="9" fill="${WHITE}"/>${eye(87, 112, 5)}<path d="M62 124Q68 126 72 122" stroke="#3f698d" stroke-width="2" fill="none" stroke-linecap="round"/>`);
+  // ---------- さかな（タイ） ----------
+  const scales = [[150, 92], [172, 88], [194, 94], [140, 112], [161, 108], [183, 108], [205, 112], [150, 130], [172, 128], [194, 130], [216, 126], [162, 148], [184, 148], [205, 144]].map(([x, y]) => `<path d="M${x + 6} ${y - 8}q-12 8 0 16" stroke="#f2b3a4" stroke-width="2.600" fill="none" stroke-linecap="round"/>`).join('');
+  face('fish', 'うみを およぐ さかな', `${bg(240, '#5f9fbd')}<path d="M0 0H320V44Q240 60 160 46T0 56Z" fill="#7fb6ce"/><path d="M0 210Q80 196 160 206T320 200V240H0Z" fill="#dcc795"/><path d="M34 214C22 196 44 184 32 164C26 152 36 146 32 134M48 216C42 200 58 190 50 174" stroke="#4d8f7a" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M238 116C252 106 270 78 286 70C292 86 282 104 278 120C284 136 294 152 288 170C270 164 252 134 238 126Z" fill="#c9604e"/><path d="M240 122C254 124 268 122 278 120C284 136 294 152 288 170C270 164 252 134 238 126Z" fill="#a84a3a"/><path d="M252 112L276 86M252 128L278 154M256 120H272" stroke="#eba092" stroke-width="2.500" stroke-linecap="round"/>
+    <path d="M108 70C124 42 160 34 192 46C210 54 224 72 232 94Z" fill="#c9604e"/><path d="M126 62L132 48M144 58L148 40M162 58L166 41M180 62L186 47M198 70L206 58M212 80L220 72" stroke="#eba092" stroke-width="2.500" stroke-linecap="round"/><path d="M168 172C182 184 200 188 210 182C214 172 216 160 222 148Z" fill="#a84a3a"/>
+    <path d="M48 128C64 88 104 62 150 62C196 62 226 92 248 116V126C226 152 196 180 150 180C104 180 66 162 48 128Z" fill="#e27f6d"/><path d="M48 128C90 148 200 158 248 118V126C226 152 196 180 150 180C104 180 66 162 48 128Z" fill="#f6d3c4"/><path d="M248 118V126C226 152 196 180 150 180C130 180 112 177 97 171C150 176 206 158 236 122Z" fill="#dda99a"/>
+    <path d="M110 74C130 96 132 142 112 170" stroke="#b9523f" stroke-width="4" fill="none" stroke-linecap="round"/>${scales}<path d="M84 86Q104 72 130 70" stroke="#f7c5b8" stroke-width="6" fill="none" stroke-linecap="round"/><g fill="#8fc6e0"><circle cx="150" cy="76" r="2.600"/><circle cx="176" cy="74" r="2.600"/><circle cx="200" cy="82" r="2.600"/><circle cx="222" cy="102" r="2.600"/><circle cx="214" cy="96" r="2"/></g>
+    <path d="M132 130C150 122 172 130 184 146C172 158 148 156 134 146Z" fill="#c9604e"/><path d="M142 136L170 142M142 144L166 150" stroke="#eba092" stroke-width="2.500" stroke-linecap="round"/>
+    <circle cx="86" cy="110" r="13" fill="${WHITE}"/>${eye(84, 111, 8)}<path d="M49 130Q62 138 74 134" stroke="#a84a3a" stroke-width="3.500" fill="none" stroke-linecap="round"/><circle cx="92" cy="134" r="6" fill="#e59a90" opacity=".8"/>
+    ${[[44, 96, 5], [34, 78, 7], [48, 58, 4]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${WHITE}" stroke-width="2.400"/>`).join('')}`);
 
-  face('penguin', 'こおりの うえに たつ ペンギン', `${bg(240, '#cfe4ee')}<path d="M0 110H320V170H0Z" fill="#7fb0c9"/><path d="M20 130h40M230 124h50M110 150h30" stroke="#a9cbd8" stroke-width="3" stroke-linecap="round"/>
-    <path d="M232 110L250 80L268 92L290 72L300 110Z" fill="${WHITE}"/><path d="M268 92L290 72L300 110H276Z" fill="#dbe8ee"/>
-    <path d="M0 176Q80 164 160 172T320 168V240H0Z" fill="#f1f6f8"/><path d="M0 206Q100 196 200 206T320 202V240H0Z" fill="#dbe8ee"/>
-    ${shadow(160, 200, 60, 7)}
-    <path d="M144 194Q130 196 128 202Q140 204 152 200ZM176 194Q190 196 192 202Q180 204 168 200Z" fill="#e5a14a"/>
-    <path d="M118 104Q96 130 98 156Q110 150 122 132ZM202 104Q224 130 222 156Q210 150 198 132Z" fill="#2f3438"/>
-    <path d="M160 40C188 40 204 66 206 100C208 140 204 180 190 198H130C116 180 112 140 114 100C116 66 132 40 160 40Z" fill="#2f3438"/><path d="M160 40C140 42 124 64 122 100C120 140 124 176 136 198H130C116 180 112 140 114 100C116 66 132 40 160 40Z" fill="#454b50"/>
-    <path d="M160 82C182 82 194 104 194 138C194 172 182 196 160 196S126 172 126 138C126 104 138 82 160 82Z" fill="${WHITE}"/><path d="M178 90C190 104 194 124 194 138C194 172 182 196 160 196C180 186 188 130 178 90Z" fill="#e6edf0"/>
-    <circle cx="146" cy="70" r="8" fill="${WHITE}"/><circle cx="174" cy="70" r="8" fill="${WHITE}"/>${eye(147, 70, 4)}${eye(173, 70, 4)}
-    <path d="M152 80L160 92L168 80Q160 76 152 80Z" fill="#e5a14a"/><circle cx="140" cy="84" r="4.500" fill="#e3aab2" opacity=".7"/><circle cx="180" cy="84" r="4.500" fill="#e3aab2" opacity=".7"/>`);
+  // ---------- ペンギン ----------
+  face('penguin', 'こおりの うえの ペンギンの おやこ', `${bg(240, '#a9d3e2')}<path d="M0 130L40 92L74 118L110 78L160 132H0ZM196 132L244 86L278 112L320 80V132Z" fill="#d6ebf2"/><rect y="128" width="320" height="30" fill="#5f9cba"/><path d="M0 156Q80 142 160 150T320 144V240H0Z" fill="#f2f8f9"/><path d="M0 196Q90 184 180 192T320 188V240H0Z" fill="#d9e8ed"/>
+    ${shadow(136, 208, 54, 8)}${shadow(234, 210, 32, 6)}
+    <path d="M110 204c-8 -8 10 -12 18 -6c4 4 2 10 -4 10h-20zM166 204c8 -8 -10 -12 -18 -6c-4 4 -2 10 4 10h20z" fill="#e09d62"/>
+    <path d="M94 104C76 122 66 148 70 168C80 168 92 154 98 138ZM182 104C200 122 210 148 206 168C196 168 184 154 178 138Z" fill="#2f3a42"/>
+    <path d="M138 30C104 30 96 62 96 90C86 118 84 168 102 192C116 206 160 206 174 192C192 168 190 118 180 90C180 62 172 30 138 30Z" fill="#46535c"/><path d="M146 31C174 36 180 66 180 90C190 118 192 168 174 192C166 200 152 203 138 203C176 160 172 70 146 31Z" fill="#2f3a42"/>
+    <path d="M138 92C116 92 104 122 104 152C104 182 118 198 138 198S172 182 172 152C172 122 160 92 138 92Z" fill="${WHITE}"/><path d="M152 97C164 108 172 130 172 152C172 182 158 198 138 198C164 176 164 126 152 97Z" fill="#dfe4e2"/><path d="M106 92C104 78 110 66 118 66C126 70 124 84 114 98ZM170 92C172 78 166 66 158 66C150 70 152 84 162 98Z" fill="#f0c65a"/><path d="M114 98Q138 84 162 98Q150 108 138 104Q126 108 114 98Z" fill="#f6e3a8"/>
+    <path d="M108 46Q114 38 124 37" stroke="#8a98a1" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <circle cx="125" cy="58" r="6.500" fill="${WHITE}"/><circle cx="151" cy="58" r="6.500" fill="${WHITE}"/>${eye(126, 59, 4.6)}${eye(150, 59, 4.6)}<path d="M128 68Q138 60 148 68Q144 82 138 84Q132 82 128 68Z" fill="#e09d62"/><path d="M128 68Q138 74 148 68Q144 82 138 84Q132 82 128 68Z" fill="#c47c38"/>
+    <path d="M220 208q-8 -8 6 -9l6 9zM250 208q8 -8 -6 -9l-6 9z" fill="#7d858a"/><path d="M212 154C202 164 198 180 202 190C210 188 216 178 218 168ZM258 154C268 164 272 180 268 190C260 188 254 178 252 168Z" fill="#98a4ab"/>
+    <path d="M235 108C214 108 208 126 210 142C202 162 206 190 216 200C226 206 246 206 254 200C264 190 268 162 260 142C262 126 256 108 235 108Z" fill="#b7c1c6"/><path d="M243 109C258 113 262 128 260 142C268 162 264 190 254 200C250 203 242 204 235 204C258 182 254 134 243 109Z" fill="#98a4ab"/><path d="M235 152C222 152 216 166 216 178C218 194 226 200 235 200S252 194 254 178C254 166 248 152 235 152Z" fill="#e6ebec"/>
+    <path d="M210 138C208 122 214 108 235 107S262 122 260 138C254 128 246 126 240 130L235 122L230 130C224 126 216 128 210 138Z" fill="#46535c"/><path d="M235 124C226 122 214 128 214 138C214 150 226 154 235 154S256 150 256 138C256 128 244 122 235 124Z" fill="${WHITE}"/>${eye(225, 137, 3.800)}${eye(245, 137, 3.800)}<path d="M230 141Q235 138 240 141L235 149Z" fill="#46535c"/><circle cx="220" cy="145" r="3" fill="#e3aab2"/><circle cx="250" cy="145" r="3" fill="#e3aab2"/>`);
 
-  face('rabbit', 'くさの うえに すわった しろい うさぎ', `${bg(240, '#e4ecd2')}<path d="M0 184Q100 174 200 184T320 180V240H0Z" fill="#9fc48a"/><circle cx="270" cy="210" r="5" fill="#f2cf6b"/><circle cx="40" cy="214" r="5" fill="${WHITE}"/><circle cx="60" cy="226" r="4" fill="#f2cf6b"/><path d="M270 215v12M40 219v10" stroke="#5f9f7f" stroke-width="2"/>
-    ${shadow(164, 196, 74, 7)}
-    <path d="M150 196C112 196 100 172 104 150C108 122 134 106 166 108C200 110 222 134 220 166C218 188 200 196 180 196Z" fill="#fbf7ef"/><path d="M190 114C212 126 222 146 220 166C218 188 200 196 180 196H150C196 186 204 140 190 114Z" fill="#e8e0d3"/>
-    <circle cx="222" cy="170" r="13" fill="#fbf7ef"/><circle cx="226" cy="174" r="8" fill="#e8e0d3"/>
-    <ellipse cx="128" cy="192" rx="16" ry="7" fill="#efe8dc"/><ellipse cx="196" cy="194" rx="22" ry="7" fill="#e8e0d3"/>
-    <ellipse cx="142" cy="64" rx="10" ry="32" transform="rotate(18 142 64)" fill="#e8e0d3"/>
-    <circle cx="114" cy="112" r="30" fill="#fbf7ef"/><path d="M132 90C142 104 144 124 134 136C130 124 134 106 132 90Z" fill="#e8e0d3"/>
-    <ellipse cx="124" cy="62" rx="11" ry="33" transform="rotate(6 124 62)" fill="#fbf7ef"/><ellipse cx="123" cy="62" rx="5" ry="24" transform="rotate(6 123 62)" fill="#ecb5b8"/>
-    ${eye(104, 106, 4.500)}<path d="M86 116Q84 120 88 120Q90 118 86 116Z" fill="#d98a96"/><circle cx="87" cy="117" r="2.600" fill="#d98a96"/><circle cx="104" cy="120" r="5" fill="#ecb5b8" opacity=".6"/>`);
+  // ---------- うさぎ ----------
+  face('rabbit', 'くさの うえに すわった うさぎ', `${bg(240, '#b9d9d0')}<path d="M0 162Q90 148 180 158T320 150V240H0Z" fill="#9cc585"/><path d="M0 200Q90 188 190 196T320 190V240H0Z" fill="#84b06c"/>
+    ${[[40, 186], [62, 206], [284, 178], [268, 214]].map(([x, y]) => `<path d="M${x} ${y}V${y - 14}" stroke="#5f8f4f" stroke-width="3"/><circle cx="${x}" cy="${y - 18}" r="8" fill="${WHITE}"/><circle cx="${x + 2}" cy="${y - 16}" r="5" fill="#e4e8dc"/>`).join('')}
+    ${shadow(164, 208, 72, 9)}
+    <circle cx="226" cy="182" r="16" fill="${WHITE}"/><path d="M238 172A16 16 0 0 1 216 195Q236 192 238 172Z" fill="#dcd6c8"/>
+    <path d="M124 118C108 142 104 176 112 196Q160 214 212 200C230 188 230 154 206 134C188 118 150 104 124 118Z" fill="#c39a72"/><path d="M212 200C230 188 230 154 206 134C200 128 192 123 184 119C206 148 200 184 168 206Q192 206 212 200Z" fill="#a37b55"/>
+    <path d="M176 160C196 148 220 160 220 182C220 198 208 206 192 206H160C152 206 152 196 160 194C170 192 172 186 170 178C168 170 170 164 176 160Z" fill="#d1ab84"/><path d="M219 174C222 192 212 206 192 206H160C154 206 152 200 155 197C180 198 208 194 219 174Z" fill="#b38a63"/>
+    <path d="M118 146C126 158 146 160 156 148C156 172 150 190 146 200H122C114 186 114 164 118 146Z" fill="#f4e8d6"/><path d="M118 168L116 200Q116 206 124 206H134Q138 206 137 200L138 172ZM142 172L142 200Q142 206 148 206H158Q163 206 161 200L158 166Z" fill="#d1ab84"/><path d="M121 200v5M128 200v5M148 200v5M155 200v5" stroke="#a37b55" stroke-width="2.200" stroke-linecap="round"/>
+    <path d="M112 76C98 54 92 24 102 14C114 12 126 40 130 68Z" fill="#c39a72"/><path d="M114 68C106 50 101 32 105 24C112 26 120 46 123 64Z" fill="#e9b5ab"/><path d="M146 66C146 40 156 14 168 14C180 22 174 54 162 76Z" fill="#b38a63"/><path d="M151 64C152 44 160 26 166 25C172 32 167 54 159 69Z" fill="#e0a298"/>
+    <path d="M138 62C164 62 180 80 180 104C180 126 162 142 138 142S96 126 96 104C96 80 112 62 138 62Z" fill="#d1ab84"/><path d="M160 67C172 75 180 88 180 104C180 126 162 142 138 142C126 142 115 138 108 131C150 134 170 102 160 67Z" fill="#b38a63"/><path d="M108 88Q114 74 128 71" stroke="#ecd0b0" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M138 104C126 104 116 112 116 122C116 134 126 140 138 140S160 134 160 122C160 112 150 104 138 104Z" fill="#f4e8d6"/>${eye(118, 98, 7.5)}${eye(158, 98, 7.5)}<circle cx="110" cy="114" r="6" fill="#e3aab2" opacity=".85"/><circle cx="166" cy="114" r="6" fill="#e3aab2" opacity=".85"/>
+    <path d="M131 109Q138 105 145 109Q143 116 138 118Q133 116 131 109Z" fill="#c9807a"/><path d="M138 118V124Q132 131 125 126M138 124Q144 131 151 126" stroke="#6b4a35" stroke-width="2.400" fill="none" stroke-linecap="round"/><path d="M134 128H142V134Q138 136 134 134Z" fill="${WHITE}"/><path d="M120 120L92 116M120 126L94 130M156 120L184 116M156 126L182 130" stroke="${WHITE}" stroke-width="1.800" stroke-linecap="round"/>`);
 
-  face('elephant', 'はなを あげた ゾウ', `${bg(240, '#bfd8e0')}<path d="M0 184Q100 176 200 184T320 180V240H0Z" fill="#c9b07c"/><path d="M262 184Q268 150 288 140Q300 160 296 184Z" fill="#8fb57a"/>
-    ${shadow(168, 204, 100, 7)}
-    <path d="M146 150H168L166 202H144ZM232 150H254L256 202H234Z" fill="#848d92"/>
-    <path d="M262 112Q276 130 272 152" stroke="#848d92" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M270 150L268 160L276 158Z" fill="#6f777c"/>
-    <path d="M112 84C150 62 220 66 250 92C270 110 272 140 264 160L262 170C230 176 170 176 128 168Q104 140 112 84Z" fill="#9aa3a8"/><path d="M150 72C190 64 230 72 250 92C230 82 196 76 150 82Z" fill="#b0b8bc"/><path d="M128 168C170 176 230 176 262 170L264 160C230 166 170 166 132 160Z" fill="#848d92"/>
-    <path d="M122 150H146L144 204H122ZM208 152H232L234 204H210Z" fill="#9aa3a8"/><path d="M124 200h4M132 200h4M140 200h3M212 200h4M220 200h4M228 200h3" stroke="#d6d9d4" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="98" cy="98" r="38" fill="#9aa3a8"/><path d="M70 80C76 66 90 60 104 62C90 66 80 72 74 84Z" fill="#b0b8bc"/>
-    <path d="M70 108C56 98 54 80 60 66Q64 56 56 50Q48 46 52 38Q62 40 66 50Q74 66 70 80C70 92 76 100 84 104Z" fill="#9aa3a8"/><path d="M58 46h6M60 54h5M64 64h6M66 76h7" stroke="#848d92" stroke-width="2" stroke-linecap="round"/>
-    <path d="M78 122Q66 128 60 124Q66 118 78 116Z" fill="#f3ece0"/>
-    <path d="M114 70C150 58 166 96 158 124C150 148 128 150 112 136C126 118 126 90 114 70Z" fill="#8a9398"/><path d="M118 74C140 72 152 92 150 112C142 96 132 84 118 74Z" fill="#a7afb3"/>
-    ${eye(88, 90, 4)}<circle cx="98" cy="104" r="5" fill="#e3aab2" opacity=".6"/><path d="M82 116Q88 122 96 118" stroke="#6f777c" stroke-width="2" fill="none" stroke-linecap="round"/>`);
+  // ---------- ゾウ ----------
+  face('elephant', 'はなを のばした ゾウ', `${bg(240, '#efc78c')}<path d="M0 178Q90 166 180 174T320 168V240H0Z" fill="#c9a062"/><path d="M0 208Q90 198 190 204T320 200V240H0Z" fill="#b58b50"/><path d="M262 100C270 84 300 80 330 88V100ZM290 92V174" fill="#8aa05c"/><path d="M294 96L290 176H300L302 96Z" fill="#8a6246"/><path d="M252 98C262 74 300 66 330 76V104C300 96 276 104 252 98Z" fill="#8aa05c"/>
+    ${shadow(176, 208, 92, 9, 0.18)}
+    <path d="M262 112C274 122 276 142 272 158" stroke="#7d868c" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M272 154l-6 14h11z" fill="#4a4f52"/>
+    <path d="M146 150H172V204Q172 208 168 208H146ZM210 150H238V204Q238 208 234 208H210Z" fill="#6f797f"/>
+    <path d="M122 86C150 58 216 54 250 82C272 102 272 134 264 158C252 172 152 174 132 164C116 148 112 106 122 86Z" fill="#98a3a9"/><path d="M250 82C272 102 272 134 264 158C252 172 152 174 132 164C126 158 122 150 119 141C170 164 244 150 250 82Z" fill="#7d888e"/><path d="M168 74Q196 68 220 76" stroke="#bcc5c9" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M122 150C122 128 158 128 158 152L156 202Q156 209 149 209H130Q123 209 123 202ZM228 142C226 104 268 104 267 146L266 202Q266 209 259 209H241Q234 209 234 202Z" fill="#98a3a9"/><path d="M148 136C156 140 158 146 158 152L156 202Q156 209 149 209H142Q150 170 148 136ZM258 118C266 126 267 138 267 146L266 202Q266 209 259 209H252Q262 160 258 118Z" fill="#7a858b"/><path d="M128 204h5M137 204h5M146 204h5M239 204h5M248 204h5M257 204h4" stroke="#e8e2d2" stroke-width="5" stroke-linecap="round"/>
+    <path d="M60 108C62 72 84 46 116 48C146 52 154 84 146 112C138 134 116 140 98 138C90 154 86 170 74 182C62 192 46 188 44 176C44 168 54 166 58 172C62 176 66 168 66 158C66 142 58 128 60 108Z" fill="#a5b0b5"/><path d="M146 112C138 134 116 140 98 138C90 154 86 170 74 182C62 192 46 188 44 176C52 186 66 182 74 166C80 152 82 138 84 128C110 134 138 120 149 92C149 99 148 106 146 112Z" fill="#838e94"/><path d="M62 128q8 4 18 2M65 142q8 4 16 2M66 156q7 4 13 2" stroke="#747f85" stroke-width="2.600" fill="none" stroke-linecap="round"/>
+    <path d="M86 130C82 144 70 150 56 146C62 140 68 134 72 124Z" fill="${WHITE}"/><path d="M86 130C82 144 70 150 56 146C68 144 74 138 78 127Z" fill="#dcd6c4"/>
+    <path d="M118 58C146 42 178 58 180 92C182 122 166 144 146 142C130 140 120 122 116 104C112 86 108 66 118 58Z" fill="#8f9aa0"/><path d="M180 92C182 122 166 144 146 142C136 141 129 134 124 125C146 130 164 100 160 58C172 64 179 76 180 92Z" fill="#747f85"/><path d="M126 70C142 62 160 70 162 92C163 110 154 124 146 124C134 120 124 88 126 70Z" fill="#c9a5a0" opacity=".7"/>
+    ${eye(90, 88, 5.4)}<path d="M82 78Q90 73 98 77" stroke="#747f85" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="98" cy="106" r="7" fill="#e3aab2" opacity=".7"/><path d="M76 66Q86 56 100 54" stroke="#cbd3d6" stroke-width="6" fill="none" stroke-linecap="round"/>`);
 })();
