@@ -225,7 +225,7 @@
   };
   F['aplc-procyanidin'] = {
     alt: 'りんごの ポリフェノールの やく 6わりは プロシアニジン',
-    svg: `<circle cx="120" cy="96" r="60" style="fill:#eef1f2"/><path d="M120 96L120 36A60 60 0 1 1 63 115Z" style="fill:${BRN}"/>${T(150, 110, '6わり', 'tx-w')}
+    svg: `<circle cx="120" cy="96" r="60" style="fill:#eef1f2"/><path d="M120 96L120 36A60 60 0 1 1 84.7 144.5Z" style="fill:${BRN}"/>${T(150, 110, '6わり', 'tx-w')}
       ${T(196, 80, 'プロシアニジン', 'tx-s', 'start')}${L('M170 86H194', 'thin')}${cap('ポリフェノールの なかみ')}`,
   };
   F['aplc-salt'] = {
