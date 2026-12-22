@@ -17,9 +17,9 @@
 
 1. **ものの顔**（`face`）：`cover-<もの の id>`。表紙や棚に出る、そのものの一枚絵。字は入れない
 2. **きほんの図**（`base`）：その「もの」の1枚目の説明図
-3. **残りの図**（`all`）：記事の中の説明図
+3. **残りの図**（`all`）：記事の中の説明図。各話のいちばん上に出る図（`first`）が先に並ぶ
 
-`node tools/figs.mjs status` で進みぐあい、`node tools/figs.mjs todo <分野> face|base|all 12` で次に描く図が出る（話の多い「もの」が先）。
+`node tools/figs.mjs status` で進みぐあい、`node tools/figs.mjs todo <分野> face|base|first|all 12` で次に描く図が出る（話の多い「もの」が先）。
 
 ## 描き方
 
