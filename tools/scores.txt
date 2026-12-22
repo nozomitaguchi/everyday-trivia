@@ -198,3 +198,4 @@ rabbit D4 O4 2026-12-22
 glasses D4 O4 2026-12-22
 police-car D4 O4 2026-12-22
 cow D4 O4 2026-12-22
+truck D4 O4 2026-12-22
