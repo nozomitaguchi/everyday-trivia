@@ -599,6 +599,12 @@ html[data-level="small"] h1, html[data-level="small"] h2 { font-weight: 700; }
   .fig, .cover { --fig-muted: #4d4b44; --paper-soft: #ece4d3; }
 }
 .fig svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; overflow: visible; }
+/* scenes (scene: true, assets/figures-zz-*.js): a full picture with its own ground, edge to edge */
+.fig:has(> svg.scene) { padding: 0; background: transparent; }
+.fig svg.scene { max-width: 520px; border-radius: 16px; overflow: hidden; }
+.cover:has(> svg.scene) { padding: 0 !important; }
+.cover svg.scene { max-width: none; border-radius: 0; }
+@media (prefers-color-scheme: dark) { .fig svg.scene { filter: brightness(0.88); } }
 .fig .ln { fill: none; stroke: var(--ink); stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round; }
 .fig .thin { stroke-width: 1.4; }
 .fig .dash { stroke-dasharray: 5 5; }

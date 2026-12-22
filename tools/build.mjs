@@ -43,6 +43,7 @@ const itemMd = new Map(allItems.map(i => [i.id, fs.existsSync(path.join(ROOT, `i
 // in the order index.html loads them (some files use helpers that earlier files put on window);
 // figure files not listed in index.html yet come after, in name order.
 // 古いまとめファイル（figures-home.js など）の絵を、ものごとのファイルで描き直したもの。上書きでよい
+// figures-zz-*.js は描き直した「場面の図」（scene: true）。いちばん後に読まれ、同じ名前の古い絵に置きかわるので、ここでも知らせない
 const LEGACY_FIG_OVERRIDES = new Set(['paper-making', 'cardboard-structure', 'outlet-long-slot', 'building-exit-sign-colors']);
 const F = {};
 const figCtx = { window: { AHA_FIGURES: F } };
@@ -56,7 +57,7 @@ vm.createContext(figCtx);
     const before = { ...F };
     try { vm.runInContext(read(`assets/${f}`), figCtx, { filename: f }); } catch (e) { console.warn(`warning: ${f}: ${e.message}`); }
     for (const k of Object.keys(F)) if (F[k] !== before[k]) {
-      if (owner[k] && !LEGACY_FIG_OVERRIDES.has(k)) console.warn(`warning: figure '${k}' in ${f} replaces the one in ${owner[k]}`);
+      if (owner[k] && !LEGACY_FIG_OVERRIDES.has(k) && !/^figures-zz-/.test(f)) console.warn(`warning: figure '${k}' in ${f} replaces the one in ${owner[k]}`);
       owner[k] = f;
     }
   }
@@ -142,6 +143,7 @@ const boxCache = new Map();
 function figBox(n) {
   if (boxCache.has(n)) return boxCache.get(n);
   const box = F[n].box || '0 0 320 200';
+  if (F[n].scene) { boxCache.set(n, box); return box; }
   let out = box;
   const v = box.trim().split(/[\s,]+/).map(Number);
   const c = v.length === 4 && v.every(Number.isFinite) ? contentBox(F[n].svg) : null;
@@ -156,7 +158,8 @@ function figBox(n) {
   boxCache.set(n, out);
   return out;
 }
-const figureHtml = n => (F[n] ? `<figure class="fig"><svg viewBox="${figBox(n)}" role="img" aria-label="${esc(F[n].alt || '')}">${CORE.figSvg(F[n].svg)}</svg></figure>` : '');
+const sceneCls = s => (s ? ' class="scene"' : '');
+const figureHtml = n => (F[n] ? `<figure class="fig"><svg${sceneCls(F[n].scene)} viewBox="${figBox(n)}" role="img" aria-label="${esc(F[n].alt || '')}">${CORE.figSvg(F[n].svg)}</svg></figure>` : '');
 // cover art (tools/cover.mjs): decorative, the words taken out and the drawing cropped to what is drawn
 const coverCache = new Map();
 const coverFor = (key, itemId, figName) => {
@@ -165,7 +168,7 @@ const coverFor = (key, itemId, figName) => {
 };
 const itemCover = it => coverFor(`i:${it.id}`, it.id, itemFig(it));
 const entryCover = e => (hasFig(e.slug) ? coverFor(`e:${e.slug}`, null, e.slug) : itemCover(e.item));
-const coverSvg = c => `<svg viewBox="${c.box}" preserveAspectRatio="xMidYMid meet" focusable="false">${CORE.figSvg(c.svg)}</svg>`;
+const coverSvg = c => `<svg${sceneCls(c.scene)} viewBox="${c.box}" preserveAspectRatio="xMidYMid ${c.scene ? 'slice' : 'meet'}" focusable="false">${CORE.figSvg(c.svg)}</svg>`;
 const coverHtml = (c, catId) => (c ? `<span class="fig cover" aria-hidden="true">${coverSvg(c)}</span>` : `<span class="no-pic" aria-hidden="true">${picto(catId)}</span>`);
 const itemFig = it => CORE.itemFigName(it, hasFig);
 

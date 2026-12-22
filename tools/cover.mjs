@@ -100,6 +100,7 @@ const SKIP = new Set(['defs', 'marker', 'clipPath', 'mask', 'pattern', 'symbol',
 // words and label arrows out; the drawing stays
 export function stripLabels(svg) {
   return String(svg)
+    .replace(/<g class="lb">[\s\S]*?<\/g>/g, '')
     .replace(/<text\b[\s\S]*?<\/text>/g, '')
     .replace(/<text\b[^>]*\/>/g, '')
     .replace(/<path\b[^>]*\bclass="[^"]*\barw\b[^"]*"[^>]*\/?>(?:<\/path>)?/g, '');
@@ -164,11 +165,13 @@ const r1 = v => Math.round(v * 10) / 10;
 // a low value means the figure was mostly words.
 export function makeCover(F, itemId, figName) {
   const own = F[`cover-${itemId}`];
-  if (own) return { box: own.box || '0 0 320 200', svg: own.svg, auto: false, quality: 1, name: `cover-${itemId}` };
+  if (own) return { box: own.box || '0 0 320 200', svg: own.svg, auto: false, quality: 1, name: `cover-${itemId}`, scene: own.scene };
   const f = figName && F[figName];
   if (!f) return null;
   const B = parseBox(f.box);
   const svg = stripLabels(f.svg);
+  // a scene fills its whole picture: no cropping, the page lets it run to the edges of the tile
+  if (f.scene) return { box: f.cover || f.box || '0 0 320 200', svg, auto: true, quality: 1, name: figName, scene: true };
   const c = contentBox(svg);
   if (!c) return { box: f.box || '0 0 320 200', svg, auto: true, quality: 0, name: figName };
   // stay within the picture (a little slack for strokes), then pad so nothing touches the edge
