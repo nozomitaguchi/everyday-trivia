@@ -9,7 +9,7 @@
     two: '<rect x="18" y="30" width="6" height="27" rx="1"/><rect x="41" y="33" width="6" height="21" rx="1"/>',
     il: '<path d="M17 30h6v21h11v6H17Z"/><rect x="43" y="33" width="6" height="21" rx="1"/>',
     tandem: '<rect x="9" y="32" width="20" height="6" rx="1"/><rect x="35" y="32" width="20" height="6" rx="1"/><path d="M27 52h10v8a5 5 0 0 1-10 0Z"/>',
-    elbow: '<path d="M9 32h20v6h-6v10h-6v-10h-8Z"/><rect x="35" y="32" width="20" height="6" rx="1"/><path d="M27 54h10v8a5 5 0 0 1-10 0Z"/>',
+    elbow: '<path d="M9 32h20v6h-14v9h-6Z"/><rect x="35" y="32" width="20" height="6" rx="1"/><path d="M27 54h10v8a5 5 0 0 1-10 0Z"/>',
   };
   const plate = (x, y, s, k) => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="3" y="4" width="64" height="90" rx="8" fill="#2a2924" opacity=".16"/><rect width="64" height="90" rx="8" fill="#d9d4c6"/><rect width="62.500" height="88" rx="7.500" fill="${WHITE}"/><rect x="6" y="14" width="52" height="60" rx="6" fill="#ebe6d8"/><rect x="6" y="14" width="51" height="58.500" rx="6" fill="#f6f2e7"/><g fill="#3a3833">${HOLE[k]}</g></g>`;
 
