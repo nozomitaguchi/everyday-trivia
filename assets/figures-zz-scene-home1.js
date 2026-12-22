@@ -76,7 +76,7 @@
       <path d="M112 212H216L240 240H92Z" fill="#c9634e"/><path d="M138 212H152L144 240H124ZM178 212H192L210 240H188Z" fill="#fffdf8" opacity=".75"/>
       ${shadow(168, 228, 38)}<g transform="translate(164 228) scale(1.250)">${bottle()}</g>
       <g transform="translate(164 72)"><rect x="-14" y="-10" width="28" height="19" rx="3" fill="#fffdf8"/><path d="M4 -10H11Q14 -10 14 -7V6Q14 9 11 9H4Z" fill="#d5dadb"/><path d="M-9 -6V6M-4 -6V6M1 -6V6M7 -6V6" stroke="#b7c4c9" stroke-width="1.500"/></g>
-      <path d="M142 66C140 84 184 88 188 70" stroke="#e09d62" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M190 59L195 73L181 71Z" fill="#e09d62"/>
+      <g transform="translate(328 0) scale(-1 1)"><path d="M142 66C140 84 184 88 188 70" stroke="#e09d62" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M190 59L195 73L181 71Z" fill="#e09d62"/></g>
       ${shadow(48, 234, 24)}${person(48, 234, 1.500, { top: '#e5b844', bottom: '#5a5f70', arm: '<path d="M-6 -21.500L-8.600 -13.500M6 -21.500L14 -33" stroke="#e5b844" stroke-width="3.600" stroke-linecap="round"/><circle cx="-8.900" cy="-12.200" r="1.800" fill="#f3cfae"/>' })}
       <g transform="translate(71 184) scale(.42)">${bottle({ cap: 1 })}</g><circle cx="70" cy="182" r="3.600" fill="#f3cfae"/>
       ${shadow(264, 232, 30)}<g transform="translate(284 200) rotate(-68) scale(.62)">${bottle({ cap: 1 })}</g>
