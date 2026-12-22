@@ -101,7 +101,8 @@ if (cmd === 'status') {
     if (/NaN|undefined|null/.test(F[k].svg)) ng(`${k} の SVG に NaN か undefined がある`);
     if (/<(image|foreignObject|script)\b|https?:/.test(F[k].svg)) ng(`${k} に画像か外部のリンクがある`);
     const kb = F[k].svg.length / 1024;
-    if (kb > 12) ng(`${k} が重い（${kb.toFixed(1)}KB。めやす 6KB、上限 12KB）`);
+    const max = /-(history|making)$/.test(k) ? 18 : 12; // れきしと つくりかたは コマが多い
+    if (kb > max) ng(`${k} が重い（${kb.toFixed(1)}KB。めやす 6KB、上限 ${max}KB）`);
     const small = [...F[k].svg.matchAll(/font-size:([\d.]+)px/g)].map(m => Number(m[1])).filter(v => v < 11);
     if (small.length) ng(`${k} の字が小さい（${Math.min(...small)}px。11 以上に）`);
   }
@@ -115,7 +116,7 @@ if (cmd === 'status') {
   const chrome = ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser'].find(p => fs.existsSync(p));
   if (chrome) {
     const png = path.resolve(out.replace(/\.html$/, '') + '.png');
-    execFileSync(chrome, ['--headless', '--no-sandbox', '--allow-file-access-from-files', '--hide-scrollbars', '--force-device-scale-factor=1.4', `--window-size=${cols * 410 + 10},${Math.ceil(names.length / cols) * 440 + 20}`, `--screenshot=${png}`, `file://${path.resolve(out)}`], { stdio: 'ignore', timeout: 60000 });
+    execFileSync(chrome, ['--headless', '--no-sandbox', '--allow-file-access-from-files', '--hide-scrollbars', '--force-device-scale-factor=1.4', `--window-size=${cols * 410 + 10},${Math.ceil(names.length / cols) * (Number(process.env.ROW) || 440) + 20}`, `--screenshot=${png}`, `file://${path.resolve(out)}`], { stdio: 'ignore', timeout: 60000 });
     console.log(png);
   } else console.log(`${out}（Chrome が見つからないので、ブラウザで開いて見る）`);
 } else console.log('status / todo / show / check / sheet のどれか（使い方はこのファイルの先頭）');
