@@ -95,7 +95,7 @@
   // ---------- まつげは みじかい ----------
   add('nails-hair-eyelash', '320 230', 'ながく のびた かみと、みじかい まつげ', `${bg(230, '#e4ecdc')}<circle cx="100" cy="96" r="94" fill="#f1f5e8"/>
     <path d="M36 84C32 28 64 12 98 12S164 28 160 84C160 130 176 160 174 236H22C20 160 36 130 36 84Z" fill="#5a4334"/><path d="M160 84C160 130 176 160 174 236H146C152 170 138 120 144 60Z" fill="#452f24"/>
-    ${head(98, 88, 1, { style: 'bob', eye: 'none', mouth: 'smile', top: '#d9a441', topD: '#b98527', extra: `${[-19, 19].map(x => `<path d="M${x - 5} -5l-3 -5M${x} -7V-13M${x + 5} -5l3 -5" stroke="${INK}" stroke-width="2.200" stroke-linecap="round"/>`).join('')}` })}
+    <path d="M32 208H164V240H32Z" fill="#d9a441"/><path d="M128 208H164V240H128Z" fill="#b98527"/>${head(98, 88, 1, { style: 'bob', eye: 'none', mouth: 'smile', top: '#d9a441', topD: '#b98527', extra: `${[-19, 19].map(x => `<path d="M${x - 5} -5l-3 -5M${x} -7V-13M${x + 5} -5l3 -5" stroke="${INK}" stroke-width="2.200" stroke-linecap="round"/>`).join('')}` })}
     <path d="M42 70C36 120 48 150 40 236M154 70C158 120 150 150 160 236" stroke="#5a4334" stroke-width="17" fill="none" stroke-linecap="round"/><path d="M40 90C38 124 48 150 40 192M152 90C156 124 148 150 156 192" stroke="#7d604c" stroke-width="3.600" fill="none" stroke-linecap="round"/>
     <path d="M124 92L206 58V148Z" fill="${WHITE}" opacity=".75"/><circle cx="246" cy="102" r="62" fill="${WHITE}"/><circle cx="246" cy="102" r="57" fill="#f3cfae"/>${eyeF(246, 106, .6)}
     ${tag(244, 18, 'まつげは みじかい', 252, 82, 12.5)}${tag(160, 208, 'どうして まつげは みじかい？', undefined, undefined, 13)}`);
