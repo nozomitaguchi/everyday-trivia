@@ -33,7 +33,7 @@
   // 図を登録する。行の頭の空白はけずる（ページを軽くするため）
   const add = (name, box, alt, svg, more = {}) => {
     const F = (window.AHA_FIGURES = window.AHA_FIGURES || {});
-    F[name] = { alt, box: `0 0 ${box}`, svg: svg.replace(/>\s+</g, '><').replace(/(\.\d*?[1-9])0+(?=\D)|\.0+(?=\D)/g, '$1').trim(), scene: true, ...more };
+    F[name] = { alt, box: `0 0 ${box}`, svg: svg.replace(/>\s+</g, '><').replace(/<[^>]*>/g, t => t.replace(/(\.\d*?[1-9])0+(?=\D)|\.0+(?=\D)/g, '$1')).trim(), scene: true, ...more };
   };
   window.AHA_SCENE = { INK, WHITE, T, tag, num, arrow, next, bg, room, shadow, cloud, sun, tree, plant, drop, person, add };
 })();
