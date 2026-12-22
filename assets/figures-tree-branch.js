@@ -73,4 +73,11 @@
       ${T(100, 150, 'きった すぐ', 'tx-s', 'start')}${T(256, 150, '1〜2ねん', 'tx-s', 'start')}
       ${cap('きりくちを じゅひが つつむ')}`,
   };
+  F['tbh-scar'] = {
+    alt: 'こうえんの きの みきで、えだを きった あとが まるく じゅひに つつまれかけて いる ところを、さわらずに みて さがす',
+    svg: `<rect x="60" y="22" width="110" height="148" style="fill:${WOOD}"/><path d="M78 22V170M152 22V170" style="stroke:${BARK};stroke-width:3;stroke-dasharray:14 8"/>
+      <ellipse cx="115" cy="94" rx="30" ry="34" style="fill:${BARK}"/><ellipse cx="115" cy="94" rx="17" ry="20" style="fill:#ecd9b8"/><ellipse cx="115" cy="94" rx="8" ry="10" style="fill:none;stroke:${WOOD};stroke-width:2"/>
+      ${T(246, 76, 'きった あと', 'tx-s')}${L('M200 80L134 90')}${T(246, 126, 'じゅひの ふち', 'tx-s')}${L('M196 122L144 108')}
+      ${cap('まるい あとを さがそう')}`,
+  };
 })();

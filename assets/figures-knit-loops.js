@@ -72,4 +72,12 @@
     svg: `${knit(50, 90, 4, 2, 36, 40)}<path d="M176 102Q210 60 240 110T300 80" style="fill:none;stroke:${Y1};stroke-width:5;stroke-linecap:round"/>${T(250, 140, 'ほどける', 'tx-s')}
       ${cap('きると ほどける')}`,
   };
+  F['knl-cuff'] = {
+    alt: 'セーターの そでぐちと むねの ところで、あみめの ならびかたを くらべる。たてすじが ならんで いたら ゴムあみかも しれない',
+    svg: `<path d="M110 30L60 44L22 132L56 146L82 84V160H198V84L224 146L258 132L220 44L170 30Q140 46 110 30Z" style="fill:${Y1};opacity:.45"/>
+      <path d="M22 132L56 146L50 162L16 148Z" style="fill:${Y1}"/>${[0, 1, 2, 3].map(i => `<path d="M${27 + i * 8} ${135 + i * 3.3}L${22 + i * 8} ${149 + i * 3.3}" style="stroke:#fff;stroke-width:2"/>`).join('')}
+      <circle cx="36" cy="147" r="25" style="fill:none;stroke:${Y2};stroke-width:3"/><circle cx="140" cy="100" r="25" style="fill:none;stroke:${Y2};stroke-width:3"/>
+      ${T(140, 105, 'むね', 'tx-s')}${T(25, 76, 'そでぐち', 'tx-s')}${T(284, 96, 'おなじ？', 'tx-s')}
+      ${cap('あみめを くらべよう')}`,
+  };
 })();

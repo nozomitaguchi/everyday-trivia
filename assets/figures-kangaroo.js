@@ -432,4 +432,10 @@
       ${roo(95, 172, 0.3)}${roo(235, 172, 0.24, { col: '#b08a6a' })}
       ${cap('なかまか よそう しよう')}`,
   };
+  F['kng-h-band'] = {
+    alt: 'わゴムを ゆびに かけて すこし のばすと、もとに もどろうと する ちからを かんじる。カンガルーの けんも おなじように ちからを ためる',
+    svg: `<circle cx="50" cy="96" r="15" ${fill(C.skin)}/><circle cx="104" cy="96" r="15" ${fill(C.skin)}/><rect x="32" y="78" width="90" height="36" rx="18" style="fill:none;stroke:${TEN};stroke-width:6"/>${T(77, 146, 'そっと', 'tx-s')}
+      <circle cx="190" cy="96" r="15" ${fill(C.skin)}/><circle cx="274" cy="96" r="15" ${fill(C.skin)}/><rect x="172" y="80" width="120" height="32" rx="16" style="fill:none;stroke:${TEN};stroke-width:4"/>${A('M194 62H220')}${A('M270 62H244')}${T(232, 44, 'もどる ちから', 'tx-s')}${T(232, 146, 'すこし のばす', 'tx-s')}
+      ${cap('のばすと もどろうと する')}`,
+  };
 })();
