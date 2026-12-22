@@ -45,7 +45,7 @@
   face('sun', 'そらで かがやく たいよう', `${bg(240, '#86bcd6')}<circle cx="160" cy="116" r="150" fill="#a3cee0"/><circle cx="160" cy="116" r="118" fill="#c4dfe3"/>
     ${Array.from({ length: 12 }, (_, i) => `<g transform="translate(160 116) rotate(${i * 30})"><path d="${i % 2 ? 'M-11 -66Q-4 -80 0 -92Q4 -80 11 -66Z' : 'M-14 -66Q-5 -88 0 -106Q5 -88 14 -66Z'}" fill="${i % 2 ? '#eca75a' : '#f0c04f'}"/></g>`).join('')}
     <circle cx="160" cy="116" r="64" fill="#f6dc8c"/><circle cx="160" cy="116" r="57" fill="#f2c14c"/><path d="M198 74A57 57 0 0 1 110 143C150 160 204 130 198 74Z" fill="#e39a3f"/><path d="M184 92A40 40 0 0 1 128 148C160 146 186 126 184 92Z" fill="#eaab45"/><path d="M116 108C118 92 130 78 146 74" stroke="#fdf0be" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="117" cy="123" r="4.500" fill="#fdf0be"/>
-    <path d="M10 214q8 -22 32 -17q16 -20 40 -6q24 -5 24 14q14 2 14 13q12 4 12 22H0v-22q2 -4 10 -4zM224 220q-14 4 -14 20M212 240q0 -18 14 -20q4 -18 24 -14q14 -16 34 -5q20 -4 36 10v29z" fill="${WHITE}"/><path d="M0 226q66 -8 130 14H0zM210 240q40 -16 110 -8v8z" fill="#d6e5ea"/>`);
+    <path d="M10 214q8 -22 32 -17q16 -20 40 -6q24 -5 24 14q14 2 14 13q12 4 12 22H0v-22q2 -4 10 -4zM212 240q0 -18 14 -20q4 -18 24 -14q14 -16 34 -5q20 -4 36 10v29z" fill="${WHITE}"/><path d="M0 226q66 -8 130 14H0zM212 240q44 -14 108 -8v8z" fill="#d6e5ea"/>`);
 
   // ---------- はなび ----------
   const burst = (x, y, r, n, c, d, e) => {
