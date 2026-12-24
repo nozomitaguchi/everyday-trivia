@@ -46,7 +46,7 @@
         <path d="M59 62l3 4 5 -1 0 5 5 2 -4 4 2 5 -5 0 -2 4 -4 -3 -4 3 -2 -4 -5 0 2 -5 -4 -4 5 -2 0 -5 5 1z" fill="#dfe6e8"/><circle cx="59" cy="74" r="3" fill="#667780"/>
         ${heap(59, 104, 30, 13, '#c5d58c', '#a2b765')}`)}
       ${cell(111, 8, 98, 2, 'しぼる', '#e6ebda', `<path d="M114 54L150 60L150 66L114 66Z" fill="#c5d58c"/><path d="M160 61H206V66H160Z" fill="#d9c99a"/>
-        ${roll(158, 41, 19)}${roll(158, 82, 19)}<path d="M140 32a21 21 0 0 1 22 -13" stroke="#e09d62" stroke-width="3" fill="none"/><path d="M160 13l9 5 -8 6z" fill="#e09d62"/>
+        ${roll(158, 41, 19)}${roll(158, 82, 19)}<g transform="matrix(-1 0 0 1 316 0)"><path d="M140 32a21 21 0 0 1 22 -13" stroke="#e09d62" stroke-width="3" fill="none"/><path d="M160 13l9 5 -8 6z" fill="#e09d62"/></g>
         ${drop(134, 74, 3.500, 0, '#a7bd5a')}${drop(141, 88, 3, 0, '#a7bd5a')}${drop(180, 86, 3, 0, '#a7bd5a')}<path d="M126 97H190L184 108H132Z" fill="#667780"/><path d="M129 97H187L186 100H130Z" fill="#a7bd5a"/>`)}
       ${cell(214, 8, 98, 3, 'すます', '#dce8ec', `<path d="M230 34H292V84Q292 94 282 94H240Q230 94 230 84Z" fill="#667780"/><path d="M234 42H288V76H234Z" fill="#dfe5a2"/><path d="M234 76H288V84Q288 90 282 90H240Q234 90 234 84Z" fill="#8a7a45"/>
         ${grains(16, 5, (a, b) => [238 + a * 46, 58 + b * 19], 2.500, '#8a7a45')}<path d="M288 50H302V84" stroke="#667780" stroke-width="7" fill="none"/><path d="M286 50H302V88" stroke="#dfe5a2" stroke-width="3.500" fill="none"/>
