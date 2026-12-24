@@ -64,15 +64,15 @@
     <circle cx="286" cy="196" r="9" fill="none" stroke="#9fc4e8" stroke-width="1.800"/><circle cx="286" cy="196" r="1.800" fill="#7fc0ee"/>${tag(279, 222, 'ちきゅう', 286, 205, 13)}
     <rect y="246" width="320" height="44" fill="#8a4f34"/>${note(268, 'ちょっけいは やく 139まんキロメートル', 13)}`);
 
-  // ---------- 130まんこ ----------
+  // ---------- 130まん ぶん ----------
   const EA = `<defs><g id="x-tyo-earths-e"><circle r="6.500" fill="#5fa4d4"/><path d="M-5.500 -3Q-2 -7 1 -5.500Q0 -1 -4 0ZM1 0Q5 -2 6 1Q4 5 1.500 5Z" fill="#7fb878"/><path d="M2.600 -6A6.500 6.500 0 0 1 -2.600 6Q4 3 2.600 -6Z" fill="#1f3a5c" opacity=".22"/></g></defs>`;
   const ue = (x, y, s = 1) => `<use href="#x-tyo-earths-e" transform="translate(${x} ${y})${s === 1 ? '' : ` scale(${s})`}"/>`;
-  add('tyo-earths', '320 290', 'たいようの なかには ちきゅうが 130まんこ はいる。おもさは ちきゅう 33まんこ より おもい', `${bg(290, WHITE)}${EA}
+  add('tyo-earths', '320 290', 'たいようの なかには ちきゅうが 130まん ぶん はいる。おもさは ちきゅう 33まん ぶん より おもい', `${bg(290, WHITE)}${EA}
     ${pan(0, 0, 158, 246, `${grad('x-tyo-earths-a', NIGHT)}<rect width="158" height="246" fill="url(#x-tyo-earths-a)"/>${stars(158, 240, 26)}<circle cx="79" cy="136" r="68" fill="#f6b84a" opacity=".25"/><circle cx="79" cy="136" r="60" fill="#f8c94c"/><circle cx="79" cy="136" r="56" fill="#fbe7a8"/>
       ${(() => { let s = ''; for (let k = -4; k < 5; k++) for (let i = -4; i < 5; i++) { const x = i * 13 + (k & 1 ? 6.5 : 0), y = k * 11.4; if (Math.hypot(x, y) < 49) s += ue(f1(79 + x), f1(136 + y)); } return s; })()}<path d="M34 118Q42 94 62 86" stroke="${WHITE}" stroke-width="6" stroke-linecap="round" fill="none" opacity=".7"/>${ue(70, 58)}${ue(92, 50)}${ue(82, 68)}`)}
     ${pan(162, 0, 158, 246, `${grad('x-tyo-earths-b', [[0, '#2c4270'], [1, '#6f8ab0']])}<rect width="158" height="246" fill="url(#x-tyo-earths-b)"/>${stars(158, 90, 14)}<path d="M0 196H158V246H0Z" fill="#46608c"/>${shadow(79, 200, 44)}<path d="M72 112H86L92 196H66Z" fill="#c9a468"/><path d="M80 112H86L92 196H82Z" fill="#a9834e"/><path d="M54 192H104V200H54Z" fill="#a9834e"/>
       <path d="M40 142L118 90" stroke="#e0bc7c" stroke-width="7" stroke-linecap="round"/><circle cx="79" cy="116" r="8" fill="#a9834e"/><path d="M40 142L18 168H62ZM118 90L98 122H138Z" fill="none" stroke="#d6dfe8" stroke-width="2"/><path d="M12 168H68Q62 182 40 182T12 168Z" fill="#c9a468"/><path d="M92 122H144Q138 136 118 136T92 122Z" fill="#c9a468"/>${sol('x-tyo-earths-o', 40, 146, 23, 0)}${[[101, 116], [113, 116], [125, 116], [137, 116], [107, 105], [119, 105], [131, 105], [113, 94], [125, 94]].map(([x, y]) => ue(x, y, 0.95)).join('')}`)}
-    ${tag(79, 18, 'たいせき', null, null, 13)}${tag(79, 222, 'ちきゅう 130まんこ', null, null, 12.5)}${tag(241, 18, 'おもさ', null, null, 13)}${tag(241, 42, 'ちきゅう 33まんこ', null, null, 13)}${tag(241, 64, 'いじょう', null, null, 13)}<rect y="246" width="320" height="44" fill="#8a4f34"/>${note(268, 'ちきゅうが 130まんこ はいる', 14.5)}`);
+    ${tag(79, 18, 'たいせき', null, null, 13)}${tag(79, 222, 'ちきゅう 130まん ぶん', null, null, 12.5)}${tag(241, 18, 'おもさ', null, null, 13)}${tag(241, 42, 'ちきゅう 33まん ぶん', null, null, 13)}${tag(241, 64, 'いじょう', null, null, 13)}<rect y="246" width="320" height="44" fill="#8a4f34"/>${note(268, 'ちきゅうが 130まん ぶん はいる', 14.5)}`);
 
   // ---------- 1おく5000まんキロ ----------
   add('tyo-distance', '320 270', 'たいようから ちきゅうまで やく 1おく5000まんキロメートル。ひかりで やく 8ぷん', `${back('x-tyo-distance-s', 270, [[0, '#182648'], [1, '#3a5280']])}${stars(320, 220, 54)}<path d="M40 60L286 116V136L40 190Z" fill="#fbe39a" opacity=".2"/>${sol('x-tyo-distance-o', 18, 126, 74)}${globe(284, 126, 1.05)}
