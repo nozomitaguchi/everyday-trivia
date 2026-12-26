@@ -4,6 +4,8 @@
 
 ## 担当と、書いてよいファイル
 
+**2026-12-26 から、duet の担当だった分野（いきもの・そら・からだ）の残りも claude が描く。duet は新しい図を描かない。** `figures-zz-duet-*.js` の描き終えた図はそのまま使う。下の表は、それまでの分担の記録。
+
 | 組 | 分野（README.md の分野の id） | 書いてよいファイル |
 |---|---|---|
 | claude | home（おうちのなか）、food（たべもの）、town（まちのなか）、vehicles（のりもの） | `assets/figures-zz-face*.js` `assets/figures-zz-scene*.js` と、共通のファイル（下） |

@@ -14,8 +14,8 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CORE = createRequire(import.meta.url)('../assets/core.js');
 const read = p => fs.readFileSync(path.join(ROOT, p), 'utf8');
-// 担当。FIGURES.md の表と同じにする
-const OWNER = { home: 'claude', food: 'claude', town: 'claude', vehicles: 'claude', 'living-things': 'duet', sky: 'duet', body: 'duet' };
+// 担当。FIGURES.md の表と同じにする（2026-12-26 から、duet だった分野の残りも claude が描く）
+const OWNER = { home: 'claude', food: 'claude', town: 'claude', vehicles: 'claude', 'living-things': 'claude', sky: 'claude', body: 'claude' };
 // 担当を分ける前（2026-12-22）に描いた図。担当の外でもよい
 const BEFORE_SPLIT = new Set(['thunder-basics', 'sneeze-reflex', 'cat-basics', 'cover-turtle']);
 const fileOwner = f => (/^figures-zz-duet-/.test(f) ? 'duet' : 'claude');
@@ -88,6 +88,7 @@ if (cmd === 'status') {
 } else if (cmd === 'check') {
   const me = a[0];
   if (!['duet', 'claude'].includes(me)) { console.error('check のあとに duet か claude'); process.exit(1); }
+  if (me === 'duet') { console.log('duet の担当は 2026-12-26 に終わり、残りは claude が描いている。新しい図は描かない（FIGURES.md）'); process.exit(1); }
   let bad = 0, n = 0;
   const ng = m => { bad++; console.log(`NG ${m}`); };
   for (const [k, f, g] of clash) ng(`${k} が ${f} と ${g} の両方にある`);
