@@ -207,10 +207,10 @@
   add('ch-foster', '320 200', '1915から16ねん、アメリカのフォスターも、こしたえきを10にんにいれ、7にんにはっきりしたかぜのしょうじょうがでた', `
     ${room(200, 118, '#dce6ea', '#c9b48c')}${win(20, 44, 34, 30)}${win(266, 44, 34, 30)}
     
-    ${crowd(row(7, 92, 27, 29.5), RED, 11.5, { sick: true })}${crowd(row(2, 92, 27, 29.5, 7), '#eac08e', 11.5, { hair: '#7c5238' })}${crowd(row(1, 92, 27, 29.5, 9), CALM, 11.5, { hair: '#3f3834' })}
+    ${crowd(row(7, 92, 27, 29.5), RED, 11.5, { sick: true })}${crowd(row(3, 92, 27, 29.5, 7), CALM, 11.5, { hair: '#3f3834' })}
     <rect y="118" width="320" height="8" fill="#a97a52"/><rect y="126" width="320" height="74" fill="#c9b48c"/><path d="M20 126v12M160 126v12M300 126v12" stroke="#8a5f3f" stroke-width="5"/>
-    <path d="M16 146v6H215v-6" stroke="${RED}" stroke-width="3" fill="none"/><path d="M224 146v6H273v-6" stroke="#c97f3e" stroke-width="3" fill="none"/><path d="M282 146v6H303v-6" stroke="#4f7b9e" stroke-width="3" fill="none"/>
-    ${tag(160, 24, 'フォスター 10にん → 7にん', null, null, 14)}${tag(76, 176, 'はっきり かぜ 7', 116, 152)}${tag(197, 176, 'はっきりしない 2', 248.5, 152)}${tag(289, 176, 'なし 1', 292.5, 152)}`);
+    <path d="M16 146v6H215v-6" stroke="${RED}" stroke-width="3" fill="none"/><path d="M224 146v6H303v-6" stroke="#4f7b9e" stroke-width="3" fill="none"/>
+    ${tag(160, 24, 'フォスター 10にん → 7にん', null, null, 14)}${tag(76, 176, 'はっきり かぜ 7', 116, 152)}${tag(256, 176, 'ほかの 3にん', 263.5, 152)}`);
 
   add('ch-harvard', '320 218', '1941ねん、イギリスのソールズベリーのちかくに、ハーバードだいがくとアメリカせきじゅうじがハーバードびょういんをつくった', `
     ${bg(218, '#cfe0e8')}${cloud(60, 62, .9)}${cloud(196, 52, .6)}

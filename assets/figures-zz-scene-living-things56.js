@@ -75,11 +75,11 @@
   {
     const sp = (x, y) => use('dgs-dry-m', x, y, .26), W = 1.6, X = 104;
     const row = (y, n, mark, lab, val, c) => `<rect x="${X}" y="${y}" width="${100 * W}" height="22" rx="4" fill="#cbb293"/><rect x="${X}" y="${y}" width="${n * W}" height="22" rx="4" fill="#7d5a42"/><rect x="${X}" y="${y}" width="${n * W}" height="6" rx="3" fill="#95704f"/>${mark.map(i => sp(f1(X + i * 10 * W + 8), y + 4)).join('')}${at(18, y - 6, .38, c)}${tag(66, y + 11, lab, null, null, 12.5)}${val}`;
-    add('dgs-dry', '320 250', 'コナラの どんぐり 100この うち、すぐなら 90こ、20にち かわかすと 40こ、40にちだと 20こより すくない かずしか めが でない', `${def('dgs-dry-m', baby(0, 0, 1))}${bg(250, '#e9e0c4')}<rect y="212" width="320" height="38" fill="#b98f66"/><rect y="212" width="320" height="4" fill="#cfa87c"/>
+    add('dgs-dry', '320 250', 'コナラの どんぐり 100この うち、すぐなら 90こ、20にち かわかすと 40こ、40にちだと 20こ いかしか めが でない', `${def('dgs-dry-m', baby(0, 0, 1))}${bg(250, '#e9e0c4')}<rect y="212" width="320" height="38" fill="#b98f66"/><rect y="212" width="320" height="4" fill="#cfa87c"/>
       ${T(184, 22, 'どんぐり 100この うち', 13)}
       ${row(56, 90, [0, 1, 2, 3, 4, 5, 6, 7, 8], 'すぐ', '', ACN.replace(scales, P('#dcb98c', 'M-27 1C-20 -11 20 -11 27 1Z')))}${row(118, 40, [0, 1, 2, 3], '20にち', '', paint(NUT, [['#c98a4e', '#d4a878'], ['#a4682f', '#b58758']]))}${row(180, 18, [0], '40にち', '', paint(NUT, DRY) + line('M-8 12L2 24L-6 34', '#8f7452', 3))}
       ${line(`M${X + 33} 174V206`, '#c9634e', 2, ' stroke-dasharray="3 4"')}
-      ${tag(289, 67, '90こ', null, null, 13)}${tag(200, 129, '40こ', null, null, 13)}${tag(212, 191, '20こより すくない', null, null, 13)}${tag(160, 232, 'かわくと めが でなく なる', null, null, 14)}`);
+      ${tag(289, 67, '90こ', null, null, 13)}${tag(200, 129, '40こ', null, null, 13)}${tag(212, 191, '20こ いか', null, null, 13)}${tag(160, 232, 'かわくと めが でなく なる', null, null, 14)}`);
   }
 
   add('dgs-cover', '320 220', 'つちの うえの どんぐりは ひで かわく。おちばや つちの したなら しめって いる', `${bg(220, '#cfe6ea')}${P('#f7e7b4', 'M40 34L150 122H40Z')}${sun(40, 34, 17)}${line('M66 52L84 68M56 62L68 80M70 40L92 48', '#e5b844', 4)}

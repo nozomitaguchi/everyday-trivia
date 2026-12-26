@@ -55,7 +55,7 @@
     ${lb(`<path d="M134 86L102 196M186 86L242 132" stroke="${INK}" stroke-width="1.300"/><circle cx="102" cy="196" r="2.800" fill="${INK}" stroke="${WHITE}" stroke-width="1.200"/><circle cx="242" cy="132" r="2.800" fill="${INK}" stroke="${WHITE}" stroke-width="1.200"/>${box(126, 14, 68, 74, WHITE, 10)}${kanji(160, 70, '景', 54)}`)}
     ${tag(92, 224, 'かげ', null, null, 13)}${tag(252, 224, 'かがみの ぞう', null, null, 13)}`);
 
-  add('shw-umbra', '320 240', 'ラテンごで かげは ウンブラ。かさの アンブレラも、はんえいの ペナンブラも ここから', `
+  add('shw-umbra', '320 240', 'ラテンごで かげは アンブラ。かさの アンブレラも、はんえいの ペナンブラも ここから', `
     ${bg(240, '#a9d3e4')}<path d="M0 168Q80 158 160 168V240H0Z" fill="#a8c985"/>${sun(24, 60, 11)}
     ${box(160, 0, 160, 240, '#ead9c3')}${box(160, 176, 160, 64, '#c9a578')}${box(160, 172, 160, 5, WHITE)}
     <ellipse cx="96" cy="196" rx="46" ry="8" fill="#4f6f45" opacity=".55"/>${person(82, 196, 1.25, { top: '#e5b844', arm: '<path d="M6 -21.500L10.500 -18M-6 -21.500L-8.600 -13.500" stroke="#e5b844" stroke-width="3.600" stroke-linecap="round"/><circle cx="-8.900" cy="-12.200" r="1.800" fill="#f3cfae"/>' })}
@@ -65,7 +65,7 @@
     <ellipse cx="240" cy="204" rx="42" ry="11" fill="#5a4a3c" opacity=".3"/><ellipse cx="240" cy="204" rx="19" ry="5" fill="#3a302a" opacity=".75"/>
     <circle cx="240" cy="148" r="17" fill="#c9634e"/><path d="M223.500 144A17 17 0 0 1 256.500 144Q240 152 223.500 144Z" fill="#dc8573"/>
     ${box(158, 0, 4, 240, WHITE)}
-    ${lb(`<path d="M132 44L104 98M188 44L226 60" stroke="none"/>${box(106, 10, 108, 44, WHITE, 12)}${T(160, 30, 'ウンブラ', 16, '', 'middle', 700)}${T(160, 47, '（かげ）', 12)}`)}
+    ${lb(`<path d="M132 44L104 98M188 44L226 60" stroke="none"/>${box(106, 10, 108, 44, WHITE, 12)}${T(160, 30, 'アンブラ', 16, '', 'middle', 700)}${T(160, 47, '（かげ）', 12)}`)}
     <path d="M112 60L104 90M208 60L216 72" stroke="none"/>${arrow(100, 88, 205, 22, '#e09d62', 7)}${arrow(212, 86, 155, 20, '#e09d62', 7)}
     ${tag(80, 224, 'アンブレラ（かさ）', null, null, 12)}${tag(240, 226, 'ペナンブラ（はんえい）', 212, 204, 11.5)}`);
 
