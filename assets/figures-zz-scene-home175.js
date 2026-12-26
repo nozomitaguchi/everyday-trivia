@@ -251,10 +251,10 @@
   {
     const s = soap('bbb-layers'), n = [...Array(23)].map((_, i) => 64 + i * 11.4);
     add('bbb-layers', '320 230', 'まくは 3だん。みずの そうを、せっけんの つぶの そうが りょうがわから はさんで いる', `
-      <defs>${s.defs}<linearGradient id="bbb-layers-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8cc3da"/><stop offset=".5" stop-color="#a9d6e6"/><stop offset="1" stop-color="#8cc3da"/></linearGradient></defs>
+      <defs>${s.defs}<linearGradient id="f-bbb-layers-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8cc3da"/><stop offset=".5" stop-color="#a9d6e6"/><stop offset="1" stop-color="#8cc3da"/></linearGradient></defs>
       ${bg(230, '#6f97b8')}${C(270, 236, 190, '#83a9c6')}${C(60, 20, 26, '#8fb4ce')}${L('M46 12Q50 4 60 3', WHITE, 4, '.6')}${C(290, 30, 13, '#8fb4ce')}${L('M283 26Q285 21 290 20', WHITE, 2.500, '.6')}
       ${R(52, 72, 268, 98, '#e7ddc4', 0, '.35')}
-      ${R(52, 94, 268, 54, 'url(#bbb-layers-w)')}
+      ${R(52, 94, 268, 54, 'url(#f-bbb-layers-w)')}
       ${n.map(x => s.mol(x, 96, -90, 1.05) + s.mol(x, 146, 90, 1.05)).join('')}
       ${[[84, 112, 3], [130, 128, 2.500], [250, 114, 3], [284, 130, 2.500], [108, 126, 2]].map(([x, y, r]) => C(x, y, r, WHITE, '.6')).join('')}
       ${num(32, 82, 1)}${num(32, 121, 2)}${num(32, 160, 3)}
@@ -264,11 +264,11 @@
 
   // ---------- つぶの あたまと しっぽ ----------
   add('bbb-mol', '320 236', 'せっけんの つぶは、みずが すきな あたまと、みずが きらいな しっぽで できて いる。あたまを みずの ほうに むけて ならぶ', `
-    <defs><g id="bbb-mol-m"><path d="M0 -20q-9 -9 0 -18t0 -18t0 -18t0 -18" stroke="#7a5a3c" stroke-width="8" fill="none" stroke-linecap="round"/><circle r="23" fill="${RED}"/><path d="M0 23A23 23 0 0 0 17 -15.500Q18 8 -12 19.600Q-6 23 0 23Z" fill="#a94c3a"/><ellipse cx="-8" cy="-9" rx="7" ry="6" fill="#eab0a2"/></g></defs>
+    <defs><g id="f-bbb-mol-m"><path d="M0 -20q-9 -9 0 -18t0 -18t0 -18t0 -18" stroke="#7a5a3c" stroke-width="8" fill="none" stroke-linecap="round"/><circle r="23" fill="${RED}"/><path d="M0 23A23 23 0 0 0 17 -15.500Q18 8 -12 19.600Q-6 23 0 23Z" fill="#a94c3a"/><ellipse cx="-8" cy="-9" rx="7" ry="6" fill="#eab0a2"/></g></defs>
     ${bg(236, '#f1e2c4')}
     ${P('M0 146Q40 138 80 146T160 146T240 146T320 146V236H0Z', '#8fc6dc')}${P('M0 186Q80 176 160 186T320 184V236H0Z', '#76b3cd')}${L('M0 146Q40 138 80 146T160 146T240 146T320 146', '#d9eef5', 3)}
-    ${[-8, 40, 184, 232, 280, 328].map(x => `<use href="#bbb-mol-m" x="${x}" y="164" opacity=".38"/>`).join('')}
-    ${at(112, 164, 1.28, '<use href="#bbb-mol-m"/>')}
+    ${[-8, 40, 184, 232, 280, 328].map(x => `<use href="#f-bbb-mol-m" x="${x}" y="164" opacity=".38"/>`).join('')}
+    ${at(112, 164, 1.28, '<use href="#f-bbb-mol-m"/>')}
     ${[[56, 206, 4], [74, 216, 4], [150, 222, 3]].map(([x, y, r]) => C(x, y, r, WHITE, '.6')).join('')}
     ${tag(226, 54, 'しっぽ：みずが きらい', 116, 74, 12.5)}${tag(228, 206, 'あたま：みずが すき', 128, 170, 12.5)}${T(28, 22, 'くうき', 13)}${T(28, 224, 'みず', 13)}`);
 
