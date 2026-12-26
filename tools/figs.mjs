@@ -102,7 +102,7 @@ if (cmd === 'status') {
     if (/NaN|undefined|null/.test(F[k].svg)) ng(`${k} の SVG に NaN か undefined がある`);
     if (/<(image|foreignObject|script)\b|https?:/.test(F[k].svg)) ng(`${k} に画像か外部のリンクがある`);
     const kb = F[k].svg.length / 1024;
-    const max = /-(history|making)$/.test(k) ? 18 : 12; // れきしと つくりかたは コマが多い
+    const max = /-(history|making|hist-people)$/.test(k) ? 18 : 12; // れきしと つくりかたは コマが多い
     if (kb > max) ng(`${k} が重い（${kb.toFixed(1)}KB。めやす 6KB、上限 ${max}KB）`);
     const small = [...F[k].svg.matchAll(/font-size:([\d.]+)px/g)].map(m => Number(m[1])).filter(v => v < 11);
     if (small.length) ng(`${k} の字が小さい（${Math.min(...small)}px。11 以上に）`);
